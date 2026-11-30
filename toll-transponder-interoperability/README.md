@@ -6,14 +6,14 @@ For each US toll transponder programme (E-ZPass, SunPass and SunPass PRO, TxTag 
 
 | | |
 |---|---|
-| Last verified | 2026-11-27 |
+| Last verified | 2026-11-29 |
 | Re-check due | 2027-08-19 |
 | Records | 16 |
 | Machine-readable | [`data.json`](data.json) · [changes feed](https://referencesource.org/toll-transponder-interoperability/changes.xml) |
 
 Every record carries `source` (the page it came from) and `source_quote` (the exact line on that page which states it), so any value here can be checked without asking us. Where a source does not state something the row is omitted rather than guessed.
 
-**Licence position for this dataset.** unknown
+**Licence position for this dataset.** Facts, quoted from each source page with attribution and a link; no source compilation reproduced beyond the facts. We have not recorded each source's own terms for this dataset; every record names the page it was read from, so they can be read there.
 
 ---
 
