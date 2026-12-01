@@ -306,7 +306,7 @@
       "title": "Chemical resistance ratings for common elastomers",
       "description": "The compatibility rating of a chemical against thirteen common elastomer families, as published in an industry chemical resistance chart. Each record is one chemical carrying its rating for Nitrile (NBR), EPDM, Neoprene (CR), SBR, Silicone (VMQ), Butyl (IIR), Polyacrylate (ACM), Hypalon (CSM), Viton (FKM), Polyurethane (AU/EU), Fluorosilicone (FVMQ), Aflas (TFE/P), and Kalrez (FFKM). Answers 'is Viton compatible with acetone', 'which elastomer resists sulfuric acid', 'can I use EPDM with gasoline', and 'Nitrile vs EPDM for sodium hydroxide'. Ratings use a 1-4 scale: 1 = Satisfactory, 2 = Fair, 3 = Doubtful, 4 = Unsatisfactory, X = Insufficient Data.",
       "records": 2086,
-      "last_verified": "2026-11-27",
+      "last_verified": "2026-11-30",
       "url": "https://referencesource.org/chemical-elastomer-material-compatibility/",
       "data": "https://referencesource.org/chemical-elastomer-material-compatibility/data.json"
     },
@@ -324,7 +324,7 @@
       "title": "MAPA Professional glove chemical breakthrough times",
       "description": "Per-chemical breakthrough time, permeation level and degradation rating for all 25 MAPA Professional glove models that publish a chemical chart \u2014 the reusable chemical-protection range, the disposable range and the liquidproof range \u2014 drawn from MAPA's own published product pages. Each glove model's page lists a table of chemicals it has been tested against, with the CAS number, the breakthrough time in minutes (how long before the chemical passes through the glove material), the permeation level (an EN 374 scale), the test standard the result was measured under, and a degradation rating. Where MAPA lists the same chemical twice for one glove under two different test standards, both results are kept rather than one being chosen. Answers 'how long can I wear an Ultranitril 480 glove handling acetic acid' and 'which MAPA glove holds up against toluene' \u2014 questions where guessing wrong means a chemical burn. Scoped to MAPA only: no comparably-structured free source was found for any other glove manufacturer (Ansell, Showa and Honeywell/North publish the equivalent data only as PDFs or behind an interactive selector), so this does not yet answer 'which manufacturer's glove is best', only 'how does this MAPA model perform'.",
       "records": 753,
-      "last_verified": "2026-11-28",
+      "last_verified": "2026-11-30",
       "url": "https://referencesource.org/chemical-resistant-glove-breakthrough-times/",
       "data": "https://referencesource.org/chemical-resistant-glove-breakthrough-times/data.json"
     },
@@ -378,7 +378,7 @@
       "title": "Certificate of Need capital expenditure thresholds by US state \u2014 dollar thresholds by facility type, covered services, reviewing agencies, and program status",
       "description": "State-by-state comparison of Certificate of Need (CON) program requirements for healthcare facilities. Each record is one state with whether it has a CON program (and repeal date if not), the capital expenditure threshold that triggers CON review for hospitals and for non-hospital facilities, whether bed capacity changes trigger review (and at what level), the reviewing agency, and the statutory citation. Thresholds range from $1.5 million (Iowa) to $50 million (Maryland) for hospitals. About 35 states plus DC have CON programs; ~15 states have repealed them. Answers 'does my hospital expansion need a Certificate of Need', 'what is the CON threshold for an ASC in [state]', and 'which states have eliminated CON requirements'.",
       "records": 13,
-      "last_verified": "2026-08-15",
+      "last_verified": "2026-08-18",
       "url": "https://referencesource.org/con-capital-expenditure-thresholds-by-state/",
       "data": "https://referencesource.org/con-capital-expenditure-thresholds-by-state/data.json"
     },
@@ -396,7 +396,7 @@
       "title": "Construction prompt payment act deadlines by US state \u2014 owner-to-contractor and contractor-to-subcontractor payment windows, retention release deadlines, and late-payment interest rates",
       "description": "State-by-state comparison of the statutory deadlines that govern how quickly parties on a construction project must pay each other. Each record is one state with the owner-to-contractor payment deadline (days from invoice), contractor-to-subcontractor flow-down deadline (days from receipt of payment), retention release deadline (days from completion), late-payment interest rate (monthly or annual), whether the statute covers private projects, public projects, or both, and the statutory citation. Deadlines range from 7 days (some flow-down requirements) to 45+ days. Interest rates range from 1% to 2% per month. Answers 'how many days does an owner have to pay me in [state]', 'when must I pay my subs after I get paid', and 'what interest rate can I charge for late payment on a construction project'.",
       "records": 43,
-      "last_verified": "2026-11-27",
+      "last_verified": "2026-11-30",
       "url": "https://referencesource.org/construction-prompt-payment-deadlines-by-state/",
       "data": "https://referencesource.org/construction-prompt-payment-deadlines-by-state/data.json"
     },
@@ -513,7 +513,7 @@
       "title": "Tap drill size and drill-size decimal equivalents",
       "description": "Two related lookups machinists and hobbyists need together: (1) which tap drill to use for a given inch or metric thread (e.g. 1/4-20 UNC needs a #7 drill for approximately 75% thread engagement), and (2) the decimal-inch size of every number, letter, fraction and metric drill, so a shop can pick the nearest drill it actually owns. Two independent vendor sources are used for each table so a disagreement between them can be flagged rather than silently trusted. Answers 'what size do I drill before tapping 1/4-20', and 'what decimal is a #7 drill' \u2014 a complete range in one place beats looking up one size at a time.",
       "records": 570,
-      "last_verified": "2026-11-28",
+      "last_verified": "2026-11-30",
       "url": "https://referencesource.org/drill-tap-decimal-equivalents/",
       "data": "https://referencesource.org/drill-tap-decimal-equivalents/data.json"
     },
@@ -540,7 +540,7 @@
       "title": "State drug price transparency reporting thresholds, triggers, and penalties for pharmaceutical manufacturers",
       "description": "State-by-state comparison of the dollar thresholds and percentage-increase triggers that require pharmaceutical manufacturers to report drug pricing information to state regulatory agencies. As of 2026, approximately 23 US states have enacted drug price transparency laws, each with different WAC (wholesale acquisition cost) thresholds for new drugs, different percentage-increase triggers for existing drugs, different reporting timeframes, and different penalty structures. Each record is one state with its reporting thresholds. Answers 'at what price or price increase must I report in [state]', 'what is the penalty for not reporting in [state]', and 'which states require drug price transparency reporting'.",
       "records": 10,
-      "last_verified": "2026-11-27",
+      "last_verified": "2026-11-30",
       "url": "https://referencesource.org/drug-price-transparency-thresholds/",
       "data": "https://referencesource.org/drug-price-transparency-thresholds/data.json"
     },
@@ -612,7 +612,7 @@
       "title": "EPA national recommended water quality criteria for human health: pollutant concentration thresholds",
       "description": "EPA Section 304(a) recommended human health ambient water quality criteria for 127 pollutants. For each pollutant: the CAS number, the 'water + organism' threshold in \u00b5g/L (for waters that are both a drinking-water source and support aquatic life), the 'organism only' threshold (for waters not used as drinking-water sources), the year EPA published that pollutant's criterion, and EPA's own note on the criterion where the table carries one. The publication year is worth reading before the number is used: it runs from 1980 to 2019, so two values sitting in the same column can be nearly four decades apart in vintage, and seven rows carry no criterion at all (an em dash), three of them draft PFAS entries. The note is where EPA says what the number means \u2014 most often that the criterion is set at a one-in-a-million (10-6) cancer risk and that the decimal point may be moved for a different risk level, or that EPA has also issued an enforceable Maximum Contaminant Level for the same pollutant, or that the organoleptic (taste and odour) criterion may be stricter than the health one. These are recommendations for states adopting water quality standards, NOT enforceable MCLs (which are in drinking-water-contaminant-limits). Used by environmental consultants writing NPDES permits, state agencies setting water quality standards, and industrial dischargers determining compliance. Note: this is a mirror of one EPA table. The stronger juxtaposition version comparing EPA recommended values with state-adopted criteria would not be a mirror, because states adopt different numbers for the same pollutant.",
       "records": 127,
-      "last_verified": "2026-11-27",
+      "last_verified": "2026-11-30",
       "url": "https://referencesource.org/epa-water-quality-criteria-human-health/",
       "data": "https://referencesource.org/epa-water-quality-criteria-human-health/data.json"
     },
@@ -737,8 +737,8 @@
       "slug": "federal-rules-taking-effect",
       "title": "Federal rules taking effect: every US final rule in the Federal Register, by effective date",
       "description": "US final rules already published in the Federal Register, listed by the date each one takes effect: near-term dates and dates years away, all of them already binding law. Every record carries the agency, the CFR parts it amends, the effective date as the rule prints it, and the rule's verbatim DATES paragraph. Answers 'which federal regulations take effect on January 1, 2027', 'what rules affecting 47 CFR part 10 are already published but not yet in force', 'what is the compliance date for the DOJ web accessibility rule', and 'what changes are coming for my industry that are already law'. The hard part is that a rule published in 2023 can carry a 2026 or 2033 effective date: the obligation is already binding law, it is nowhere near the front page, and the only way to find it is to know it exists. This is the enumeration keyed on effective date, not a list of things that have not happened yet: a rule stays listed after its date passes until the next re-harvest moves the window, so the list always holds rules whose dates are behind us as well as rules still to come.",
-      "records": 882,
-      "last_verified": "2026-11-28",
+      "records": 926,
+      "last_verified": "2026-11-30",
       "url": "https://referencesource.org/federal-rules-taking-effect/",
       "data": "https://referencesource.org/federal-rules-taking-effect/data.json"
     },
@@ -756,7 +756,7 @@
       "title": "GIS vector format capabilities and limitations in GDAL",
       "description": "Key capabilities, version requirements and format limitations for GIS vector drivers in GDAL, the authoritative open-source geospatial library. The question an assistant gets wrong is what is lost when converting between formats \u2014 field name truncation, unsupported types, file size ceilings, geometry constraints.",
       "records": 3,
-      "last_verified": "2026-11-28",
+      "last_verified": "2026-11-30",
       "url": "https://referencesource.org/file-format-software-version-compatibility/",
       "data": "https://referencesource.org/file-format-software-version-compatibility/data.json"
     },
@@ -999,7 +999,7 @@
       "title": "Home Energy Rebates \u2014 is my state's programme open, and what does it still pay for?",
       "description": "With the federal 25C and 25D tax credits gone for anything placed in service after 31 December 2025, the Inflation Reduction Act's Home Energy Rebates are the main money left for a US home energy upgrade \u2014 but they are run by each state's energy office, not by the federal government, and most states have not opened theirs. DOE's own page says only 'Home Energy Rebates are now available in select states' and tells you to contact your State Energy Office; its state-by-state progress tracker now returns 404. Each record is one state or territory, carrying what that state calls its programmes, whether the electrification (HEEHR/HEAR) and efficiency (HOMES/HER) halves are open, closed, waitlisted or not yet launched, the date the state's own page gives for that status, the rebate cap, the income band, what the new appliance is allowed to replace, and how you apply. Answers 'can I get the $8,000 heat pump rebate in my state right now', 'is Colorado's HEAR programme still taking applications', 'which states have actually launched', and 'does the rebate still cover swapping out my gas furnace'.",
       "records": 47,
-      "last_verified": "2026-10-05",
+      "last_verified": "2026-10-30",
       "url": "https://referencesource.org/home-energy-rebate-program-status-by-state/",
       "data": "https://referencesource.org/home-energy-rebate-program-status-by-state/data.json"
     },
@@ -1761,10 +1761,10 @@
     },
     {
       "slug": "router-firmware-support-status",
-      "title": "TP-Link and ASUS routers and network gear \u2014 end-of-life and end-of-support dates by model",
-      "description": "End-of-life and end-of-support dates for TP-Link and ASUS home networking gear, each read off the vendor's own end-of-life list and quoted from it. TP-Link records carry the date support ended; ASUS records say only that the model is on ASUS's end-of-life list, because that list prints no dates. In full: TP-Link's Home EOL list prints an announcement date and an end-of-support date for each model version and region, and a TP-Link record carries both. ASUS's networking EOL page prints which models are end-of-life and nothing else, so the date columns of an ASUS record are blank because that page states none, not because a date was lost. ASUS does publish end dates for security update support on separate regional pages \u2014 https://www.asus.com/event/network/security_update_support/ and a Singapore Cybersecurity Labelling Scheme FAQ \u2014 which are a different list from the end-of-life one, cover current models rather than discontinued ones, and are not read here, so no date from them is in these records. Not only routers: about three fifths of the records are routers or mesh systems, and the rest are range extenders, USB and PCIe Wi-Fi adapters, powerline kits, access points and a few cable modems, all of them on the same vendor lists. Not covered: NETGEAR, whose end-of-service lookup returns nothing to an automated reader, so there is no NETGEAR model here; and Linksys, apart from three rows that are software features rather than models. A model that is missing was not on the list we read, which is not the same as the vendor saying it is still supported. Answers 'is my TP-Link Archer C2600 still getting security updates'.",
-      "records": 955,
-      "last_verified": "2026-10-07",
+      "title": "TP-Link and ASUS routers, network gear and smart-home devices \u2014 end-of-life and end-of-support dates by model",
+      "description": "End-of-life and end-of-support dates for TP-Link and ASUS home networking gear, each read off the vendor's own end-of-life list and quoted from it. TP-Link records carry the date support ended; ASUS records say only that the model is on ASUS's end-of-life list, because that list prints no dates. In full: TP-Link's Home EOL list prints an announcement date and an end-of-support date for each model version and region, and a TP-Link record carries both. ASUS's networking EOL page prints which models are end-of-life and nothing else, so the date columns of an ASUS record are blank because that page states none, not because a date was lost. ASUS does publish end dates for security update support on separate regional pages \u2014 https://www.asus.com/event/network/security_update_support/ and a Singapore Cybersecurity Labelling Scheme FAQ \u2014 which are a different list from the end-of-life one, cover current models rather than discontinued ones, and are not read here, so no date from them is in these records. Not only routers: a little over two fifths of the records are routers or mesh systems, and the rest are range extenders, USB and PCIe Wi-Fi adapters, powerline kits, access points and a few cable modems, all of them on the same vendor lists. SMART HOME, added 2026-11-30 from TP-Link's own 'EOS List for Smart Home' (the second list FAQ 3562 links, beside the Home Network one): 370 more Kasa and Tapo records \u2014 smart plugs and outdoor plugs, wall and dimmer switches, power strips, bulbs and light strips, security cameras, video doorbells, motion sensors and robot vacuums \u2014 each with the day TP-Link announced the end of service and the day support ended, read from the same printed columns as the Home list. 31 of those end-of-support dates are still in the future, so for those models the answer is 'yes, until this date' rather than 'no'. Not covered: NETGEAR, whose end-of-service lookup returns nothing to an automated reader, so there is no NETGEAR model here; and Linksys, apart from three rows that are software features rather than models. A model that is missing was not on the list we read, which is not the same as the vendor saying it is still supported. Answers 'is my TP-Link Archer C2600 still getting security updates'.",
+      "records": 1334,
+      "last_verified": "2026-11-15",
       "url": "https://referencesource.org/router-firmware-support-status/",
       "data": "https://referencesource.org/router-firmware-support-status/data.json"
     },
@@ -1853,7 +1853,7 @@
       "slug": "software-eol-change-feed",
       "title": "Software end-of-life date changes \u2014 which dates moved and what they were before",
       "description": "A change log of software end-of-life and end-of-support dates across 462 products, built by diffing the endoflife.date API between snapshots: for each changed date, the product, release cycle, which field moved, the new value, and the value it replaced wherever our previous reading held one. Where it does not, the entry shows the one value and says so: the source had nothing there to read before, because that field, release cycle or product had only just appeared. Answers 'did the Python 3.9 EOL date change?', 'which Node.js support dates were extended this month?', and 'what EOL dates moved in July 2026?' \u2014 the question shape nobody publishes. endoflife.date tracks current state; endoflife.ai publishes a free monthly digest of what is critical now; neither publishes the before-and-after diff. New product additions are also captured. This is a parser case: the API returns structured JSON, no model supplies values.",
-      "records": 2997,
+      "records": 3067,
       "last_verified": "2026-10-26",
       "url": "https://referencesource.org/software-eol-change-feed/",
       "data": "https://referencesource.org/software-eol-change-feed/data.json"
