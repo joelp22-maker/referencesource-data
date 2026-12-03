@@ -6,7 +6,7 @@ Every control in NIST SP 800-53 Rev 5, every requirement in NIST SP 800-171 Rev 
 
 | | |
 |---|---|
-| Last verified | 2026-11-15 |
+| Last verified | 2026-12-02 |
 | Re-check due | 2026-12-15 |
 | Records | 2,489 |
 | Machine-readable | [`data.json`](data.json) · [changes feed](https://referencesource.org/security-compliance-controls/changes.xml) |

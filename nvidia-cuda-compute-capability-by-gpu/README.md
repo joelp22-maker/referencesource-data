@@ -6,7 +6,7 @@ Which CUDA compute capability version (e.g. '8.9', '12.0') each NVIDIA GPU model
 
 | | |
 |---|---|
-| Last verified | 2026-11-15 |
+| Last verified | 2026-12-02 |
 | Re-check due | 2027-03-15 |
 | Records | 442 |
 | Machine-readable | [`data.json`](data.json) · [changes feed](https://referencesource.org/nvidia-cuda-compute-capability-by-gpu/changes.xml) |
