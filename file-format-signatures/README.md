@@ -6,7 +6,7 @@ The leading bytes (magic number / file signature) that identify a file format, w
 
 | | |
 |---|---|
-| Last verified | 2026-11-27 |
+| Last verified | 2026-12-03 |
 | Re-check due | 2027-11-27 |
 | Records | 337 |
 | Machine-readable | [`data.json`](data.json) · [changes feed](https://referencesource.org/file-format-signatures/changes.xml) |

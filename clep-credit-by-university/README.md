@@ -6,7 +6,7 @@ Which CLEP exams each university accepts for credit, the minimum scaled score re
 
 | | |
 |---|---|
-| Last verified | 2026-08-18 |
+| Last verified | 2026-12-03 |
 | Re-check due | 2027-08-18 |
 | Records | 130 |
 | Machine-readable | [`data.json`](data.json) · [changes feed](https://referencesource.org/clep-credit-by-university/changes.xml) |

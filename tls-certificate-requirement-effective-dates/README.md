@@ -6,7 +6,7 @@ Forward-dated schedule of when each TLS certificate and certificate authority re
 
 | | |
 |---|---|
-| Last verified | 2026-11-26 |
+| Last verified | 2026-12-03 |
 | Re-check due | 2027-02-24 |
 | Records | 49 |
 | Machine-readable | [`data.json`](data.json) · [changes feed](https://referencesource.org/tls-certificate-requirement-effective-dates/changes.xml) |
