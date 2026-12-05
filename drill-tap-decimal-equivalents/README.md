@@ -6,7 +6,7 @@ Two related lookups machinists and hobbyists need together: (1) which tap drill 
 
 | | |
 |---|---|
-| Last verified | 2026-11-30 |
+| Last verified | 2026-12-04 |
 | Re-check due | 2031-11-26 |
 | Records | 570 |
 | Machine-readable | [`data.json`](data.json) · [changes feed](https://referencesource.org/drill-tap-decimal-equivalents/changes.xml) |
