@@ -6,7 +6,7 @@ npm allows a maintainer to attach a 'deprecated' message to a specific published
 
 | | |
 |---|---|
-| Last verified | 2026-12-02 |
+| Last verified | 2026-12-05 |
 | Re-check due | 2027-05-14 |
 | Records | 133 |
 | Machine-readable | [`data.json`](data.json) · [changes feed](https://referencesource.org/npm-deprecated-package-recommended-replacement/changes.xml) |
