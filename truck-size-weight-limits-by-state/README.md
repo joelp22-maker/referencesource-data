@@ -1,14 +1,14 @@
 # Maximum legal vehicle size and weight limits by US state
 
-For each US state, the maximum legal dimensions and gross weight a vehicle plus load may have on state highways before an oversize/overweight permit is required, from the state's own vehicle code or DOT/DMV page: width, height, semitrailer length, combination length, and gross weight. Height genuinely fragments — 13 feet 6 inches in most eastern states (Florida, Ohio), 14 feet in western states (Washington) — so a load legal in one state needs a permit in the next. Answers 'how tall can a truck be in [state]', 'what is the maximum legal trailer length in [state]', and 'at what point do I need an oversize permit in [state]'. Values verbatim from statute or the agency page; the many exceptions (auto transporters, safety devices, RVs) stay in the source quote, not in extra fields.
+For 32 US states so far, the maximum legal width, height, semitrailer length and gross weight a vehicle plus load may have on state highways before an oversize/overweight permit is required, each value quoted from the state's own statute or DOT/DMV page. Height is the limit that changes at the state line: 13 feet 6 inches across most of the East and Midwest (Florida, Ohio, Virginia, Michigan, Iowa), 14 feet in the West and in North Carolina, 14 feet 6 inches in Nebraska and 15 feet in Alaska. Width is 102 inches (8 feet 6 inches) nearly everywhere, but Hawaii allows nine feet and Arizona, Michigan and West Virginia still write 96 inches as the general rule with 102 on designated highways. Semitrailer length runs from 48 feet (Connecticut, Maryland, Minnesota, Wisconsin, West Virginia) through 53 feet to 57 feet 6 inches in Arizona and 59 feet in Texas. Answers 'how tall can a truck be in [state]', 'what is the maximum legal trailer length in [state]', and 'at what point do I need an oversize permit in [state]'. Values verbatim from statute or the agency page; the many exceptions (auto transporters, designated highways, safety devices, RVs) stay in the source quote, not in extra fields.
 
-**5 records.** Canonical, always-current version: [https://referencesource.org/truck-size-weight-limits-by-state/](https://referencesource.org/truck-size-weight-limits-by-state/)
+**32 records.** Canonical, always-current version: [https://referencesource.org/truck-size-weight-limits-by-state/](https://referencesource.org/truck-size-weight-limits-by-state/)
 
 | | |
 |---|---|
-| Last verified | 2026-12-05 |
-| Re-check due | 2027-11-26 |
-| Records | 5 |
+| Last verified | 2026-11-26 |
+| Re-check due | 2027-05-25 |
+| Records | 32 |
 | Machine-readable | [`data.json`](data.json) · [changes feed](https://referencesource.org/truck-size-weight-limits-by-state/changes.xml) |
 
 Every record carries `source` (the page it came from) and `source_quote` (the exact line on that page which states it), so any value here can be checked without asking us. Where a source does not state something the row is omitted rather than guessed.
