@@ -6,7 +6,7 @@ Which foreign processors, growers and shippers are on an FDA import alert green 
 
 | | |
 |---|---|
-| Last verified | 2026-12-06 |
+| Last verified | 2026-12-07 |
 | Re-check due | 2027-02-04 |
 | Records | 3,198 |
 | Machine-readable | [`data.json`](data.json) · [changes feed](https://referencesource.org/fda-import-alert-green-list/changes.xml) |

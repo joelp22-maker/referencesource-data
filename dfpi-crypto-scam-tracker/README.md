@@ -6,7 +6,7 @@ Which crypto trading sites, apps, investment groups and look-alike domains have 
 
 | | |
 |---|---|
-| Last verified | 2026-12-06 |
+| Last verified | 2026-12-07 |
 | Re-check due | 2027-01-05 |
 | Records | 643 |
 | Machine-readable | [`data.json`](data.json) · [changes feed](https://referencesource.org/dfpi-crypto-scam-tracker/changes.xml) |

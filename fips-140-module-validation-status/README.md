@@ -6,8 +6,8 @@ The current validation status and scheduled expiry date of every cryptographic m
 
 | | |
 |---|---|
-| Last verified | 2026-12-01 |
-| Re-check due | 2026-12-08 |
+| Last verified | 2026-12-04 |
+| Re-check due | 2026-12-11 |
 | Records | 5,597 |
 | Machine-readable | [`data.json`](data.json) · [changes feed](https://referencesource.org/fips-140-module-validation-status/changes.xml) |
 

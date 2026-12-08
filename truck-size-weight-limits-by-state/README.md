@@ -6,8 +6,8 @@ For 32 US states so far, the maximum legal width, height, semitrailer length and
 
 | | |
 |---|---|
-| Last verified | 2026-11-26 |
-| Re-check due | 2027-05-25 |
+| Last verified | 2026-11-15 |
+| Re-check due | 2027-11-15 |
 | Records | 32 |
 | Machine-readable | [`data.json`](data.json) · [changes feed](https://referencesource.org/truck-size-weight-limits-by-state/changes.xml) |
 
