@@ -2,13 +2,13 @@
 
 Release, end-of-active-support and end-of-security-support (EOL) dates for every release of Python, Node.js, Ubuntu, Debian, Alpine Linux, Go and PostgreSQL, each with the line of endoflife.date's published data that states it. Answers 'when does Node.js 18 reach end of life', 'is Python 3.9 still supported', 'when does Debian bookworm support end' and 'is Go 1.19 still supported'. The seven were chosen as the commonest things a repository pins; no other product is covered yet.
 
-**189 records.** Canonical, always-current version: [https://referencesource.org/software-end-of-support/](https://referencesource.org/software-end-of-support/)
+**204 records.** Canonical, always-current version: [https://referencesource.org/software-end-of-support/](https://referencesource.org/software-end-of-support/)
 
 | | |
 |---|---|
 | Last verified | 2026-10-05 |
 | Re-check due | 2027-01-03 |
-| Records | 189 |
+| Records | 204 |
 | Machine-readable | [`data.json`](data.json) · [changes feed](https://referencesource.org/software-end-of-support/changes.xml) |
 
 Every record carries `source` (the page it came from) and `source_quote` (the exact line on that page which states it), so any value here can be checked without asking us. Where a source does not state something the row is omitted rather than guessed.

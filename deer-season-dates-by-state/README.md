@@ -6,8 +6,8 @@ The 2026–27 deer season dates for nine US states — Indiana, Minnesota, Misso
 
 | | |
 |---|---|
-| Last verified | 2026-08-11 |
-| Re-check due | 2027-02-27 |
+| Last verified | 2026-11-15 |
+| Re-check due | 2027-06-03 |
 | Records | 60 |
 | Machine-readable | [`data.json`](data.json) · [changes feed](https://referencesource.org/deer-season-dates-by-state/changes.xml) |
 

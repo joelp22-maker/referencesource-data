@@ -6,7 +6,7 @@ Cross-reference of packaging specifications that procurement, packaging engineer
 
 | | |
 |---|---|
-| Last verified | 2026-12-05 |
+| Last verified | 2026-12-08 |
 | Re-check due | 2028-11-14 |
 | Records | 170 |
 | Machine-readable | [`data.json`](data.json) · [changes feed](https://referencesource.org/packaging-material-specification-equivalence/changes.xml) |
