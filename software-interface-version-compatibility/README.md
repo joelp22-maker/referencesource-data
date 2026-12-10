@@ -1,14 +1,14 @@
 # Software interface version compatibility
 
-Which versions of common software dependencies are compatible with each other — currently PyTorch/CUDA and cuDNN/CUDA pairings. Answers 'pip install torch CUDA 12.6 — which versions work together', 'last PyTorch version with CUDA 11.8 wheels', and 'cuDNN version matrix for CUDA 13' — the exact lookup assistants get wrong because these mappings change every release cycle and the model's weights are stale.
+Which torch version each GPU and ML package requires, quoted from its own PyPI metadata: vLLM, sglang, xformers, torchvision, torchaudio, tensorrt-llm, bitsandbytes, DeepSpeed, Unsloth. Also the triton a torch release pins, and the CUDA, cuDNN and NVIDIA driver pairings.
 
-**417 records.** Canonical, always-current version: [https://referencesource.org/software-interface-version-compatibility/](https://referencesource.org/software-interface-version-compatibility/)
+**640 records.** Canonical, always-current version: [https://referencesource.org/software-interface-version-compatibility/](https://referencesource.org/software-interface-version-compatibility/)
 
 | | |
 |---|---|
-| Last verified | 2026-08-27 |
-| Re-check due | 2026-10-26 |
-| Records | 417 |
+| Last verified | 2026-11-27 |
+| Re-check due | 2027-01-26 |
+| Records | 640 |
 | Machine-readable | [`data.json`](data.json) · [changes feed](https://referencesource.org/software-interface-version-compatibility/changes.xml) |
 
 Every record carries `source` (the page it came from) and `source_quote` (the exact line on that page which states it), so any value here can be checked without asking us. Where a source does not state something the row is omitted rather than guessed.
