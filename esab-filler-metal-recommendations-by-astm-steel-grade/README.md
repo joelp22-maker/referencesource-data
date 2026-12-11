@@ -6,7 +6,7 @@ Which filler metals ESAB recommends for welding a given ASTM steel grade, and wh
 
 | | |
 |---|---|
-| Last verified | 2026-08-19 |
+| Last verified | 2026-12-10 |
 | Re-check due | 2028-08-18 |
 | Records | 794 |
 | Machine-readable | [`data.json`](data.json) · [changes feed](https://referencesource.org/esab-filler-metal-recommendations-by-astm-steel-grade/changes.xml) |

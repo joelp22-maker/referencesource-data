@@ -6,7 +6,7 @@ Since 2022, at least nine states have passed medical-debt-specific consumer prot
 
 | | |
 |---|---|
-| Last verified | 2026-11-27 |
+| Last verified | 2026-12-08 |
 | Re-check due | 2027-05-26 |
 | Records | 9 |
 | Machine-readable | [`data.json`](data.json) · [changes feed](https://referencesource.org/medical-debt-collection-protections-by-state/changes.xml) |

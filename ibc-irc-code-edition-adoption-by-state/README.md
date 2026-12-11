@@ -6,7 +6,7 @@ What the International Code Council's own I-Code adoption chart, published Janua
 
 | | |
 |---|---|
-| Last verified | 2026-10-10 |
+| Last verified | 2026-12-10 |
 | Re-check due | 2027-04-08 |
 | Records | 56 |
 | Machine-readable | [`data.json`](data.json) · [changes feed](https://referencesource.org/ibc-irc-code-edition-adoption-by-state/changes.xml) |

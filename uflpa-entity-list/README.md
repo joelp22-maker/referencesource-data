@@ -6,7 +6,7 @@ Which companies and bodies are on the UFLPA Entity List that the US Department o
 
 | | |
 |---|---|
-| Last verified | 2026-12-07 |
+| Last verified | 2026-12-10 |
 | Re-check due | 2027-01-06 |
 | Records | 196 |
 | Machine-readable | [`data.json`](data.json) · [changes feed](https://referencesource.org/uflpa-entity-list/changes.xml) |

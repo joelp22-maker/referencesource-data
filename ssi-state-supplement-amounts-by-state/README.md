@@ -6,7 +6,7 @@ The federal SSI payment (the Federal Benefit Rate) is one number nationwide, but
 
 | | |
 |---|---|
-| Last verified | 2026-11-26 |
+| Last verified | 2026-12-09 |
 | Re-check due | 2027-11-26 |
 | Records | 25 |
 | Machine-readable | [`data.json`](data.json) · [changes feed](https://referencesource.org/ssi-state-supplement-amounts-by-state/changes.xml) |

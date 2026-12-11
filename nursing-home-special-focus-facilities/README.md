@@ -6,7 +6,7 @@
 
 | | |
 |---|---|
-| Last verified | 2026-11-15 |
+| Last verified | 2026-12-08 |
 | Re-check due | 2026-12-25 |
 | Records | 1,927 |
 | Machine-readable | [`data.json`](data.json) · [changes feed](https://referencesource.org/nursing-home-special-focus-facilities/changes.xml) |

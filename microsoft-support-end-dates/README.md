@@ -6,8 +6,8 @@ Windows Server 2016 extended support ends 13 January 2027, SQL Server 2017 13 Oc
 
 | | |
 |---|---|
-| Last verified | 2026-12-09 |
-| Re-check due | 2027-01-08 |
+| Last verified | 2026-12-10 |
+| Re-check due | 2027-01-09 |
 | Records | 10 |
 | Machine-readable | [`data.json`](data.json) · [changes feed](https://referencesource.org/microsoft-support-end-dates/changes.xml) |
 

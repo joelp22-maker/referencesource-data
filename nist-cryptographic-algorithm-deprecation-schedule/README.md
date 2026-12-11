@@ -6,7 +6,7 @@ The status NIST gives a cryptographic algorithm, key length or use, in NIST's ow
 
 | | |
 |---|---|
-| Last verified | 2026-12-07 |
+| Last verified | 2026-12-08 |
 | Re-check due | 2027-06-05 |
 | Records | 112 |
 | Machine-readable | [`data.json`](data.json) · [changes feed](https://referencesource.org/nist-cryptographic-algorithm-deprecation-schedule/changes.xml) |

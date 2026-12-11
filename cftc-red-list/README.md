@@ -6,8 +6,8 @@ Which foreign forex, binary options, crypto and commodity trading firms are on t
 
 | | |
 |---|---|
-| Last verified | 2026-12-08 |
-| Re-check due | 2027-01-07 |
+| Last verified | 2026-12-10 |
+| Re-check due | 2027-01-09 |
 | Records | 279 |
 | Machine-readable | [`data.json`](data.json) · [changes feed](https://referencesource.org/cftc-red-list/changes.xml) |
 

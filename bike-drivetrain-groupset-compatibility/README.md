@@ -6,7 +6,7 @@ Which bicycle drivetrain components work together, from the manufacturers' own c
 
 | | |
 |---|---|
-| Last verified | 2026-08-11 |
+| Last verified | 2026-12-09 |
 | Re-check due | 2027-08-11 |
 | Records | 85 |
 | Machine-readable | [`data.json`](data.json) · [changes feed](https://referencesource.org/bike-drivetrain-groupset-compatibility/changes.xml) |

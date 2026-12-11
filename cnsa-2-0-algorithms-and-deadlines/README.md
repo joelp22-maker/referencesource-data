@@ -6,8 +6,8 @@ What NSA's Commercial National Security Algorithm Suite 2.0 (CNSA 2.0) says abou
 
 | | |
 |---|---|
-| Last verified | 2026-12-08 |
-| Re-check due | 2027-03-08 |
+| Last verified | 2026-12-11 |
+| Re-check due | 2027-03-10 |
 | Records | 60 |
 | Machine-readable | [`data.json`](data.json) · [changes feed](https://referencesource.org/cnsa-2-0-algorithms-and-deadlines/changes.xml) |
 

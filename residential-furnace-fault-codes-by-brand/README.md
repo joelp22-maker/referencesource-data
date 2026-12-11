@@ -6,7 +6,7 @@ What the flashing-LED or displayed fault code on a residential gas furnace's int
 
 | | |
 |---|---|
-| Last verified | 2026-11-15 |
+| Last verified | 2026-12-09 |
 | Re-check due | 2028-11-14 |
 | Records | 79 |
 | Machine-readable | [`data.json`](data.json) · [changes feed](https://referencesource.org/residential-furnace-fault-codes-by-brand/changes.xml) |

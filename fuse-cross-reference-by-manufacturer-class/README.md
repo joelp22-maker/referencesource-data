@@ -6,7 +6,7 @@ Which fuse catalog series from each major manufacturer (Edison, Brush/Dorman, Bu
 
 | | |
 |---|---|
-| Last verified | 2026-11-27 |
+| Last verified | 2026-12-10 |
 | Re-check due | 2028-11-26 |
 | Records | 24 |
 | Machine-readable | [`data.json`](data.json) · [changes feed](https://referencesource.org/fuse-cross-reference-by-manufacturer-class/changes.xml) |

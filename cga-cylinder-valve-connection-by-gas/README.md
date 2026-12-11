@@ -6,7 +6,7 @@ Which Compressed Gas Association (CGA) valve outlet/connection number a given ga
 
 | | |
 |---|---|
-| Last verified | 2026-08-28 |
+| Last verified | 2026-12-09 |
 | Re-check due | 2028-08-27 |
 | Records | 117 |
 | Machine-readable | [`data.json`](data.json) · [changes feed](https://referencesource.org/cga-cylinder-valve-connection-by-gas/changes.xml) |

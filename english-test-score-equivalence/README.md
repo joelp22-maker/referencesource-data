@@ -6,7 +6,7 @@ What a score on one English proficiency test is worth on the other scales admiss
 
 | | |
 |---|---|
-| Last verified | 2026-08-11 |
+| Last verified | 2026-12-10 |
 | Re-check due | 2027-08-11 |
 | Records | 336 |
 | Machine-readable | [`data.json`](data.json) · [changes feed](https://referencesource.org/english-test-score-equivalence/changes.xml) |

@@ -6,7 +6,7 @@
 
 | | |
 |---|---|
-| Last verified | 2026-11-15 |
+| Last verified | 2026-12-09 |
 | Re-check due | 2027-02-13 |
 | Records | 5,737 |
 | Machine-readable | [`data.json`](data.json) · [changes feed](https://referencesource.org/router-firmware-support-status/changes.xml) |

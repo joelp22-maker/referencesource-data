@@ -6,7 +6,7 @@ The accuracy every commercial device that sells fuel or energy in the United Sta
 
 | | |
 |---|---|
-| Last verified | 2026-11-15 |
+| Last verified | 2026-12-08 |
 | Re-check due | 2027-11-15 |
 | Records | 30 |
 | Machine-readable | [`data.json`](data.json) · [changes feed](https://referencesource.org/motor-fuel-dispenser-measurement-tolerances-nist/changes.xml) |

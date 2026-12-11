@@ -6,8 +6,8 @@ Per release of torch, vLLM, triton, numpy and 14 more: the Python versions and t
 
 | | |
 |---|---|
-| Last verified | 2026-12-08 |
-| Re-check due | 2027-01-22 |
+| Last verified | 2026-12-10 |
+| Re-check due | 2027-01-24 |
 | Records | 277 |
 | Machine-readable | [`data.json`](data.json) · [changes feed](https://referencesource.org/pypi-wheel-availability-by-release/changes.xml) |
 

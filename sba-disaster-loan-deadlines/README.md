@@ -6,8 +6,8 @@ Every SBA disaster declaration (state/administrative and physical) currently ope
 
 | | |
 |---|---|
-| Last verified | 2026-12-04 |
-| Re-check due | 2026-12-11 |
+| Last verified | 2026-12-06 |
+| Re-check due | 2026-12-13 |
 | Records | 191 |
 | Machine-readable | [`data.json`](data.json) · [changes feed](https://referencesource.org/sba-disaster-loan-deadlines/changes.xml) |
 

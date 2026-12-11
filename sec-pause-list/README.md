@@ -6,7 +6,7 @@ Which names are on the PAUSE list (Public Alert: Unregistered Soliciting Entitie
 
 | | |
 |---|---|
-| Last verified | 2026-12-08 |
+| Last verified | 2026-12-10 |
 | Re-check due | 2027-01-07 |
 | Records | 1,668 |
 | Machine-readable | [`data.json`](data.json) · [changes feed](https://referencesource.org/sec-pause-list/changes.xml) |

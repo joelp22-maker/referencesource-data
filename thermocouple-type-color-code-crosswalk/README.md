@@ -6,7 +6,7 @@ A thermocouple's type letter (J, K, T, E, N, R, S, B, C...) names an alloy pair,
 
 | | |
 |---|---|
-| Last verified | 2026-11-26 |
+| Last verified | 2026-12-09 |
 | Re-check due | 2028-11-25 |
 | Records | 12 |
 | Machine-readable | [`data.json`](data.json) · [changes feed](https://referencesource.org/thermocouple-type-color-code-crosswalk/changes.xml) |
