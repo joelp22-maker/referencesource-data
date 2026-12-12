@@ -6,14 +6,14 @@ Open enrollment for 2027 marketplace health coverage ends on 15 January 2027 in 
 
 | | |
 |---|---|
-| Last verified | 2026-12-11 |
-| Re-check due | 2027-03-11 |
+| Last verified | 2026-08-13 |
+| Re-check due | 2026-11-11 |
 | Records | 51 |
 | Machine-readable | [`data.json`](data.json) · [changes feed](https://referencesource.org/health-insurance-open-enrollment-deadlines/changes.xml) |
 
 Every record carries `source` (the page it came from) and `source_quote` (the exact line on that page which states it), so any value here can be checked without asking us. Where a source does not state something the row is omitted rather than guessed.
 
-**Licence position for this dataset.** Enrollment dates are administrative facts published by each marketplace and are not copyrightable (Feist, 1991). Each record cites the marketplace page it was read from and quotes one short passage, linked back to that page.
+**Licence position for this dataset.** Facts, quoted from each source page with attribution and a link; no source compilation reproduced beyond the facts. We have not recorded each source's own terms for this dataset; every record names the page it was read from, so they can be read there.
 
 ---
 

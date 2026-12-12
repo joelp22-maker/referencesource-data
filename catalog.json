@@ -1,6 +1,6 @@
 {
   "name": "Reference Source",
-  "description": "Sourced reference datasets. Every value carries the URL it came from and a verbatim quote from that source.",
+  "description": "Accurate, timely reference data for people and AI agents: facts such as deadlines, rates, limits and support dates, each quoted from its source and re-checked regularly. Free and machine-readable, with an API and connectors for AI assistants.",
   "url": "https://referencesource.org/",
   "documentation": "https://referencesource.org/method/",
   "datasets": [
@@ -45,7 +45,7 @@
       "title": "US AIM Act sector-specific refrigerant GWP limits and compliance dates (40 CFR 84.54)",
       "description": "Federal sector-specific maximum GWP values for refrigerants and HFC-containing products under the AIM Act Technology Transitions rule (40 CFR 84.54). Each record is one sector/subsector with the GWP ceiling, the effective date for manufacture/import restrictions, the effective date for installation restrictions (often different), equipment size or temperature conditions, and any exemptions. Answers 'what is the maximum GWP refrigerant I can use in a new supermarket system?', 'when does the R-410A ban take effect for residential AC?', 'is there an exemption for semiconductor manufacturing chillers?', and 'what changed in the May 2026 reconsideration rule?' \u2014 questions where the answer depends on the sector, the date, the equipment size, and the temperature range, and where assistants typically give the residential AC answer (700 GWP) regardless of the sector.",
       "records": 71,
-      "last_verified": "2026-08-06",
+      "last_verified": "2026-12-11",
       "url": "https://referencesource.org/aim-act-refrigerant-gwp-sector-limits/",
       "data": "https://referencesource.org/aim-act-refrigerant-gwp-sector-limits/data.json"
     },
@@ -63,7 +63,7 @@
       "title": "Aircraft inspection and test intervals under 14 CFR Part 91",
       "description": "How often each required aircraft inspection, test or check must be done under Part 91, in the unit the regulation actually uses. Each record is one item with its interval, the anchor the interval runs from, and the consequence of letting it lapse. Covers the annual and 100-hour inspection (14 CFR 91.409), the altimeter and static pressure system test (91.411), the ATC transponder test (91.413), the emergency locator transmitter inspection and battery replacement (91.207), and the VOR equipment check for IFR (91.171). Answers 'does an ELT battery have to be replaced every year', 'how often does a transponder need to be checked', 'is the pitot static check 24 months', 'does a 100 hour inspection reset the annual', and 'how often do I need a VOR check for IFR'. Every one of these is expressed in a different unit - 12 calendar months, 100 hours, 24 calendar months, 30 days, 1 cumulative hour of transmitter use or 50 percent of useful life - which is why the neighbouring ones get swapped: the ELT 12-month item is the inspection, not the battery.",
       "records": 13,
-      "last_verified": "2026-12-06",
+      "last_verified": "2026-12-11",
       "url": "https://referencesource.org/aircraft-inspection-and-test-intervals/",
       "data": "https://referencesource.org/aircraft-inspection-and-test-intervals/data.json"
     },
@@ -270,7 +270,7 @@
       "title": "FMCSA commercial driver disqualification offenses and periods",
       "description": "Every offense that triggers mandatory disqualification of a commercial driver's license (CDL) holder under 49 CFR 383.51, with the disqualification period for each combination of offense, vehicle type (CMV, non-CMV, hazmat), and occurrence count (first, second, third). Covers four federal tables: major offenses (DUI, leaving scene, felony \u2014 1 year to lifetime), serious traffic violations (speeding 15+ mph, reckless driving, improper lane change \u2014 60 to 120 days), railroad-highway grade crossing violations (60 days to 1 year), and violating out-of-service orders (180 days to 5 years). Answers 'my driver got a DUI in their personal car \u2014 is their CDL at risk?' with the exact period and the regulatory citation.",
       "records": 96,
-      "last_verified": "2026-08-19",
+      "last_verified": "2026-12-11",
       "url": "https://referencesource.org/cdl-disqualification-offenses-and-periods/",
       "data": "https://referencesource.org/cdl-disqualification-offenses-and-periods/data.json"
     },
@@ -279,7 +279,7 @@
       "title": "CDL endorsement prerequisites and testing sequence",
       "description": "Getting a CDL endorsement is a sequence, not a single application: which test type is required (knowledge-only vs. knowledge plus skills), whether the endorsement can be added at the commercial-learner's-permit (CLP) stage or only after a full CDL, and \u2014 for the hazardous materials endorsement specifically \u2014 a separate federal TSA security threat assessment that gates issuance independent of the state testing process, with its own renewal clock. Each record is one endorsement type, carrying the required test, its CLP eligibility, what the permit actually lets you drive once you have it, and any federal prerequisite beyond state testing. Being allowed an endorsement on a CLP is not the same as being allowed to do the work: a learner's permit tanker endorsement covers an empty tank only, and a permit passenger or school bus endorsement carries no passengers but examiners and trainees. Answers 'can I get my tanker endorsement on a learner's permit', 'can I haul a load on it', 'do I need a background check for a hazmat endorsement', 'how often does the TSA hazmat clearance have to be renewed'.",
       "records": 5,
-      "last_verified": "2026-08-19",
+      "last_verified": "2026-12-11",
       "url": "https://referencesource.org/cdl-endorsement-prerequisites/",
       "data": "https://referencesource.org/cdl-endorsement-prerequisites/data.json"
     },
@@ -324,7 +324,7 @@
       "title": "Chemical resistance ratings for common elastomers",
       "description": "The compatibility rating of a chemical against thirteen common elastomer families, as published in an industry chemical resistance chart. Each record is one chemical carrying its rating for Nitrile (NBR), EPDM, Neoprene (CR), SBR, Silicone (VMQ), Butyl (IIR), Polyacrylate (ACM), Hypalon (CSM), Viton (FKM), Polyurethane (AU/EU), Fluorosilicone (FVMQ), Aflas (TFE/P), and Kalrez (FFKM). Answers 'is Viton compatible with acetone', 'which elastomer resists sulfuric acid', 'can I use EPDM with gasoline', and 'Nitrile vs EPDM for sodium hydroxide'. Ratings use a 1-4 scale: 1 = Satisfactory, 2 = Fair, 3 = Doubtful, 4 = Unsatisfactory, X = Insufficient Data.",
       "records": 2086,
-      "last_verified": "2026-12-06",
+      "last_verified": "2026-12-11",
       "url": "https://referencesource.org/chemical-elastomer-material-compatibility/",
       "data": "https://referencesource.org/chemical-elastomer-material-compatibility/data.json"
     },
@@ -351,7 +351,7 @@
       "title": "Clean Air Act \"major source\" emission thresholds by pollutant and area classification",
       "description": "Whether a stationary source (a factory, plant, or facility) needs a federal Clean Air Act permit turns on whether its potential to emit crosses a tons-per-year (tpy) threshold -- and 'major source' is not one number but several, set by different regulations that do not agree. The Title V definition at 40 CFR 70.2 alone carries three overlapping tests: the section 112 hazardous-air-pollutant test (10 tpy of a single HAP, 25 tpy of any combination), the section 302 test (100 tpy of any air pollutant subject to regulation, with greenhouse gases counting only at 100,000 tpy CO2 equivalent), and the part D title I nonattainment test, tiered by pollutant (VOC, NOx, CO, PM-10) and by how severely out of attainment the area is (ozone precursors at 100 tpy in Marginal or Moderate areas, 50 in Serious, 25 in Severe, 10 in Extreme). PSD is a separate definition in a separate part -- 40 CFR 52.21(b)(1)(i) -- and it splits again: 100 tpy for the source categories the rule lists by name, 250 tpy for everything else. That last distinction is the one most often flattened: a facility told 'the threshold is 100 tons a year' is being given the Title V number, which is the wrong answer for any source outside the listed categories. Each record is one test/pollutant/classification combination and the threshold that test sets, quoted from the regulation that sets it. Answers 'what's the major-source threshold for VOC in a Severe ozone nonattainment area', 'does 25 tpy of a HAP make me major', and 'is my PSD threshold 100 or 250 tons a year'.",
       "records": 15,
-      "last_verified": "2026-08-19",
+      "last_verified": "2026-12-11",
       "url": "https://referencesource.org/clean-air-act-major-source-thresholds/",
       "data": "https://referencesource.org/clean-air-act-major-source-thresholds/data.json"
     },
@@ -360,7 +360,7 @@
       "title": "CLEP exam credit policies by university",
       "description": "Which CLEP exams each university accepts for credit, the minimum scaled score required, the course credit awarded, and any cap on total credit-by-exam hours \u2014 one record per exam per institution, from the institution's own registrar/admissions page. Answers 'does [university] accept CLEP [subject]', 'what score do I need on CLEP [subject] at [university]', and 'how many CLEP credits will [university] take'. A CLEP exam costs ~$95 and can replace a 3-credit course; the College Board's own policy-search tool is JavaScript-only, so an agent (and its user) cannot read any of this without visiting each university page. Policies genuinely vary: minimum scores of 50 at most institutions but 59+ for some subjects at others, caps from 30 to 73 hours, and some institutions exclude whole subject areas. Sibling of ap-exam-credit-by-university and the 90%-confirmed institutional-acceptance class \u2014 same page shapes, same publisher class.",
       "records": 130,
-      "last_verified": "2026-12-06",
+      "last_verified": "2026-12-11",
       "url": "https://referencesource.org/clep-credit-by-university/",
       "data": "https://referencesource.org/clep-credit-by-university/data.json"
     },
@@ -423,7 +423,7 @@
       "title": "Construction prompt payment act deadlines by US state \u2014 owner-to-contractor and contractor-to-subcontractor payment windows, retention release deadlines, and late-payment interest rates",
       "description": "State-by-state comparison of the statutory deadlines that govern how quickly parties on a construction project must pay each other. Each record is one state with the owner-to-contractor payment deadline (days from invoice), contractor-to-subcontractor flow-down deadline (days from receipt of payment), retention release deadline (days from completion), late-payment interest rate (monthly or annual), whether the statute covers private projects, public projects, or both, and the statutory citation. Deadlines range from 7 days (some flow-down requirements) to 45+ days. Interest rates range from 1% to 2% per month. Answers 'how many days does an owner have to pay me in [state]', 'when must I pay my subs after I get paid', and 'what interest rate can I charge for late payment on a construction project'.",
       "records": 43,
-      "last_verified": "2026-12-06",
+      "last_verified": "2026-12-11",
       "url": "https://referencesource.org/construction-prompt-payment-deadlines-by-state/",
       "data": "https://referencesource.org/construction-prompt-payment-deadlines-by-state/data.json"
     },
@@ -450,7 +450,7 @@
       "title": "Current CPSC consumer product recalls, with hazard and remedy",
       "description": "Every consumer product recall the U.S. Consumer Product Safety Commission announced in 2026, one record per recall, with the hazard CPSC states, the remedy it directs consumers to, how many units are affected, the incidents and injuries reported, the recalling firm and the country of manufacture -- each quoted from that recall's own page on cpsc.gov. CPSC's recall search at cpsc.gov/Recalls is the complete authoritative list for a person with a browser, but a scripted fetch of it gets only the search form and its category filters -- the recall results are loaded by JavaScript and are on no reading of the page (fetched 2026-09-01: HTTP 200, 66,088 characters, 160 occurrences of 'recall', not one of them a recall listing). So there is no way to enumerate recalls except through the REST API CPSC operates at saferproducts.gov. That API is used here as an index only -- to find the recalls and to cross-check what was parsed -- and never to supply a published value: individual recall pages on cpsc.gov are not blocked, so every record cites and quotes the original. Reading both renderings is what makes two things checkable that neither shows alone: the API's snapshot of a recall can lag the page after CPSC amends it (recall 26-698's page adds an Amazon ASIN and rewords the refund the API still describes the old way), and a recall's hazard and its remedy are separate facts that summaries routinely conflate. Answers 'has this product been recalled', 'what is the hazard with it', 'what do I do if I own one', and 'how many were sold'. A recall is a point-in-time announcement whose remedy details do get amended afterwards, so this is a monitored feed rather than a fixed table: stale_after_days is deliberately short, and a rebuild should pull a rolling recent window from the API and re-read the pages rather than backfilling the archive.",
       "records": 537,
-      "last_verified": "2026-11-12",
+      "last_verified": "2026-11-13",
       "url": "https://referencesource.org/cpsc-consumer-product-recalls-current/",
       "data": "https://referencesource.org/cpsc-consumer-product-recalls-current/data.json"
     },
@@ -493,9 +493,9 @@
     {
       "slug": "deer-season-dates-by-state",
       "title": "Deer hunting season dates by state, 2026\u201327: archery, firearm and muzzleloader seasons from state wildlife agencies",
-      "description": "The 2026\u201327 deer season dates for nine US states \u2014 Indiana, Minnesota, Missouri, New York, Ohio, Pennsylvania, Tennessee, Texas and Wisconsin \u2014 one record per state per season type (archery, firearm/gun, muzzleloader, youth), taken from the state wildlife agency's own published season table. Dates change every year, many states set them by formula ('Saturday before Thanksgiving'), and unit-level exceptions are common \u2014 so the unaided answer is usually last year's date or a content-mill guess. Each record carries the statewide date range as printed and a flag when the agency's page shows unit/zone variation. Answers 'when does gun deer season open in Wisconsin in 2026?', 'is archery season still open in Pennsylvania in December?', and 'do Wisconsin and Minnesota firearm seasons overlap?'",
-      "records": 60,
-      "last_verified": "2026-11-15",
+      "description": "The 2026\u201327 deer season dates for 20 US states \u2014 Arkansas, Illinois, Indiana, Iowa, Kansas, Kentucky, Maine, Michigan, Minnesota, Missouri, New Hampshire, New York, North Carolina, Ohio, Oklahoma, Pennsylvania, Tennessee, Texas, West Virginia and Wisconsin \u2014 one record per state per season type (archery, firearm/gun, muzzleloader, youth), taken from the state wildlife agency's own published season table. Dates change every year, many states set them by formula ('Saturday before Thanksgiving'), and unit-level exceptions are common \u2014 so the unaided answer is usually last year's date or a content-mill guess. Each record carries the statewide date range as printed and a flag when the agency's page shows unit/zone variation. Answers 'when does gun deer season open in Wisconsin in 2026?', 'is archery season still open in Pennsylvania in December?', and 'do Wisconsin and Minnesota firearm seasons overlap?'",
+      "records": 136,
+      "last_verified": "2026-12-11",
       "url": "https://referencesource.org/deer-season-dates-by-state/",
       "data": "https://referencesource.org/deer-season-dates-by-state/data.json"
     },
@@ -531,7 +531,7 @@
       "title": "DOT hazmat placarding requirements by hazard class (any-quantity vs. 1,001 lb threshold)",
       "description": "A shipment of hazardous material must be placarded on the transport vehicle, and which placard applies -- and whether it is required at any quantity or only once the aggregate gross weight of that class crosses 1,001 lb (454 kg) -- is fixed by two tables in one regulation, 49 CFR 172.504(e). Table 1's eight categories (explosives 1.1-1.3, poison gas, dangerous-when-wet, temperature-controlled organic peroxide, poison-inhalation-hazard, radioactive) require the named placard regardless of quantity. Table 2's fifteen require it only above 1,001 lb -- but that exception is a highway/rail exception that does not reach bulk packagings, which need a placard at any quantity, so every record carries the general rule and the exception's own scope alongside the number. Each record is one hazard-class / placard pairing. Answers 'do I need to placard this shipment', 'how much of this hazard class triggers a placard', 'which placard goes with hazard class 5.1'.",
       "records": 23,
-      "last_verified": "2026-08-19",
+      "last_verified": "2026-12-11",
       "url": "https://referencesource.org/dot-hazmat-placarding-thresholds/",
       "data": "https://referencesource.org/dot-hazmat-placarding-thresholds/data.json"
     },
@@ -576,7 +576,7 @@
       "title": "State drug price transparency reporting thresholds, triggers, and penalties for pharmaceutical manufacturers",
       "description": "State-by-state comparison of the dollar thresholds and percentage-increase triggers that require pharmaceutical manufacturers to report drug pricing information to state regulatory agencies. As of 2026, approximately 23 US states have enacted drug price transparency laws, each with different WAC (wholesale acquisition cost) thresholds for new drugs, different percentage-increase triggers for existing drugs, different reporting timeframes, and different penalty structures. Each record is one state with its reporting thresholds. Answers 'at what price or price increase must I report in [state]', 'what is the penalty for not reporting in [state]', and 'which states require drug price transparency reporting'.",
       "records": 10,
-      "last_verified": "2026-12-06",
+      "last_verified": "2026-12-11",
       "url": "https://referencesource.org/drug-price-transparency-thresholds/",
       "data": "https://referencesource.org/drug-price-transparency-thresholds/data.json"
     },
@@ -648,7 +648,7 @@
       "title": "EPA national recommended water quality criteria for human health: pollutant concentration thresholds",
       "description": "EPA Section 304(a) recommended human health ambient water quality criteria for 127 pollutants. For each pollutant: the CAS number, the 'water + organism' threshold in \u00b5g/L (for waters that are both a drinking-water source and support aquatic life), the 'organism only' threshold (for waters not used as drinking-water sources), the year EPA published that pollutant's criterion, and EPA's own note on the criterion where the table carries one. The publication year is worth reading before the number is used: it runs from 1980 to 2019, so two values sitting in the same column can be nearly four decades apart in vintage, and seven rows carry no criterion at all (an em dash), three of them draft PFAS entries. The note is where EPA says what the number means \u2014 most often that the criterion is set at a one-in-a-million (10-6) cancer risk and that the decimal point may be moved for a different risk level, or that EPA has also issued an enforceable Maximum Contaminant Level for the same pollutant, or that the organoleptic (taste and odour) criterion may be stricter than the health one. These are recommendations for states adopting water quality standards, NOT enforceable MCLs (which are in drinking-water-contaminant-limits). Used by environmental consultants writing NPDES permits, state agencies setting water quality standards, and industrial dischargers determining compliance. Note: this is a mirror of one EPA table. The stronger juxtaposition version comparing EPA recommended values with state-adopted criteria would not be a mirror, because states adopt different numbers for the same pollutant.",
       "records": 127,
-      "last_verified": "2026-12-06",
+      "last_verified": "2026-12-11",
       "url": "https://referencesource.org/epa-water-quality-criteria-human-health/",
       "data": "https://referencesource.org/epa-water-quality-criteria-human-health/data.json"
     },
@@ -792,7 +792,7 @@
       "title": "Which FedRAMP Rev5 baseline contains which NIST SP 800-53 control: Class B, Class C and Class D, in FedRAMP's own words",
       "description": "This quotes published rules. It is not legal or compliance advice and does not tell you whether your system complies. A FedRAMP baseline is a SELECTION out of NIST SP 800-53 Rev 5, not a document of its own: FedRAMP names a subset of NIST's controls and says a cloud service certified at a given class has to address it. One record here is one control, carrying the line FedRAMP's own control reference prints under it \u2014 'FedRAMP Rev5 Baselines: Class B Class C Class D' \u2014 as the record's quote, so a reader or an agent handed a control number learns which baselines contain it and nothing else. 409 of the 1,014 active controls and control enhancements in the catalogue FedRAMP's reference is built from are in at least one Rev5 baseline: 155 in Class B, 322 in Class C and 409 in Class D. The baselines are nested as published \u2014 the three lines that exist are 'Class B Class C Class D' (155), 'Class C Class D' (167) and 'Class D' (87), so no control is in Class B without also being in Class C and Class D. THE NAMES ARE NOT LOW, MODERATE AND HIGH ANY MORE, and that is the first thing to know: under the FedRAMP Consolidated Rules for 2026 the published Rev5 baselines are Class B, Class C and Class D, and FedRAMP's own page refuses the equivalence a reader reaches for \u2014 'Agencies should not treat Certification Classes as one-for-one replacements for Low, Moderate, or High impact levels.' Every record carries that sentence as a field of its own. Nowhere does this dataset say Class B means Low; printing the three old names over the three new ones would be our assertion on exactly the question a reader would act on, and the old OSCAL baseline profiles that carried those names (github.com/GSA/fedramp-automation) return 404 and are not a live source for anything. What the control itself REQUIRES is NIST's text and is published separately, one provision at a time, in /security-compliance-controls/, keyed by the citable identifier each record here carries as nist_citation ('MP-6(3)'); nothing here republishes a requirement. It never says that any system is compliant, certified, adequate or ready, and it states no opinion about which class a reader should seek: it says which controls the publisher's own page lists under each baseline. A control in NONE of the three baselines has no record at all, by design rather than as a gap \u2014 605 of the 1,014 are in none, including every control in the Program Management (37) and Personally Identifiable Information Processing and Transparency (21) families \u2014 because the honest shape of 'which controls each baseline contains' is a record per control one of them contains.",
       "records": 409,
-      "last_verified": "2026-12-06",
+      "last_verified": "2026-12-11",
       "url": "https://referencesource.org/fedramp-rev5-baseline-controls/",
       "data": "https://referencesource.org/fedramp-rev5-baseline-controls/data.json"
     },
@@ -882,7 +882,7 @@
       "title": "FLSA overtime exemption duties tests by category (29 CFR Part 541)",
       "description": "Whether a salaried employee is exempt from federal overtime pay turns on two independent tests under 29 CFR Part 541 \u2014 a salary-level test and a duties test \u2014 and the duties test is a different, itemized checklist for each exemption category. Compliance blogs widely publish the salary number ($684/week, $107,432/year HCE) but not the itemized duties criteria for each category quoted directly from the regulation in one place. Each record is one exemption category \u2014 executive, administrative, learned professional, creative professional, teaching professional, practice of law or medicine, computer employee, outside sales, highly compensated employee \u2014 carrying its own general-rule duties test quoted from its section of 29 CFR 541, plus the salary or compensation basis that applies to it (including the lower territorial rates, the computer-employee hourly alternative, and the three categories that have no salary test at all). Answers 'does a salaried manager automatically qualify for the executive exemption', 'what is the duties test for the administrative exemption', 'can a computer employee be paid hourly and still be exempt', 'does a teacher or a doctor have to meet the salary threshold', 'what salary level applies in Puerto Rico or American Samoa'.",
       "records": 9,
-      "last_verified": "2026-08-19",
+      "last_verified": "2026-12-11",
       "url": "https://referencesource.org/flsa-overtime-exemption-duties-tests/",
       "data": "https://referencesource.org/flsa-overtime-exemption-duties-tests/data.json"
     },
@@ -1044,7 +1044,7 @@
       "title": "2027 health insurance open enrollment deadlines by state",
       "description": "Open enrollment for 2027 marketplace health coverage ends on 15 January 2027 in the 29 states that enrol through HealthCare.gov, but eight of the 22 state-run marketplaces close on a different date: Idaho closed on 15 December 2026, Vermont closes 28 December, Nevada 31 December, Massachusetts 23 January, Virginia 29 January, and the District of Columbia, New Jersey and Rhode Island 31 January. The deadline for coverage starting 1 January 2027 is 15 December in most states, 23 December in Massachusetts and 31 December in California, New Jersey and Oregon. One record per state and the District of Columbia gives the start, both deadlines, where to enrol, and the marketplace's own sentence saying so.",
       "records": 51,
-      "last_verified": "2026-12-11",
+      "last_verified": "2026-08-13",
       "url": "https://referencesource.org/health-insurance-open-enrollment-deadlines/",
       "data": "https://referencesource.org/health-insurance-open-enrollment-deadlines/data.json"
     },
@@ -1124,7 +1124,7 @@
       "slug": "icann-registrar-accreditation-status",
       "title": "Domain registrar accreditation status and ICANN enforcement history, by IANA ID",
       "description": "Whether a domain name registrar is still ICANN-accredited, and what enforcement action ICANN has taken against it. Each record is one registrar identified by its IANA registrar ID, carrying the accreditation status IANA publishes ('Accredited', 'Terminated', 'Reserved') and, where one exists, the dated ICANN Contractual Compliance notice ('Notice of Breach', 'Notice of Suspension', 'Notice of Termination', 'Notice of Non-Renewal') with the date and the notice PDF. Answers 'is my domain registrar still ICANN accredited', 'which registrars lost their accreditation in 2026', 'is IANA ID 3221 accredited', 'what happens to my domain if my registrar is terminated', and 'has this registrar been issued a breach notice'. The two authorities publish complementary halves and neither publishes the other's: IANA states a registrar is Terminated but never says when or why, and ICANN dates every enforcement action but never states current status. A registrar termination triggers a bulk transfer of every domain under it, so the answer is consequential and it changes several times a year.",
-      "records": 4547,
+      "records": 4549,
       "last_verified": "2026-10-26",
       "url": "https://referencesource.org/icann-registrar-accreditation-status/",
       "data": "https://referencesource.org/icann-registrar-accreditation-status/data.json"
@@ -1375,7 +1375,7 @@
     {
       "slug": "microsoft-support-end-dates",
       "title": "Microsoft end-of-support dates: mainstream, extended and paid ESU",
-      "description": "Windows Server 2016 extended support ends 13 January 2027, SQL Server 2017 13 October 2027, Windows Server 2019 10 January 2029, SQL Server 2019 9 January 2030, Windows Server 2022 15 October 2031, SQL Server 2022 12 January 2033, Windows Server 2025 15 November 2034. Windows Server 2012 and 2012 R2 left extended support on 11 October 2023 and their last paid ESU year ended 14 October 2026; SQL Server 2016 left extended support on 15 July 2026 with paid ESU to 17 July 2029. Every date is read from that product's own page in Microsoft's Fixed Lifecycle Policy index at learn.microsoft.com/lifecycle/products: the Mainstream End Date and Extended End Date exactly as Microsoft's own Support Dates table prints them, and, where Microsoft sells Extended Security Updates after the Extended End Date, the day the last paid ESU year ends. Answers 'when does Windows Server 2016 go end of support', 'is Windows Server 2022 still in mainstream support', 'how long can I buy ESU for SQL Server 2016' and 'is there any paid support left for Windows Server 2012 R2'.",
+      "description": "Windows Server 2016 extended support ends 12 January 2027, SQL Server 2017 12 October 2027, Windows Server 2019 9 January 2029, SQL Server 2019 8 January 2030, Windows Server 2022 14 October 2031, SQL Server 2022 11 January 2033, Windows Server 2025 14 November 2034. Windows Server 2012 and 2012 R2 left extended support on 10 October 2023 and their last paid ESU year ended 13 October 2026; SQL Server 2016 left extended support on 14 July 2026 with paid ESU to 17 July 2029. Corrected 12 December 2026: most of these dates were first published one day late. Every date is read from that product's own page in Microsoft's Fixed Lifecycle Policy index at learn.microsoft.com/lifecycle/products: the Mainstream End Date and Extended End Date as that page shows them in Pacific Time, with the timestamp its markup holds quoted beside each, and, where Microsoft sells Extended Security Updates after the Extended End Date, the day the last paid ESU year ends. Answers 'when does Windows Server 2016 go end of support', 'is Windows Server 2022 still in mainstream support', 'how long can I buy ESU for SQL Server 2016' and 'is there any paid support left for Windows Server 2012 R2'.",
       "records": 10,
       "last_verified": "2026-12-10",
       "url": "https://referencesource.org/microsoft-support-end-dates/",
@@ -1683,7 +1683,7 @@
       "title": "PostgreSQL extension compatibility with PostgreSQL major versions",
       "description": "Which major versions of PostgreSQL a popular server extension supports, taken from that extension's own documentation, README or changelog -- not from any one cloud vendor's managed-service certification list. Before upgrading a self-hosted PostgreSQL server, an operator running several extensions has to check every extension's supported range separately, because dropping support for an old PostgreSQL version and adding support for a new one happen on each extension's own schedule, not in step with Postgres itself or with each other. Cloud vendors (Azure, AWS/Aurora, DigitalOcean, Alibaba) each publish their own extension-by-version table, but that shows what the vendor has certified for its managed service, which lags or diverges from what the extension's own maintainers say it supports; no vendor-neutral page was found that cites each extension's own documentation. Some projects state a range in one sentence; others state only that a particular release added or dropped a PostgreSQL version, and the range has to be read off those entries. Both are recorded here, and which one a record rests on is visible from its quote.",
       "records": 9,
-      "last_verified": "2026-12-05",
+      "last_verified": "2026-11-26",
       "url": "https://referencesource.org/postgres-extension-postgresql-version-compatibility/",
       "data": "https://referencesource.org/postgres-extension-postgresql-version-compatibility/data.json"
     },
@@ -2043,7 +2043,7 @@
       "title": "Certificate of need programs by US state",
       "description": "Which US states operate a certificate-of-need (CON) program for healthcare facilities, and what each program regulates. Each record is one state or DC: whether a CON program exists, which facility types are subject to review, whether any moratorium applies, and the statute citation. Answers 'does [state] require a certificate of need at all' and 'is [a hospital / an ambulatory surgery centre / a nursing home] reviewable in [state]'. This asset does not carry dollar thresholds: for the capital expenditure amount that triggers review, read from each state's own statute, see con-capital-expenditure-thresholds-by-state.",
       "records": 51,
-      "last_verified": "2026-12-05",
+      "last_verified": "2026-12-11",
       "url": "https://referencesource.org/state-certificate-of-need-programs/",
       "data": "https://referencesource.org/state-certificate-of-need-programs/data.json"
     },
@@ -2070,7 +2070,7 @@
       "title": "State construction defect statute of limitations and statute of repose periods",
       "description": "Can I still sue for this construction defect? Every US state sets two independent clocks: the statute of limitations (SOL \u2014 typically 2-6 years from discovery of the defect) and the statute of repose (SOR \u2014 typically 6-15 years from substantial completion, regardless of discovery). Both must be alive to file a claim. California gives 4 years SOL latent / 10 years SOR. Colorado gives 2 years SOL / 6 years SOR. New York has NO statute of repose for buildings. Getting this wrong means losing the right to file entirely. One record per state, sourced from the state's own statute. Answers 'construction defect statute of limitations by state', 'statute of repose for construction in Texas', 'how long can I sue for a building defect'. Adjacent to mechanics-lien-deadlines and construction-retainage-limits.",
       "records": 20,
-      "last_verified": "2026-12-05",
+      "last_verified": "2026-12-11",
       "url": "https://referencesource.org/state-construction-defect-limitations-periods/",
       "data": "https://referencesource.org/state-construction-defect-limitations-periods/data.json"
     },
@@ -2124,7 +2124,7 @@
       "title": "State employment law headcount triggers that deviate from federal thresholds",
       "description": "Employee-count thresholds at which state-specific employment laws kick in, focusing on where states deviate from the federal floor. Each record is one state and one law category (mini-COBRA, mini-WARN, state anti-discrimination, state family leave, workers compensation), giving the state's threshold, the federal threshold for comparison, how they differ, and the statute citation. Answers 'at how many employees does [state law] start applying in [state]' and 'does [state] have a mini-COBRA / mini-WARN / state family leave law'. Companion to the existing regulatory-threshold-triggers asset which covers federal thresholds only.",
       "records": 66,
-      "last_verified": "2026-12-05",
+      "last_verified": "2026-12-11",
       "url": "https://referencesource.org/state-employment-law-headcount-triggers/",
       "data": "https://referencesource.org/state-employment-law-headcount-triggers/data.json"
     },
@@ -2133,7 +2133,7 @@
       "title": "State insurance mandates for fertility treatment and IVF coverage",
       "description": "Which US states require private health insurers to cover fertility diagnosis, treatment, or preservation, and the specific terms of each mandate. Each record is one state, stating the mandate type (treatment, preservation only, or offer/cover distinction), which treatments are covered (IVF, GIFT, ZIFT, fertility preservation), cycle or dollar limits, age restrictions, employer-size thresholds, self-insured plan exemption status, religious employer exemption, effective date, and the statute citation. As of 2026, 25 states plus DC require some form of fertility coverage, but the variation is enormous: California (SB 729, effective January 2026) mandates IVF in large group plans with no cycle limit; Arkansas caps lifetime coverage at $15,000 and requires trying cheaper treatments first; Delaware covers six egg retrievals but only for iatrogenic infertility; several states mandate only fertility preservation for cancer patients. Self-insured employer plans (covering ~65% of workers with job-based insurance) are exempt from all state mandates under federal ERISA. Answers 'does my state require insurance to cover IVF', 'how many IVF cycles does my state mandate', 'does the fertility mandate apply to my employer', and 'what are the age limits for mandated fertility coverage in [state]'.",
       "records": 26,
-      "last_verified": "2026-12-05",
+      "last_verified": "2026-12-11",
       "url": "https://referencesource.org/state-fertility-insurance-mandates/",
       "data": "https://referencesource.org/state-fertility-insurance-mandates/data.json"
     },
@@ -2169,7 +2169,7 @@
       "title": "State Insurance Department Complaint Index by Company",
       "description": "Every state insurance department publishes, for each licensed insurer and line of business, how many complaints consumers filed against that company and how much premium the company wrote in that state, together with its own summary figure comparing the two. Nobody publishes it across states. Each regulator uses its own file format, its own line-of-business names, its own schedule \u2014 and, the part that catches people out, its own arithmetic. Indiana's \"Complaint Index\" is the company's share of all complaints divided by its share of all premium written in Indiana, so 1.00 is the state average. Michigan's \"Complaint Ratio\" is complaints per $1 million of written premium, which is a different quantity on a different scale with no meaning at 1.00. Putting those two in one column without saying so would get the asset's whole point wrong. So every record here carries the complaint count and the premium alongside the state's published figure, and quotes the state's own heading for that figure. The raw counts compare across states; the summary figures do not.",
       "records": 622,
-      "last_verified": "2026-12-05",
+      "last_verified": "2026-12-11",
       "url": "https://referencesource.org/state-insurance-complaint-index-by-company/",
       "data": "https://referencesource.org/state-insurance-complaint-index-by-company/data.json"
     },
@@ -2178,7 +2178,7 @@
       "title": "State insurer-of-last-resort programs \u2014 FAIR Plan / Citizens eligibility and coverage limits",
       "description": "When private insurers won't write a property in a wildfire or hurricane state, the state's residual-market insurer (a FAIR Plan or a corporation like Florida's Citizens) is the fallback \u2014 but the dollar limits and the rule that determines who is even eligible differ by state and are stated only in that state's own statute or program announcement. Each record is one state's program, carrying its coverage-category limit and, where the source states one, the rule that makes a property ineligible. Answers 'what's the maximum FAIR Plan payout in California', 'why would Florida Citizens turn down my house', 'which states cap eligibility by a dollar replacement-cost figure vs. a pricing-comparison rule'.",
       "records": 32,
-      "last_verified": "2026-12-05",
+      "last_verified": "2026-12-11",
       "url": "https://referencesource.org/state-insurer-of-last-resort-coverage-limits/",
       "data": "https://referencesource.org/state-insurer-of-last-resort-coverage-limits/data.json"
     },
@@ -2286,7 +2286,7 @@
       "title": "State public works payment bond requirements (Little Miller Acts)",
       "description": "Do I need a payment bond on this public works project, and what are the deadlines? Every US state has a 'Little Miller Act' requiring bonds on public construction contracts, but the contract value that triggers the requirement, the bond amount, the notice a subcontractor must serve to preserve a claim, and the deadline for suing on the bond all differ by state. One record per state and territory, each carrying that state's own statutory citation, plus a federal Miller Act row for comparison. Coverage is payment bond law; a performance bond threshold is recorded only for the handful of states whose source states one. States answer the contract-value question in two different ways and the record says which: 'Payment bond required above' is a figure the source states a bond IS required at or above, and 'Contracts excluded' is a figure or class the source states is outside the requirement, or that the public body may waive. A job just above a 'Contracts excluded' figure is bonded. Answers 'Little Miller Act thresholds by state', 'do I need a bond on a $75,000 public project in Virginia', 'state payment bond requirements for construction', 'payment bond claim deadline by state'. Adjacent to mechanics-lien-deadlines, construction-retainage-limits, and construction-prompt-payment-deadlines.",
       "records": 53,
-      "last_verified": "2026-12-05",
+      "last_verified": "2026-12-11",
       "url": "https://referencesource.org/state-public-works-bond-thresholds/",
       "data": "https://referencesource.org/state-public-works-bond-thresholds/data.json"
     },
@@ -2295,7 +2295,7 @@
       "title": "State Residential Radon Disclosure, Testing, and Certification Requirements",
       "description": "State laws governing radon in residential real estate transactions vary dramatically. Some states require sellers to disclose known radon test results (Florida, Illinois, New Jersey). Others fold radon into broader environmental hazard disclosure forms (California, Colorado). Some mandate that radon measurement professionals be certified or licensed; others have no licensing requirement. EPA recommends 4 pCi/L as the action level but this is not a legal standard \u2014 state action levels may differ. This table gives the disclosure requirement, testing mandate, professional certification requirement, action level, and statute citation for each state.",
       "records": 41,
-      "last_verified": "2026-12-05",
+      "last_verified": "2026-12-11",
       "url": "https://referencesource.org/state-radon-disclosure-requirements/",
       "data": "https://referencesource.org/state-radon-disclosure-requirements/data.json"
     },
@@ -2313,7 +2313,7 @@
       "title": "State Right-to-Repair Laws: Coverage, Requirements, and Effective Dates",
       "description": "Which US states have enacted right-to-repair laws, what products each law covers (electronics, agricultural equipment, powered wheelchairs, automobiles), the price threshold above which parts and documentation must be provided, whether parts-pairing is prohibited, the enforcement mechanism (state AG only vs. private right of action), penalty amounts, and the effective date. As of August 2026, at least 8 states have enacted laws and 28+ have pending legislation.",
       "records": 6,
-      "last_verified": "2026-12-05",
+      "last_verified": "2026-12-11",
       "url": "https://referencesource.org/state-right-to-repair-laws/",
       "data": "https://referencesource.org/state-right-to-repair-laws/data.json"
     },
@@ -2322,7 +2322,7 @@
       "title": "State conformity to federal Section 179 and bonus depreciation rules",
       "description": "Whether each US state conforms to the federal Section 179 expensing limit and the 100% bonus depreciation deduction, and what state-specific caps or add-back rules apply when it does not. Each record is one state, stating its conformity status for both Section 179 and bonus depreciation, the state's own Section 179 dollar cap if different from federal, whether the state requires a bonus depreciation add-back, the depreciation method the state uses instead, and a statute or administrative citation. The federal Section 179 limit for 2026 is $2,560,000 with a $4,090,000 phase-out; 100% bonus depreciation was made permanent by the One Big Beautiful Bill Act (January 2025). At least a dozen states decouple from bonus depreciation (California, New York, New Jersey, Pennsylvania, Massachusetts, DC, Connecticut, Maryland, Tennessee, North Carolina, Indiana, Wisconsin among others), and several cap Section 179 far below the federal limit (California: $25,000; New Jersey: $25,000; Pennsylvania: not allowed for corporate income tax). A $480,000 equipment purchase in California produces roughly $51,000 in extra state tax in year one. Answers 'does my state allow bonus depreciation', 'what is the Section 179 limit in [state]', 'do I have to add back bonus depreciation on my state return', and 'which states decouple from federal depreciation rules'.",
       "records": 51,
-      "last_verified": "2026-12-05",
+      "last_verified": "2026-12-11",
       "url": "https://referencesource.org/state-section-179-bonus-depreciation-conformity/",
       "data": "https://referencesource.org/state-section-179-bonus-depreciation-conformity/data.json"
     },
@@ -2457,7 +2457,7 @@
       "title": "TLS certificate and CA requirement effective dates (CA/Browser Forum, Chrome, Mozilla)",
       "description": "Maximum TLS certificate lifetime: 200 days from 15 Mar 2026, 100 days from 15 Mar 2027, 47 days from 15 Mar 2029. Domain validation reuse falls the same days \u2014 200, then 100, then 10. 50 dated requirements from the CA/Browser Forum, Chrome and Mozilla root programs. Forward-dated schedule of when each TLS certificate and certificate authority requirement takes effect, and which programme it binds. Each record is one requirement with its effective date, the Baseline Requirements section it amends, and the authority imposing it. Covers the CA/Browser Forum TLS Baseline Requirements effective-date table, the Google Chrome Root Program policy, and the Mozilla Root Store Policy. Answers 'when does the 200 day certificate lifetime take effect', 'TLS certificate maximum validity 100 days date', '47 day certificates 2029 timeline', 'when does domain validation reuse drop to 200 days', 'SC-081 phased schedule', and 'when do CAs have to do DNSSEC validation'. The dates changed recently and change again with every ballot, so an answer from model memory describes a world that has already moved; the maximum subscriber certificate validity drops to 200 days on 2026-03-15 and to 100 days on 2027-03-15, and the domain-validation reuse period and the subject-identity reuse period fall on different schedules to each other.",
       "records": 49,
-      "last_verified": "2026-12-05",
+      "last_verified": "2026-12-11",
       "url": "https://referencesource.org/tls-certificate-requirement-effective-dates/",
       "data": "https://referencesource.org/tls-certificate-requirement-effective-dates/data.json"
     },
@@ -2466,7 +2466,7 @@
       "title": "Toll transponder interoperability: which pass works in which states",
       "description": "For each US toll transponder programme (E-ZPass, SunPass and SunPass PRO, TxTag and the Central US partners, and the rest as their pages prove reachable): the states and networks where that transponder is accepted, from the operating agency's own interoperability page with a verbatim quote. No authority maintains the national matrix \u2014 the E-ZPass Group's member list sits behind an agency login, and the only assembled versions are toll-calculator vendors' blog posts. The answers cross-cut: SunPass PRO works on E-ZPass roads in 19 states but the plain SunPass Mini works in only six; a TxTag works in Kansas and Oklahoma but not on E-ZPass roads; Florida's Turnpike accepts E-ZPass but only via specific transponder models. Answers 'will my E-ZPass work in Florida', 'which toll pass should I get for a Texas-to-Chicago drive', and 'does SunPass work in Georgia'. One record per transponder-programme statement of acceptance, quoting the agency page.",
       "records": 16,
-      "last_verified": "2026-12-05",
+      "last_verified": "2026-12-11",
       "url": "https://referencesource.org/toll-transponder-interoperability/",
       "data": "https://referencesource.org/toll-transponder-interoperability/data.json"
     },
@@ -2475,7 +2475,7 @@
       "title": "Maximum legal vehicle size and weight limits by US state",
       "description": "For 32 US states so far, the maximum legal width, height, semitrailer length and gross weight a vehicle plus load may have on state highways before an oversize/overweight permit is required, each value quoted from the state's own statute or DOT/DMV page. Height is the limit that changes at the state line: 13 feet 6 inches across most of the East and Midwest (Florida, Ohio, Virginia, Michigan, Iowa), 14 feet in the West and in North Carolina, 14 feet 6 inches in Nebraska and 15 feet in Alaska. Width is 102 inches (8 feet 6 inches) nearly everywhere, but Hawaii allows nine feet and Arizona, Michigan and West Virginia still write 96 inches as the general rule with 102 on designated highways. Semitrailer length runs from 48 feet (Connecticut, Maryland, Minnesota, Wisconsin, West Virginia) through 53 feet to 57 feet 6 inches in Arizona and 59 feet in Texas. Answers 'how tall can a truck be in [state]', 'what is the maximum legal trailer length in [state]', and 'at what point do I need an oversize permit in [state]'. Values verbatim from statute or the agency page; the many exceptions (auto transporters, designated highways, safety devices, RVs) stay in the source quote, not in extra fields.",
       "records": 32,
-      "last_verified": "2026-11-15",
+      "last_verified": "2026-12-11",
       "url": "https://referencesource.org/truck-size-weight-limits-by-state/",
       "data": "https://referencesource.org/truck-size-weight-limits-by-state/data.json"
     },
@@ -2484,7 +2484,7 @@
       "title": "EPA TSCA Section 6 chemical risk management status: prohibitions, effective dates, and exemptions",
       "description": "Status of EPA risk management rules for chemicals found to present unreasonable risk under TSCA Section 6. Each record is one chemical with its current rule status (proposed/final/effective), effective dates for prohibitions, specific uses prohibited, and any exemptions or compliance date extensions. Currently covers ~11 chemicals under Section 6(a) active risk management plus 5 PBT chemicals under Section 6(h). The pipeline has 20+ more chemicals in risk evaluation. Answers 'is [chemical] being regulated under TSCA?', 'when does the prohibition on methylene chloride take effect?', 'which uses of TCE are exempt?', and 'what is the current rule status for 1-bromopropane?'",
       "records": 16,
-      "last_verified": "2026-12-05",
+      "last_verified": "2026-12-11",
       "url": "https://referencesource.org/tsca-section-6-chemical-risk-management-status/",
       "data": "https://referencesource.org/tsca-section-6-chemical-risk-management-status/data.json"
     },
@@ -2502,7 +2502,7 @@
       "title": "Unemployment insurance: maximum weekly benefit and weeks of duration by US state",
       "description": "For each US state: the maximum (and minimum, where stated) weekly unemployment benefit amount, the maximum number of payable weeks, and \u2014 where the state uses one \u2014 the sliding-scale rule that ties duration to the state unemployment rate. Answers 'how much is unemployment in [state]', 'how many weeks of unemployment can I get in [state]', and 'what is the maximum unemployment benefit in [state]'. The claimant-side counterpart to the employer-side wage-base asset proposed 2026-08-17. The confident-wrong conditions are strong: Texas's cap moved from $591 to $605 in October 2025 (indexed annually, so any trained-in figure decays every October); several states no longer offer the 'standard' 26 weeks (NC and FL are at 12, tied to the unemployment rate by formula), and page one is entirely content mills (savingtoinvest, layoffcalc, remotelaws) \u2014 the DOL comparison of state UI laws is an annual PDF, not an agent-reachable page. One authority per record: the state workforce agency's own page or the state statute. Record the duration formula verbatim where one exists \u2014 the formula is the fact that generic answers flatten.",
       "records": 6,
-      "last_verified": "2026-12-05",
+      "last_verified": "2026-12-11",
       "url": "https://referencesource.org/ui-weekly-benefit-and-duration-by-state/",
       "data": "https://referencesource.org/ui-weekly-benefit-and-duration-by-state/data.json"
     },

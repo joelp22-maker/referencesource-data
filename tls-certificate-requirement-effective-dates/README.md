@@ -6,7 +6,7 @@ Maximum TLS certificate lifetime: 200 days from 15 Mar 2026, 100 days from 15 Ma
 
 | | |
 |---|---|
-| Last verified | 2026-12-05 |
+| Last verified | 2026-12-11 |
 | Re-check due | 2027-02-24 |
 | Records | 49 |
 | Machine-readable | [`data.json`](data.json) · [changes feed](https://referencesource.org/tls-certificate-requirement-effective-dates/changes.xml) |

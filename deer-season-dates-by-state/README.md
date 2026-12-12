@@ -1,14 +1,14 @@
 # Deer hunting season dates by state, 2026–27: archery, firearm and muzzleloader seasons from state wildlife agencies
 
-The 2026–27 deer season dates for nine US states — Indiana, Minnesota, Missouri, New York, Ohio, Pennsylvania, Tennessee, Texas and Wisconsin — one record per state per season type (archery, firearm/gun, muzzleloader, youth), taken from the state wildlife agency's own published season table. Dates change every year, many states set them by formula ('Saturday before Thanksgiving'), and unit-level exceptions are common — so the unaided answer is usually last year's date or a content-mill guess. Each record carries the statewide date range as printed and a flag when the agency's page shows unit/zone variation. Answers 'when does gun deer season open in Wisconsin in 2026?', 'is archery season still open in Pennsylvania in December?', and 'do Wisconsin and Minnesota firearm seasons overlap?'
+The 2026–27 deer season dates for 20 US states — Arkansas, Illinois, Indiana, Iowa, Kansas, Kentucky, Maine, Michigan, Minnesota, Missouri, New Hampshire, New York, North Carolina, Ohio, Oklahoma, Pennsylvania, Tennessee, Texas, West Virginia and Wisconsin — one record per state per season type (archery, firearm/gun, muzzleloader, youth), taken from the state wildlife agency's own published season table. Dates change every year, many states set them by formula ('Saturday before Thanksgiving'), and unit-level exceptions are common — so the unaided answer is usually last year's date or a content-mill guess. Each record carries the statewide date range as printed and a flag when the agency's page shows unit/zone variation. Answers 'when does gun deer season open in Wisconsin in 2026?', 'is archery season still open in Pennsylvania in December?', and 'do Wisconsin and Minnesota firearm seasons overlap?'
 
-**60 records.** Canonical, always-current version: [https://referencesource.org/deer-season-dates-by-state/](https://referencesource.org/deer-season-dates-by-state/)
+**136 records.** Canonical, always-current version: [https://referencesource.org/deer-season-dates-by-state/](https://referencesource.org/deer-season-dates-by-state/)
 
 | | |
 |---|---|
-| Last verified | 2026-11-15 |
+| Last verified | 2026-12-11 |
 | Re-check due | 2027-06-03 |
-| Records | 60 |
+| Records | 136 |
 | Machine-readable | [`data.json`](data.json) · [changes feed](https://referencesource.org/deer-season-dates-by-state/changes.xml) |
 
 Every record carries `source` (the page it came from) and `source_quote` (the exact line on that page which states it), so any value here can be checked without asking us. Where a source does not state something the row is omitted rather than guessed.

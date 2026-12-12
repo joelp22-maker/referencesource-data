@@ -6,7 +6,7 @@ This quotes published rules. It is not legal or compliance advice and does not t
 
 | | |
 |---|---|
-| Last verified | 2026-12-06 |
+| Last verified | 2026-12-11 |
 | Re-check due | 2027-01-04 |
 | Records | 409 |
 | Machine-readable | [`data.json`](data.json) · [changes feed](https://referencesource.org/fedramp-rev5-baseline-controls/changes.xml) |
