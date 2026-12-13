@@ -6,8 +6,8 @@ Open enrollment for 2027 marketplace health coverage ends on 15 January 2027 in 
 
 | | |
 |---|---|
-| Last verified | 2026-08-13 |
-| Re-check due | 2026-11-11 |
+| Last verified | 2026-12-11 |
+| Re-check due | 2027-03-11 |
 | Records | 51 |
 | Machine-readable | [`data.json`](data.json) · [changes feed](https://referencesource.org/health-insurance-open-enrollment-deadlines/changes.xml) |
 

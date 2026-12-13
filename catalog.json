@@ -107,8 +107,8 @@
       "slug": "asbestos-notification-requirements-by-state",
       "title": "Asbestos Abatement Notification Requirements, Thresholds, and Fees by State",
       "description": "Notification requirements for asbestos abatement and demolition projects vary by state. The federal NESHAP (40 CFR 61 Subpart M) requires 10 working days' notice for projects exceeding 260 linear feet, 160 square feet, or 35 cubic feet of regulated asbestos-containing material. States with delegated authority impose their own notification fees, advance-notice periods, material quantity thresholds, and exemptions. This table gives the notification trigger, advance-notice period, fee structure, and delegated authority for each state so a contractor knows what is required before starting work.",
-      "records": 45,
-      "last_verified": "2026-12-11",
+      "records": 52,
+      "last_verified": "2026-08-15",
       "url": "https://referencesource.org/asbestos-notification-requirements-by-state/",
       "data": "https://referencesource.org/asbestos-notification-requirements-by-state/data.json"
     },
@@ -342,7 +342,7 @@
       "title": "MAPA Professional glove chemical breakthrough times",
       "description": "Per-chemical breakthrough time, permeation level and degradation rating for all 25 MAPA Professional glove models that publish a chemical chart \u2014 the reusable chemical-protection range, the disposable range and the liquidproof range \u2014 drawn from MAPA's own published product pages. Each glove model's page lists a table of chemicals it has been tested against, with the CAS number, the breakthrough time in minutes (how long before the chemical passes through the glove material), the permeation level (an EN 374 scale), the test standard the result was measured under, and a degradation rating. Where MAPA lists the same chemical twice for one glove under two different test standards, both results are kept rather than one being chosen. Answers 'how long can I wear an Ultranitril 480 glove handling acetic acid' and 'which MAPA glove holds up against toluene' \u2014 questions where guessing wrong means a chemical burn. Scoped to MAPA only: no comparably-structured free source was found for any other glove manufacturer (Ansell, Showa and Honeywell/North publish the equivalent data only as PDFs or behind an interactive selector), so this does not yet answer 'which manufacturer's glove is best', only 'how does this MAPA model perform'.",
       "records": 753,
-      "last_verified": "2026-12-07",
+      "last_verified": "2026-12-12",
       "url": "https://referencesource.org/chemical-resistant-glove-breakthrough-times/",
       "data": "https://referencesource.org/chemical-resistant-glove-breakthrough-times/data.json"
     },
@@ -450,7 +450,7 @@
       "title": "Current CPSC consumer product recalls, with hazard and remedy",
       "description": "Every consumer product recall the U.S. Consumer Product Safety Commission announced in 2026, one record per recall, with the hazard CPSC states, the remedy it directs consumers to, how many units are affected, the incidents and injuries reported, the recalling firm and the country of manufacture -- each quoted from that recall's own page on cpsc.gov. CPSC's recall search at cpsc.gov/Recalls is the complete authoritative list for a person with a browser, but a scripted fetch of it gets only the search form and its category filters -- the recall results are loaded by JavaScript and are on no reading of the page (fetched 2026-09-01: HTTP 200, 66,088 characters, 160 occurrences of 'recall', not one of them a recall listing). So there is no way to enumerate recalls except through the REST API CPSC operates at saferproducts.gov. That API is used here as an index only -- to find the recalls and to cross-check what was parsed -- and never to supply a published value: individual recall pages on cpsc.gov are not blocked, so every record cites and quotes the original. Reading both renderings is what makes two things checkable that neither shows alone: the API's snapshot of a recall can lag the page after CPSC amends it (recall 26-698's page adds an Amazon ASIN and rewords the refund the API still describes the old way), and a recall's hazard and its remedy are separate facts that summaries routinely conflate. Answers 'has this product been recalled', 'what is the hazard with it', 'what do I do if I own one', and 'how many were sold'. A recall is a point-in-time announcement whose remedy details do get amended afterwards, so this is a monitored feed rather than a fixed table: stale_after_days is deliberately short, and a rebuild should pull a rolling recent window from the API and re-read the pages rather than backfilling the archive.",
       "records": 537,
-      "last_verified": "2026-11-13",
+      "last_verified": "2026-11-16",
       "url": "https://referencesource.org/cpsc-consumer-product-recalls-current/",
       "data": "https://referencesource.org/cpsc-consumer-product-recalls-current/data.json"
     },
@@ -504,7 +504,7 @@
       "title": "California DFPI Crypto Scam Tracker: every website and name with a complaint entry",
       "description": "Which crypto trading sites, apps, investment groups and look-alike domains have an entry on the Crypto Scam Tracker published by California's Department of Financial Protection and Innovation (DFPI), and what the entry says. Each record is one row of the tracker: the name or web address DFPI files it under, the website addresses it lists, the scam type DFPI assigns (fraudulent trading platform, pig butchering, imposter, investment group, crypto job, advance fee, romance, liquidity mining, asset recovery and others), and DFPI's account of the complaint in its own words, including its notes that a listed name is 'not to be confused with' a legitimate company of a similar name. Answers 'is [site].com legit', 'is [platform] on the California crypto scam tracker', 'has anyone reported [site] to a regulator', 'what did DFPI say about [platform]' and 'is [name] a scam or the real company'. What an entry is and is not: DFPI says the tracker is 'based on consumer complaints' and that it 'has not verified the losses reported by complainants'. An entry records that California residents complained to the state regulator about that name; it is not a court finding or an enforcement order. A site that is not here has no entry on the tracker, which says nothing about whether it is safe. DFPI prints the whole tracker as one table on one page, several hundred rows long, with no page per site, so a search for a site's name does not find its row. This dataset holds every row that names a site or a business as printed on 2026-12-06.",
       "records": 643,
-      "last_verified": "2026-12-07",
+      "last_verified": "2026-12-06",
       "url": "https://referencesource.org/dfpi-crypto-scam-tracker/",
       "data": "https://referencesource.org/dfpi-crypto-scam-tracker/data.json"
     },
@@ -522,7 +522,7 @@
       "title": "Medical conditions that disqualify a commercial driver under 49 CFR 391.41",
       "description": "The physical qualification standards every interstate commercial driver (truck or bus, CDL or not) must meet under 49 CFR 391.41(b), one record per numbered clause: diabetes treated with insulin, high blood pressure, epilepsy, respiratory dysfunction, cardiovascular disease, vision (20/40 acuity, 70-degree field, colour recognition), hearing (whispered voice at 5 feet or 40 dB average loss), and the rest of the thirteen. Answers 'can a diabetic driver get a CDL', 'what blood pressure disqualifies a truck driver', 'CDL hearing requirement', 'CDL vision requirement 20/40'. The regulation is short and stable, but its numbered clauses set exact numeric thresholds (decibels, Snellen ratios, degrees of visual field) that generalist summaries routinely round off or drop the exception clause from -- e.g. the insulin clause is not an absolute bar, it defers to the exemption program at 391.46, and a summary that omits that turns a conditional disqualification into an absolute one.",
       "records": 17,
-      "last_verified": "2026-08-31",
+      "last_verified": "2026-12-12",
       "url": "https://referencesource.org/dot-cdl-medical-disqualifying-conditions/",
       "data": "https://referencesource.org/dot-cdl-medical-disqualifying-conditions/data.json"
     },
@@ -549,7 +549,7 @@
       "title": "Tap drill size and drill-size decimal equivalents",
       "description": "Two related lookups machinists and hobbyists need together: (1) which tap drill to use for a given inch or metric thread (e.g. 1/4-20 UNC needs a #7 drill for approximately 75% thread engagement), and (2) the decimal-inch size of every number, letter, fraction and metric drill, so a shop can pick the nearest drill it actually owns. Two independent vendor sources are used for each table so a disagreement between them can be flagged rather than silently trusted. Answers 'what size do I drill before tapping 1/4-20', and 'what decimal is a #7 drill' \u2014 a complete range in one place beats looking up one size at a time.",
       "records": 570,
-      "last_verified": "2026-12-07",
+      "last_verified": "2026-12-12",
       "url": "https://referencesource.org/drill-tap-decimal-equivalents/",
       "data": "https://referencesource.org/drill-tap-decimal-equivalents/data.json"
     },
@@ -729,7 +729,7 @@
       "title": "FDA import alert green lists: firms exempt from detention without physical examination",
       "description": "Which foreign processors, growers and shippers are on an FDA import alert green list, meaning FDA has found the firm 'met the criteria for exclusion from Detention without Physical Examination (DWPE)' under an alert that otherwise detains every shipment of that product from a whole country or region. Each record is one firm on one import alert, with the firm name and address as FDA prints it, the country, the date on the entry, and the product codes the exemption covers. Answers 'is my shrimp supplier on the green list for import alert 16-131', 'which Chinese seafood firms are exempt from import alert 16-131', 'is [firm] exempt from detention under import alert 16-18', 'how do I check a supplier is green-listed before I order' and 'which firms can ship under a country-wide FDA import alert'. A green-list entry covers only the products listed on it and only that one alert; it says nothing about any other alert. FDA prints each green list on its own alert page with no index of firms across alerts, so checking one supplier means opening every page. This dataset holds every green list FDA printed on 2026-12-06: 3264 firms on 35 import alerts. Firms FDA detains are a separate dataset, the FDA import alert red lists; a firm can be green-listed on one alert and red-listed on another.",
       "records": 3198,
-      "last_verified": "2026-12-07",
+      "last_verified": "2026-12-06",
       "url": "https://referencesource.org/fda-import-alert-green-list/",
       "data": "https://referencesource.org/fda-import-alert-green-list/data.json"
     },
@@ -756,7 +756,7 @@
       "title": "Federal Hazardous Occupations Orders for Minors (29 CFR Part 570)",
       "description": "Federal child labor law bans workers under 18 from 17 numbered 'Hazardous Occupations Orders' (29 CFR 570.51-570.68) -- driving, roofing, mining, explosives, power-driven meat slicers, forklifts and other high-lift trucks, circular saws and more -- and separately restricts 14- and 15-year-olds to a closed, positively-defined list of permitted work (29 CFR 570.34), everything outside that list being prohibited (29 CFR 570.33). Limited apprentice and student-learner exemptions apply to some of the orders under 29 CFR 570.50. A state law stricter than federal law controls: North Carolina's own labor department bans nine further 'detrimental' occupations -- welding, work with a risk of falling 10 feet or more, electrician's-helper work, confined spaces, respirator use -- that federal law permits at 16. Each record carries the section it comes from and a verbatim quote of the regulation, so a parent or small-business owner asking 'can I let my 16-year-old operate a forklift' can check the answer against the rule itself. DOL's own summary at webapps.dol.gov/elaws lists the 17 orders one line each with none of the substantive detail; the state layer here is North Carolina only so far. North Carolina's Youth Employment Rules page states separately that 'Employment in hazardous or detrimental occupations are not permitted for youths under the age of 18', but the page listing the nine occupations does not repeat the age, so these records do not claim one.",
       "records": 67,
-      "last_verified": "2026-08-28",
+      "last_verified": "2026-12-12",
       "url": "https://referencesource.org/federal-child-labor-hazardous-occupations/",
       "data": "https://referencesource.org/federal-child-labor-hazardous-occupations/data.json"
     },
@@ -801,7 +801,7 @@
       "title": "File format magic numbers",
       "description": "The leading bytes (magic number / file signature) that identify a file format, with its usual extension. Answers 'what actually is this file' when the extension is wrong or missing. Covers what Wikipedia's List of file signatures publishes \u2014 a broad cross-section, not every format that exists.",
       "records": 337,
-      "last_verified": "2026-12-06",
+      "last_verified": "2026-12-12",
       "url": "https://referencesource.org/file-format-signatures/",
       "data": "https://referencesource.org/file-format-signatures/data.json"
     },
@@ -810,7 +810,7 @@
       "title": "GIS vector format capabilities and limitations in GDAL",
       "description": "Key capabilities, version requirements and format limitations for GIS vector drivers in GDAL, the authoritative open-source geospatial library. The question an assistant gets wrong is what is lost when converting between formats \u2014 field name truncation, unsupported types, file size ceilings, geometry constraints.",
       "records": 3,
-      "last_verified": "2026-12-06",
+      "last_verified": "2026-12-12",
       "url": "https://referencesource.org/file-format-software-version-compatibility/",
       "data": "https://referencesource.org/file-format-software-version-compatibility/data.json"
     },
@@ -845,8 +845,8 @@
       "slug": "fips-140-module-validation-status",
       "title": "FIPS 140 validated cryptographic modules: active, historical or revoked",
       "description": "The current validation status and scheduled expiry date of every cryptographic module certificated by the NIST/CCCS Cryptographic Module Validation Program (CMVP). The FIPS 140-2 sunset has now happened: on 2026-09-21 the last Active FIPS 140-2 certificates moved to the Historical list \u2014 481 of them in that single day, recorded here \u2014 and CMVP's list of Active FIPS 140-2 modules now returns 'No certificates match the search criteria'. Every one of the certificates still Active is a FIPS 140-3 certificate, each expiring on its own date five years after its validation: counted over our own records on 2026-12-01 there are 771 of them, the next to go is certificate 4916 on 12/11/2026, the last runs to 11/25/2031, and there are 324 distinct dates among them. Each record is one certificate number with the vendor, the module name, the module type, the validation date, its sunset date, and whether the certificate is Active, Historical or Revoked, quoted from the CMVP page it was read from. Answers 'did my FIPS 140-2 certificate expire on 21 September 2026', 'is FIPS 140-2 certificate #4536 still valid', 'when does FIPS 140-3 certificate #4401 expire', 'has my FIPS module moved to the historical list', 'which FIPS 140 certificates are still active', and 'FIPS 140-2 vs 140-3 certificate status'. The status is a value that changes silently: CMVP moves a certificate to the Historical list when it is more than five years old or on a programmatic transition, and publishes no notice per certificate, so an assistant answering from memory reports certificates as Active months after they were retired \u2014 and from 2026-09-21 it will do exactly that for every FIPS 140-2 certificate in existence. Coverage: the complete CMVP register \u2014 every certificate on every list. Counted over our own records on 2026-12-01: 771 Active (all against FIPS 140-3), 4,801 Historical (287 against FIPS 140-1, 4,417 against FIPS 140-2, 97 against FIPS 140-3) and 25 Revoked (21, 3 and 1), 5,597 in all.",
-      "records": 5604,
-      "last_verified": "2026-12-05",
+      "records": 5610,
+      "last_verified": "2026-12-10",
       "url": "https://referencesource.org/fips-140-module-validation-status/",
       "data": "https://referencesource.org/fips-140-module-validation-status/data.json"
     },
@@ -900,7 +900,7 @@
       "title": "Food color additive status in the US and the EU: FDA color additive listings and EU E-number authorisations",
       "description": "US and EU food color additive listings, each taken from that jurisdiction's own regulation. A record is one color additive as one of the two regimes lists it: from 21 CFR Part 74 (US certified colors) its FD&C designation and food-use status, and from Regulation 1333/2008 Annex II (EU) its E-number, permitted or not-authorised status and Group classification. A record carries both jurisdictions only where a source states both; the two regulations do not cite each other, so most records today state one side and are silent on the other. Answers 'what is the EU status of Allura Red AC?' (E 129, Group III, food colours with a combined maximum limit), 'is titanium dioxide authorised as a food colour in the EU?' (no \u2014 E 171, not authorised), 'what is the US food-use status of FD&C Red No. 40?' (may be safely used for foods generally, GMP) 'what happened to Orange B?' (FDA revoked the authorised food use, effective September 8, 2026) and 'is FD&C Red No. 3 still allowed in US food?' (no \u2014 FDA ordered the food listing repealed effective January 15, 2027; objections stayed the order and the stay was lifted on August 5, 2026 with the date confirmed). It does not yet put one colour's US and EU status on a single page \u2014 those are separate records \u2014 and it does not carry EU maximum levels by food category or the Southampton warning-label requirement.",
       "records": 50,
-      "last_verified": "2026-08-10",
+      "last_verified": "2026-12-12",
       "url": "https://referencesource.org/food-color-additive-status-us-vs-eu/",
       "data": "https://referencesource.org/food-color-additive-status-us-vs-eu/data.json"
     },
@@ -1044,7 +1044,7 @@
       "title": "2027 health insurance open enrollment deadlines by state",
       "description": "Open enrollment for 2027 marketplace health coverage ends on 15 January 2027 in the 29 states that enrol through HealthCare.gov, but eight of the 22 state-run marketplaces close on a different date: Idaho closed on 15 December 2026, Vermont closes 28 December, Nevada 31 December, Massachusetts 23 January, Virginia 29 January, and the District of Columbia, New Jersey and Rhode Island 31 January. The deadline for coverage starting 1 January 2027 is 15 December in most states, 23 December in Massachusetts and 31 December in California, New Jersey and Oregon. One record per state and the District of Columbia gives the start, both deadlines, where to enrol, and the marketplace's own sentence saying so.",
       "records": 51,
-      "last_verified": "2026-08-13",
+      "last_verified": "2026-12-11",
       "url": "https://referencesource.org/health-insurance-open-enrollment-deadlines/",
       "data": "https://referencesource.org/health-insurance-open-enrollment-deadlines/data.json"
     },
@@ -1053,7 +1053,7 @@
       "title": "HFC refrigerant GWP regulations by US state",
       "description": "State-level HFC refrigerant regulations across the US, including GWP limits, equipment-type restrictions, effective dates, and regulatory citations. Each record is one state's regulation for one equipment category (supermarket, new facility, stand-alone unit, bulk HFC sales). Answers 'what refrigerant GWP limit applies to new supermarket systems in California', 'which states have adopted SNAP Rules 20 and 21', 'New York HFC phase-down GWP thresholds', and 'can I use R-410A in a new commercial refrigeration system in [state]'.",
       "records": 42,
-      "last_verified": "2026-12-07",
+      "last_verified": "2026-12-12",
       "url": "https://referencesource.org/hfc-refrigerant-regulations-by-state/",
       "data": "https://referencesource.org/hfc-refrigerant-regulations-by-state/data.json"
     },
@@ -1107,7 +1107,7 @@
       "title": "Hydraulic and pipe connection type identification",
       "description": "Identifying characteristics of each hydraulic, pipe, and instrumentation connection standard used in fluid power and plumbing systems. For each connection type, gives the governing standard, seat or flare angle, whether the thread is tapered or parallel, how the seal is made, and interchangeability notes with other standards. Answers the recurring field question 'what kind of fitting is this?' \u2014 the identification step that must happen before any cross-reference or adapter lookup.",
       "records": 21,
-      "last_verified": "2026-12-07",
+      "last_verified": "2026-12-12",
       "url": "https://referencesource.org/hydraulic-pipe-connection-types/",
       "data": "https://referencesource.org/hydraulic-pipe-connection-types/data.json"
     },
@@ -1197,7 +1197,7 @@
       "title": "Intrastate truck driver hours-of-service rules by state \u2014 where they differ from federal",
       "description": "The hours-of-service rules for commercial drivers operating solely within one state, per state: maximum driving hours per shift, the on-duty window, the weekly/cycle cap, the short-haul air-mile radius, and whether the state simply adopts the federal rules unchanged (which is itself an answer worth stating). Federal 49 CFR 395 does not apply intrastate; states set their own, and they genuinely differ \u2014 Florida allows 12 driving hours in a 16-hour window against the federal 11-in-14 (Fla. Stat. 316.302), California allows 12 hours and an 80-in-8 cycle (13 CCR 1212). Answers 'how many hours can I drive if I never leave Texas', 'does the 14-hour rule apply intrastate in Florida', and the questions small intrastate carriers and their drivers ask without a compliance department to ask instead. No neutral cross-state compilation exists; the search results and page-one content contradict each other about Texas.",
       "records": 3,
-      "last_verified": "2026-10-10",
+      "last_verified": "2026-12-12",
       "url": "https://referencesource.org/intrastate-driver-hours-by-state/",
       "data": "https://referencesource.org/intrastate-driver-hours-by-state/data.json"
     },
@@ -1440,7 +1440,7 @@
       "title": "NFA firearm category definitions and current transfer/making tax",
       "description": "The National Firearms Act regulates six firearm categories -- short-barreled rifle, short-barreled shotgun, any other weapon (AOW), machine gun, silencer, destructive device -- each defined by its own measurement threshold in ATF's regulations at 27 CFR 478.11 and 479.11. Separately, and recently changed: the federal transfer tax and making tax on those items dropped from $200 per item to $0 for every category except machine guns and destructive devices, under section 70436 of the One Big Beautiful Bill Act (Pub. L. 119-21, signed 2025-07-04), which amended 26 U.S.C. 5811(a) and 5821(a). ATF states the change took effect on January 1, 2026, and issued a final rule on 2026-05-08 (ATF No. 2025R-45F, 91 FR 25112) conforming 27 CFR 479.61, 479.62, 479.81, 479.82 and 479.84 to the new rates. Each record is one NFA category, giving its defining measurement threshold and its current and prior transfer/making tax, each quoted verbatim from the regulation or from ATF's own rulemaking. Two things vendor pages routinely get wrong: the paperwork did not change (Form 1/Form 4, fingerprints and the background check are all unchanged), and the AOW transfer tax went from $5 -- not $200 -- to $0. One nuance not carried per-record: the short-barreled rifle and shotgun definitions here are 27 CFR 478.11's, which are the ones that name those terms; the NFA's own list at 27 CFR 479.11(b) and (d) states the 'weapon made from a rifle/shotgun' prong slightly more broadly, as an overall length under 26 inches OR a barrel under 16 (rifle) / 18 (shotgun) inches. Answers 'what barrel length makes a rifle an SBR', 'how much is an ATF tax stamp in 2026', 'is the NFA tax still $200'.",
       "records": 6,
-      "last_verified": "2026-08-25",
+      "last_verified": "2026-12-12",
       "url": "https://referencesource.org/nfa-firearm-category-definitions-and-transfer-tax/",
       "data": "https://referencesource.org/nfa-firearm-category-definitions-and-transfer-tax/data.json"
     },
@@ -1475,7 +1475,7 @@
       "slug": "notary-public-commission-term-length-by-state",
       "title": "Notary public commission term length by US state \u2014 how many years a commission lasts before it must be renewed, quoted from the state's own statute",
       "description": "Every state commissions notaries public for a fixed term before renewal is required, but the length varies far more than most people expect \u2014 from 2 years (Delaware's initial term) and 3 years (Iowa) up to 10 years (Arkansas, South Carolina), with Ohio at 5 years except for attorneys, Michigan running 6 to 7 years on the notary's own birthday, and Louisiana alone commissioning notaries for life. A widely used free tracker (getlicensemap.com's 'Notary Renewal Requirements' chart) covers all 50 states plus DC for this exact fact, but its own sourcing note is a single blanket claim ('sourced from official state Secretary of State offices... and other state commissioning authorities') with no citation on any individual row \u2014 there is no way to check one state's figure against the statute it supposedly came from. This asset states the term length for each jurisdiction against the actual statute or administrative code section, quoted verbatim, so every row can be checked. Each record is one state; the term length is given exactly as the statute states it (a fixed number of years, a birthday-anchored range, or 'for life'), together with the citation. Answers 'how long does a notary commission last in my state', 'when do I need to renew my notary commission', 'is Louisiana the only state with a lifetime notary commission'.",
-      "records": 17,
+      "records": 18,
       "last_verified": "2026-09-02",
       "url": "https://referencesource.org/notary-public-commission-term-length-by-state/",
       "data": "https://referencesource.org/notary-public-commission-term-length-by-state/data.json"
@@ -1871,7 +1871,7 @@
       "slug": "sba-disaster-loan-deadlines",
       "title": "SBA disaster loan filing deadlines, live",
       "description": "Every SBA disaster declaration (state/administrative and physical) currently open, with its physical-damage loan application deadline and its Economic Injury Disaster Loan (EIDL) application deadline, taken verbatim from SBA's own Federal Register notice. One record is one declaration. Both dates come from the notice; where the physical loan deadline had already passed on the day this page was last built, the record says so. Where it had not, the record says nothing either way -- a page that can be a week old cannot honestly tell anyone a deadline is still open, so it does not try, and there is no days-remaining count for the same reason. Answers 'when does the SBA disaster loan deadline close for the Illinois severe storms', 'how much time is left to apply for an SBA EIDL loan after my state's disaster declaration', 'is the SBA disaster loan deadline for my county still open'. Checked 2026-08-28 by asking an AI assistant with web search, two queries: the assistant itself concluded 'there's no official page that ranks declarations by days left' and pointed at SBA's own portal (one declaration searched at a time, JS-driven) and the Federal Register API as the only two raw sources -- confirming the gap is real and not just under-searched. SBA's own site (disasterloanassistance.sba.gov, lending.sba.gov) is a per-declaration JS search tool, not a nationwide sortable list; no third-party aggregator was found either.",
-      "records": 191,
+      "records": 193,
       "last_verified": "2026-12-06",
       "url": "https://referencesource.org/sba-disaster-loan-deadlines/",
       "data": "https://referencesource.org/sba-disaster-loan-deadlines/data.json"

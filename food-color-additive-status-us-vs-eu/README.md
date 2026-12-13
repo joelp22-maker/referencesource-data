@@ -6,7 +6,7 @@ US and EU food color additive listings, each taken from that jurisdiction's own 
 
 | | |
 |---|---|
-| Last verified | 2026-08-10 |
+| Last verified | 2026-12-12 |
 | Re-check due | 2027-08-10 |
 | Records | 50 |
 | Machine-readable | [`data.json`](data.json) · [changes feed](https://referencesource.org/food-color-additive-status-us-vs-eu/changes.xml) |
