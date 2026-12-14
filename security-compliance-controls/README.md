@@ -6,7 +6,7 @@
 
 | | |
 |---|---|
-| Last verified | 2026-12-08 |
+| Last verified | 2026-12-13 |
 | Re-check due | 2026-12-15 |
 | Records | 2,697 |
 | Machine-readable | [`data.json`](data.json) · [changes feed](https://referencesource.org/security-compliance-controls/changes.xml) |
