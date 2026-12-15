@@ -6,8 +6,8 @@ Industrial roller chain is sold under two numbering systems that look interchang
 
 | | |
 |---|---|
-| Last verified | 2026-12-09 |
-| Re-check due | 2028-08-31 |
+| Last verified | 2026-12-15 |
+| Re-check due | 2028-12-14 |
 | Records | 10 |
 | Machine-readable | [`data.json`](data.json) · [changes feed](https://referencesource.org/ansi-to-iso-roller-chain-cross-reference/changes.xml) |
 

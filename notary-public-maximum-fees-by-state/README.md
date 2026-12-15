@@ -1,6 +1,6 @@
 # Notary Public Maximum Fees by State
 
-Maximum fees a notary public may charge per notarial act in each US state and DC, as set by state statute. Covers acknowledgments, jurats, oaths, and other common acts.
+Maximum fees a notary public may charge per notarial act in 17 US states and DC so far, as set by state statute. Covers acknowledgments, jurats, oaths, and other common acts.
 
 **81 records.** Canonical, always-current version: [https://referencesource.org/notary-public-maximum-fees-by-state/](https://referencesource.org/notary-public-maximum-fees-by-state/)
 

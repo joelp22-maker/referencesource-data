@@ -6,7 +6,7 @@ How many complaints, received in 2025, the public Consumer Complaint Database of
 
 | | |
 |---|---|
-| Last verified | 2026-12-08 |
+| Last verified | 2026-12-14 |
 | Re-check due | 2027-03-08 |
 | Records | 380 |
 | Machine-readable | [`data.json`](data.json) · [changes feed](https://referencesource.org/cfpb-complaints-by-company/changes.xml) |

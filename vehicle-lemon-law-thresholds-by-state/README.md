@@ -1,6 +1,6 @@
 # Vehicle Lemon Law Eligibility Thresholds by State
 
-State lemon law eligibility thresholds for new motor vehicles in each US state and DC: the time window, mileage limit, number of repair attempts required, and cumulative out-of-service days that trigger the presumption, with the controlling statute cited.
+State lemon law eligibility thresholds for new motor vehicles in 37 US states and DC so far: the time window, mileage limit, number of repair attempts required, and cumulative out-of-service days that trigger the presumption, with the controlling statute cited.
 
 **37 records.** Canonical, always-current version: [https://referencesource.org/vehicle-lemon-law-thresholds-by-state/](https://referencesource.org/vehicle-lemon-law-thresholds-by-state/)
 
