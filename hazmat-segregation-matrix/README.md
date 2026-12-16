@@ -6,7 +6,7 @@ The pairwise load-segregation rules for hazardous materials: for each pair of ha
 
 | | |
 |---|---|
-| Last verified | 2026-12-10 |
+| Last verified | 2026-12-09 |
 | Re-check due | 2027-12-09 |
 | Records | 788 |
 | Machine-readable | [`data.json`](data.json) · [changes feed](https://referencesource.org/hazmat-segregation-matrix/changes.xml) |
