@@ -6,7 +6,7 @@ For 2027 the 401(k), 403(b), governmental 457 and Thrift Savings Plan deferral l
 
 | | |
 |---|---|
-| Last verified | 2026-12-14 |
+| Last verified | 2026-12-16 |
 | Re-check due | 2026-12-28 |
 | Records | 156 |
 | Machine-readable | [`data.json`](data.json) · [changes feed](https://referencesource.org/federal-figures-by-year/changes.xml) |

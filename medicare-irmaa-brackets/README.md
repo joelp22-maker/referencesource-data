@@ -6,7 +6,7 @@ In 2027 the Medicare Part B premium is $209.40 a month for a person whose modifi
 
 | | |
 |---|---|
-| Last verified | 2026-12-14 |
+| Last verified | 2026-12-16 |
 | Re-check due | 2027-01-13 |
 | Records | 48 |
 | Machine-readable | [`data.json`](data.json) · [changes feed](https://referencesource.org/medicare-irmaa-brackets/changes.xml) |

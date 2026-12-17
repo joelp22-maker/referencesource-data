@@ -6,7 +6,7 @@ Whether an algorithm is a CMVP-approved security function, which is what "FIPS-a
 
 | | |
 |---|---|
-| Last verified | 2026-12-11 |
+| Last verified | 2026-12-10 |
 | Re-check due | 2027-03-10 |
 | Records | 74 |
 | Machine-readable | [`data.json`](data.json) · [changes feed](https://referencesource.org/fips-140-3-approved-algorithms/changes.xml) |

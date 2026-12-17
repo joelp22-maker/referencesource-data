@@ -6,7 +6,7 @@ A veteran with no dependants and a 100% disability rating is paid $4,080.37 a mo
 
 | | |
 |---|---|
-| Last verified | 2026-12-15 |
+| Last verified | 2026-12-16 |
 | Re-check due | 2027-02-13 |
 | Records | 366 |
 | Machine-readable | [`data.json`](data.json) · [changes feed](https://referencesource.org/va-disability-compensation-rates/changes.xml) |

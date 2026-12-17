@@ -6,7 +6,7 @@ A GS-12 is paid $89,508 at step 1 and $116,362 at step 10 in the Rest of U.S. lo
 
 | | |
 |---|---|
-| Last verified | 2026-12-15 |
+| Last verified | 2026-12-16 |
 | Re-check due | 2027-01-14 |
 | Records | 887 |
 | Machine-readable | [`data.json`](data.json) · [changes feed](https://referencesource.org/general-schedule-pay/changes.xml) |
