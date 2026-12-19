@@ -6,7 +6,7 @@ Whether a utility can disconnect service for non-payment during winter, and unde
 
 | | |
 |---|---|
-| Last verified | 2026-12-15 |
+| Last verified | 2026-12-18 |
 | Re-check due | 2027-06-13 |
 | Records | 13 |
 | Machine-readable | [`data.json`](data.json) · [changes feed](https://referencesource.org/utility-shutoff-moratorium-by-state/changes.xml) |

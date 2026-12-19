@@ -6,8 +6,8 @@ Federal employees have eleven legal public holidays in 2027: New Year's Day on F
 
 | | |
 |---|---|
-| Last verified | 2026-12-16 |
-| Re-check due | 2027-01-11 |
+| Last verified | 2026-12-15 |
+| Re-check due | 2027-01-14 |
 | Records | 61 |
 | Machine-readable | [`data.json`](data.json) · [changes feed](https://referencesource.org/federal-holidays-and-closings/changes.xml) |
 

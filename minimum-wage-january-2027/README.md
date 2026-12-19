@@ -6,7 +6,7 @@ California $17.40, Washington $17.73, Connecticut $17.48, Rhode Island $17.00, N
 
 | | |
 |---|---|
-| Last verified | 2026-12-11 |
+| Last verified | 2026-12-18 |
 | Re-check due | 2027-04-09 |
 | Records | 29 |
 | Machine-readable | [`data.json`](data.json) · [changes feed](https://referencesource.org/minimum-wage-january-2027/changes.xml) |

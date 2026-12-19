@@ -6,7 +6,7 @@ An E-5 is paid $3,342.90 a month at two years of service or less and $4,421.70 f
 
 | | |
 |---|---|
-| Last verified | 2026-12-16 |
+| Last verified | 2026-12-15 |
 | Re-check due | 2027-01-14 |
 | Records | 28 |
 | Machine-readable | [`data.json`](data.json) · [changes feed](https://referencesource.org/military-basic-pay/changes.xml) |

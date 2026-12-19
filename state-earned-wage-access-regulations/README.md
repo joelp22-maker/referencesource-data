@@ -6,7 +6,7 @@ How is earned wage access regulated in each state? Twelve states have enacted EW
 
 | | |
 |---|---|
-| Last verified | 2026-08-18 |
+| Last verified | 2026-12-19 |
 | Re-check due | 2027-02-14 |
 | Records | 11 |
 | Machine-readable | [`data.json`](data.json) · [changes feed](https://referencesource.org/state-earned-wage-access-regulations/changes.xml) |
