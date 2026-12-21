@@ -6,8 +6,8 @@ Whether a state now licenses CPAs on a 120-credit-hour pathway (bachelor's degre
 
 | | |
 |---|---|
-| Last verified | 2026-08-31 |
-| Re-check due | 2026-11-29 |
+| Last verified | 2026-12-21 |
+| Re-check due | 2027-03-20 |
 | Records | 9 |
 | Machine-readable | [`data.json`](data.json) · [changes feed](https://referencesource.org/cpa-licensure-pathway-by-state/changes.xml) |
 

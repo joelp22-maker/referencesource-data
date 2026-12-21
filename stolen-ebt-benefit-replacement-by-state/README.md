@@ -6,8 +6,8 @@ For each US state that publishes one: whether SNAP or cash-assistance benefits s
 
 | | |
 |---|---|
-| Last verified | 2026-08-18 |
-| Re-check due | 2026-12-16 |
+| Last verified | 2026-12-21 |
+| Re-check due | 2027-04-19 |
 | Records | 9 |
 | Machine-readable | [`data.json`](data.json) · [changes feed](https://referencesource.org/stolen-ebt-benefit-replacement-by-state/changes.xml) |
 

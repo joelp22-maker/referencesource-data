@@ -6,8 +6,8 @@ The extra US import tariff that sits on top of the ordinary duty rate, by Harmon
 
 | | |
 |---|---|
-| Last verified | 2026-11-09 |
-| Re-check due | 2026-12-09 |
+| Last verified | 2026-12-21 |
+| Re-check due | 2027-01-20 |
 | Records | 25 |
 | Machine-readable | [`data.json`](data.json) · [changes feed](https://referencesource.org/import-duty-and-tariffs/changes.xml) |
 

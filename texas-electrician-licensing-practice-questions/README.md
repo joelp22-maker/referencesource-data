@@ -6,8 +6,8 @@ Practice questions on the Texas electrician licensing path — hours, supervisio
 
 | | |
 |---|---|
-| Last verified | 2026-08-25 |
-| Re-check due | 2026-10-24 |
+| Last verified | 2026-12-21 |
+| Re-check due | 2027-02-18 |
 | Records | 127 |
 | Machine-readable | [`data.json`](data.json) · [changes feed](https://referencesource.org/texas-electrician-licensing-practice-questions/changes.xml) |
 

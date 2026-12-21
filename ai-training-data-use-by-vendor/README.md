@@ -6,8 +6,8 @@ For each software vendor and each plan tier, whether customer content is used to
 
 | | |
 |---|---|
-| Last verified | 2026-08-10 |
-| Re-check due | 2026-10-09 |
+| Last verified | 2026-12-21 |
+| Re-check due | 2027-02-18 |
 | Records | 14 |
 | Machine-readable | [`data.json`](data.json) · [changes feed](https://referencesource.org/ai-training-data-use-by-vendor/changes.xml) |
 

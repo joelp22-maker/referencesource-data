@@ -6,8 +6,8 @@ Every consumer product recall the U.S. Consumer Product Safety Commission announ
 
 | | |
 |---|---|
-| Last verified | 2026-11-20 |
-| Re-check due | 2026-12-20 |
+| Last verified | 2026-12-21 |
+| Re-check due | 2027-01-20 |
 | Records | 576 |
 | Machine-readable | [`data.json`](data.json) · [changes feed](https://referencesource.org/cpsc-consumer-product-recalls-current/changes.xml) |
 
