@@ -1,6 +1,6 @@
 # State Earned Wage Access (EWA) Regulatory Frameworks — Classification, Fee Caps, and Licensing Requirements
 
-How is earned wage access regulated in each state? Twelve states have enacted EWA-specific laws as of March 2026, with wide variation: some classify EWA as a loan requiring a consumer lending license, others create a new product category exempt from lending laws. This dataset records each state's product classification, fee caps, licensing or registration requirements, consumer protections, enforcement provisions, and statutory citations.
+How is earned wage access regulated in 11 US states so far? Twelve states have enacted EWA-specific laws as of March 2026, with wide variation: some classify EWA as a loan requiring a consumer lending license, others create a new product category exempt from lending laws. This dataset records each state's product classification, fee caps, licensing or registration requirements, consumer protections, enforcement provisions, and statutory citations.
 
 **11 records.** Canonical, always-current version: [https://referencesource.org/state-earned-wage-access-regulations/](https://referencesource.org/state-earned-wage-access-regulations/)
 

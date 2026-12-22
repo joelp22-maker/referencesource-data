@@ -1,6 +1,6 @@
 # Small Claims Court Dollar Limits by State
 
-Maximum dollar amount you can sue for in small claims court in each US state and DC, with the controlling statute cited. Includes jurisdictional limit, entity distinctions (individual vs business where applicable), and the court name used in that state.
+Maximum dollar amount you can sue for in small claims court in 35 US states and DC so far, with the controlling statute cited. Includes jurisdictional limit, entity distinctions (individual vs business where applicable), and the court name used in that state.
 
 **35 records.** Canonical, always-current version: [https://referencesource.org/small-claims-court-limits-by-state/](https://referencesource.org/small-claims-court-limits-by-state/)
 

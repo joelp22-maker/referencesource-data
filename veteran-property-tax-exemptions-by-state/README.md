@@ -1,6 +1,6 @@
 # State Property Tax Exemptions for Disabled Veterans — Exemption Amounts, Disability Rating Thresholds, and Eligibility Rules
 
-How much property tax does a disabled veteran owe in each state? All 50 states offer some form of property tax exemption for veterans with service-connected disabilities, but the exemption amount, qualifying disability rating, home value caps, and surviving spouse provisions vary enormously. This dataset records each state's exemption type, dollar amounts or percentage thresholds by disability rating level, home value limits, surviving spouse eligibility, annual adjustment mechanism, and the specific statutory citation.
+How much property tax does a disabled veteran owe in 9 US states so far? All 50 states offer some form of property tax exemption for veterans with service-connected disabilities, but the exemption amount, qualifying disability rating, home value caps, and surviving spouse provisions vary enormously. This dataset records each state's exemption type, dollar amounts or percentage thresholds by disability rating level, home value limits, surviving spouse eligibility, annual adjustment mechanism, and the specific statutory citation.
 
 **9 records.** Canonical, always-current version: [https://referencesource.org/veteran-property-tax-exemptions-by-state/](https://referencesource.org/veteran-property-tax-exemptions-by-state/)
 

@@ -1,6 +1,6 @@
 # Annual Report Filing Requirements by State for LLCs and Corporations
 
-Annual or periodic report filing deadlines, fees, and administrative dissolution consequences for LLCs and corporations in each US state and DC. Sourced from each state's Secretary of State or equivalent authority.
+Annual or periodic report filing deadlines, fees, and administrative dissolution consequences for LLCs and corporations in 27 US states and DC so far. Sourced from each state's Secretary of State or equivalent authority.
 
 **39 records.** Canonical, always-current version: [https://referencesource.org/state-annual-report-filing-requirements/](https://referencesource.org/state-annual-report-filing-requirements/)
 
