@@ -6,8 +6,8 @@ DIN 1 taper pins cross to ISO 2339, and DIN 125-1 washers to ISO 7090. Which ISO
 
 | | |
 |---|---|
-| Last verified | 2026-10-12 |
-| Re-check due | 2028-10-11 |
+| Last verified | 2026-12-23 |
+| Re-check due | 2028-12-22 |
 | Records | 166 |
 | Machine-readable | [`data.json`](data.json) · [changes feed](https://referencesource.org/fastener-thread-standard-equivalence/changes.xml) |
 

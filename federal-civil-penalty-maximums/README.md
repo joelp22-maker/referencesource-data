@@ -6,8 +6,8 @@ Federal civil penalty maximums by agency: OSHA up to $16,550 for a serious viola
 
 | | |
 |---|---|
-| Last verified | 2026-08-10 |
-| Re-check due | 2027-02-26 |
+| Last verified | 2026-12-23 |
+| Re-check due | 2027-07-11 |
 | Records | 667 |
 | Machine-readable | [`data.json`](data.json) · [changes feed](https://referencesource.org/federal-civil-penalty-maximums/changes.xml) |
 

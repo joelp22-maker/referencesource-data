@@ -6,8 +6,8 @@ Numeric thresholds that qualify a food product for each FDA-regulated nutrient c
 
 | | |
 |---|---|
-| Last verified | 2026-08-17 |
-| Re-check due | 2027-08-17 |
+| Last verified | 2026-12-23 |
+| Re-check due | 2027-12-23 |
 | Records | 90 |
 | Machine-readable | [`data.json`](data.json) · [changes feed](https://referencesource.org/fda-nutrient-content-claim-criteria/changes.xml) |
 

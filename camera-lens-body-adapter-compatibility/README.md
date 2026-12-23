@@ -6,8 +6,8 @@ Flange focal distance, throat diameter, mount type, sensor format and production
 
 | | |
 |---|---|
-| Last verified | 2026-08-13 |
-| Re-check due | 2028-08-12 |
+| Last verified | 2026-12-23 |
+| Re-check due | 2028-12-22 |
 | Records | 191 |
 | Machine-readable | [`data.json`](data.json) · [changes feed](https://referencesource.org/camera-lens-body-adapter-compatibility/changes.xml) |
 

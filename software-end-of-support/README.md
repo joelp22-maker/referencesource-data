@@ -6,7 +6,7 @@ Python 3.9 reached end of security support on 31 October 2025 and Node.js 18 (LT
 
 | | |
 |---|---|
-| Last verified | 2026-12-10 |
+| Last verified | 2026-10-05 |
 | Re-check due | 2027-01-03 |
 | Records | 204 |
 | Machine-readable | [`data.json`](data.json) · [changes feed](https://referencesource.org/software-end-of-support/changes.xml) |

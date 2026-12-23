@@ -6,8 +6,8 @@ FDA standards of identity, 21 CFR 131–169: ice cream must be at least 10 perce
 
 | | |
 |---|---|
-| Last verified | 2026-08-11 |
-| Re-check due | 2027-08-11 |
+| Last verified | 2026-12-23 |
+| Re-check due | 2027-12-23 |
 | Records | 41 |
 | Machine-readable | [`data.json`](data.json) · [changes feed](https://referencesource.org/food-standards-of-identity/changes.xml) |
 

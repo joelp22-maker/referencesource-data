@@ -6,8 +6,8 @@ OSHA does not set one fall-protection trigger height. General industry (29 CFR 1
 
 | | |
 |---|---|
-| Last verified | 2026-12-13 |
-| Re-check due | 2027-11-15 |
+| Last verified | 2026-12-23 |
+| Re-check due | 2027-12-23 |
 | Records | 42 |
 | Machine-readable | [`data.json`](data.json) · [changes feed](https://referencesource.org/osha-fall-protection-trigger-height-by-standard/changes.xml) |
 
