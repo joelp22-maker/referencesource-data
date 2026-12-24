@@ -6,7 +6,7 @@ The Pennsylvania Turnpike gives 30 days to pay a missed toll, Washington 80 from
 
 | | |
 |---|---|
-| Last verified | 2026-12-21 |
+| Last verified | 2026-12-24 |
 | Re-check due | 2027-12-21 |
 | Records | 41 |
 | Machine-readable | [`data.json`](data.json) · [changes feed](https://referencesource.org/unpaid-toll-deadlines-by-agency/changes.xml) |

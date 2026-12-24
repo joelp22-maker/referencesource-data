@@ -6,8 +6,8 @@ For 7 US states so far whose statute, code or environmental agency states a posi
 
 | | |
 |---|---|
-| Last verified | 2026-11-26 |
-| Re-check due | 2027-11-26 |
+| Last verified | 2026-12-24 |
+| Re-check due | 2027-12-24 |
 | Records | 7 |
 | Machine-readable | [`data.json`](data.json) · [changes feed](https://referencesource.org/septic-inspection-at-property-transfer/changes.xml) |
 

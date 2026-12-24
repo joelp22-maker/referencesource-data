@@ -6,8 +6,8 @@ kubelet may be up to three minor versions older than kube-apiserver; kube-proxy 
 
 | | |
 |---|---|
-| Last verified | 2026-12-10 |
-| Re-check due | 2027-03-26 |
+| Last verified | 2026-12-24 |
+| Re-check due | 2027-04-23 |
 | Records | 6 |
 | Machine-readable | [`data.json`](data.json) · [changes feed](https://referencesource.org/kubernetes-version-skew-policy/changes.xml) |
 

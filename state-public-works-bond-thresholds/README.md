@@ -6,8 +6,8 @@ Do I need a payment bond on this public works project, and what are the deadline
 
 | | |
 |---|---|
-| Last verified | 2026-12-11 |
-| Re-check due | 2027-11-26 |
+| Last verified | 2026-12-24 |
+| Re-check due | 2027-12-24 |
 | Records | 53 |
 | Machine-readable | [`data.json`](data.json) · [changes feed](https://referencesource.org/state-public-works-bond-thresholds/changes.xml) |
 

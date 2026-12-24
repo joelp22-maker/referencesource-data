@@ -6,7 +6,7 @@ For 18 US states so far with a comprehensive consumer data privacy law, the thre
 
 | | |
 |---|---|
-| Last verified | 2026-12-21 |
+| Last verified | 2026-12-24 |
 | Re-check due | 2027-03-20 |
 | Records | 18 |
 | Machine-readable | [`data.json`](data.json) · [changes feed](https://referencesource.org/state-data-privacy-applicability-thresholds/changes.xml) |

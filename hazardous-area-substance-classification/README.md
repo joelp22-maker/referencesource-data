@@ -6,8 +6,8 @@ Hazardous area (explosive atmosphere) classification of individual flammable gas
 
 | | |
 |---|---|
-| Last verified | 2026-08-06 |
-| Re-check due | 2028-08-05 |
+| Last verified | 2026-12-23 |
+| Re-check due | 2028-12-22 |
 | Records | 73 |
 | Machine-readable | [`data.json`](data.json) · [changes feed](https://referencesource.org/hazardous-area-substance-classification/changes.xml) |
 

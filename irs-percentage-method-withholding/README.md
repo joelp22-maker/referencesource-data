@@ -6,7 +6,7 @@ For 2027 an adjusted annual wage of at least $45,900 but less than $124,350, mar
 
 | | |
 |---|---|
-| Last verified | 2026-12-19 |
+| Last verified | 2026-12-24 |
 | Re-check due | 2027-04-18 |
 | Records | 24 |
 | Machine-readable | [`data.json`](data.json) · [changes feed](https://referencesource.org/irs-percentage-method-withholding/changes.xml) |

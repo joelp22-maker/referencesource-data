@@ -6,7 +6,7 @@ Fentanyl is Schedule II (DEA code 9801), cocaine Schedule II (9041) and marihuan
 
 | | |
 |---|---|
-| Last verified | 2026-12-10 |
+| Last verified | 2026-12-09 |
 | Re-check due | 2027-04-08 |
 | Records | 595 |
 | Machine-readable | [`data.json`](data.json) · [changes feed](https://referencesource.org/dea-controlled-substance-schedule-by-drug/changes.xml) |

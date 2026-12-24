@@ -6,7 +6,7 @@ Social Security retirement, survivors and disability benefits are paid on the se
 
 | | |
 |---|---|
-| Last verified | 2026-12-22 |
+| Last verified | 2026-12-24 |
 | Re-check due | 2027-04-21 |
 | Records | 38 |
 | Machine-readable | [`data.json`](data.json) · [changes feed](https://referencesource.org/social-security-payment-dates/changes.xml) |

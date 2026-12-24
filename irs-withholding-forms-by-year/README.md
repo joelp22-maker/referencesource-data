@@ -6,7 +6,7 @@ The 2027 Form W-4 is final: the IRS posted it on 18 December 2026, along with th
 
 | | |
 |---|---|
-| Last verified | 2026-12-19 |
+| Last verified | 2026-12-23 |
 | Re-check due | 2027-01-09 |
 | Records | 67 |
 | Machine-readable | [`data.json`](data.json) · [changes feed](https://referencesource.org/irs-withholding-forms-by-year/changes.xml) |

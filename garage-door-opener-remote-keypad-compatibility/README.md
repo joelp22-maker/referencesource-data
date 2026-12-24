@@ -6,8 +6,8 @@ Garage door opener manufacturers (LiftMaster/Chamberlain/Craftsman, Genie, Overh
 
 | | |
 |---|---|
-| Last verified | 2026-12-10 |
-| Re-check due | 2027-12-07 |
+| Last verified | 2026-12-24 |
+| Re-check due | 2027-12-24 |
 | Records | 663 |
 | Machine-readable | [`data.json`](data.json) · [changes feed](https://referencesource.org/garage-door-opener-remote-keypad-compatibility/changes.xml) |
 

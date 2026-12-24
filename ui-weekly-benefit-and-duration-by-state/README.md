@@ -6,8 +6,8 @@ For 6 US states so far: the maximum (and minimum, where stated) weekly unemploym
 
 | | |
 |---|---|
-| Last verified | 2026-12-11 |
-| Re-check due | 2027-05-25 |
+| Last verified | 2026-12-24 |
+| Re-check due | 2027-06-22 |
 | Records | 6 |
 | Machine-readable | [`data.json`](data.json) · [changes feed](https://referencesource.org/ui-weekly-benefit-and-duration-by-state/changes.xml) |
 

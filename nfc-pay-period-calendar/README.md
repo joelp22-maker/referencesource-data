@@ -6,7 +6,7 @@ A federal employee serviced by the National Finance Center is paid for pay perio
 
 | | |
 |---|---|
-| Last verified | 2026-12-22 |
+| Last verified | 2026-12-23 |
 | Re-check due | 2027-02-20 |
 | Records | 130 |
 | Machine-readable | [`data.json`](data.json) · [changes feed](https://referencesource.org/nfc-pay-period-calendar/changes.xml) |

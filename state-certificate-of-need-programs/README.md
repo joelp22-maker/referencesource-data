@@ -6,8 +6,8 @@ Which US states operate a certificate-of-need (CON) program for healthcare facil
 
 | | |
 |---|---|
-| Last verified | 2026-12-11 |
-| Re-check due | 2027-05-25 |
+| Last verified | 2026-12-24 |
+| Re-check due | 2027-06-22 |
 | Records | 51 |
 | Machine-readable | [`data.json`](data.json) · [changes feed](https://referencesource.org/state-certificate-of-need-programs/changes.xml) |
 

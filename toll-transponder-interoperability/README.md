@@ -6,7 +6,7 @@ E-ZPass is accepted by toll entities across 20 states, and a SunPass Mini works 
 
 | | |
 |---|---|
-| Last verified | 2026-12-11 |
+| Last verified | 2026-08-19 |
 | Re-check due | 2027-08-19 |
 | Records | 16 |
 | Machine-readable | [`data.json`](data.json) · [changes feed](https://referencesource.org/toll-transponder-interoperability/changes.xml) |

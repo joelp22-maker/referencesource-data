@@ -171,7 +171,7 @@
       "title": "Blood donor deferral criteria compared across national blood services",
       "description": "Blood donor waiting periods: Red Cross (US) 3 months after travel to a malaria area; Irish service 4 months after a tattoo. How long you must wait before giving blood, by reason, compared across the American Red Cross (US), JPAC / the UK Blood and Tissue Services, Canadian Blood Services and the Irish Blood Transfusion Service. One record is one deferral criterion under one blood service, stating the waiting period exactly as that service prints it and the condition it applies under. Answers 'can I give blood if I got a tattoo two months ago', 'blood donation tattoo waiting period', 'how long after a piercing can I donate blood UK', 'blood donation age limit', 'can I donate blood on antibiotics', and 'donate blood after travelling to a malaria area'. The same criterion genuinely disagrees between services and assistants state one national rule as universal: a tattoo is a 4-month deferral in Ireland and 3 months in Canada, while in the US the Red Cross defers nobody unless the tattoo was applied in a state it lists as not regulating tattoo facilities \u2014 and even the two largest US blood services disagree on which states those are, the Red Cross listing 8 jurisdictions and Vitalant 11, adding Connecticut, Georgia and Utah. The UK is now held in full where its guideline is a list of rules: every \"Must not donate if\" item of 180 of the 229 one-page entries in JPAC's A-to-Z index, one record per item, read by `extract-jpac.py`. JPAC prints no tattoo entry of its own \u2014 its skin-piercing rule is the Body piercing entry \u2014 so on a tattoo the UK is still shown as not read rather than counted in with Ireland. 49 entries hold no record: 24 print no obligatory rule at all (Smoking, Menopause, Exercise, Travel: the UK simply accepts), and the rest are named in `extract-jpac.py`, including Blood safety and Sexual behaviours, whose blocks are continuous prose a parser reads into half-sentences and which wait for a hand reading.",
       "records": 618,
-      "last_verified": "2026-08-06",
+      "last_verified": "2026-12-23",
       "url": "https://referencesource.org/blood-donor-deferral-criteria/",
       "data": "https://referencesource.org/blood-donor-deferral-criteria/data.json"
     },
@@ -432,7 +432,7 @@
       "title": "Construction retainage limits by US state \u2014 maximum withholding percentages, release deadlines, escrow requirements, and public vs private distinctions with statutory citations",
       "description": "State-by-state comparison of the statutory rules governing retainage (retention) on construction contracts. Each record is one state with the maximum retainage percentage for public and private projects, the deadline for releasing retained funds after substantial completion, whether retainage must be held in an interest-bearing escrow account, whether the cap is reduced after a completion milestone (e.g. 50% complete), and the statutory citation. Caps range from 0% (New Mexico) to 10%, with a strong trend toward 5%. Answers 'how much retainage can be withheld on my project in [state]', 'when must retainage be released', and 'does my state require retainage escrow'.",
       "records": 30,
-      "last_verified": "2026-08-16",
+      "last_verified": "2026-08-17",
       "url": "https://referencesource.org/construction-retainage-limits-by-state/",
       "data": "https://referencesource.org/construction-retainage-limits-by-state/data.json"
     },
@@ -477,7 +477,7 @@
       "title": "Federal controlled substance schedule (I-V) by drug, with DEA code number",
       "description": "Fentanyl is Schedule II (DEA code 9801), cocaine Schedule II (9041) and marihuana Schedule I (7360). Every substance named in the federal drug schedules at 21 CFR 1308.11-1308.15, with the schedule it sits in, its DEA Controlled Substances Code Number, the class it is listed under, and the exact paragraph of the regulation the entry comes from. One record is one substance at one paragraph, quoted from the regulation itself. A drug can sit in more than one schedule at the same time, and the difference is usually the preparation rather than the drug: codeine is Schedule II on its own, Schedule III in a limited-strength compound, and Schedule V at not more than 200 milligrams per 100 millilitres. Each of those is a separate record, so the answer is not silently collapsed into whichever listing came first. Marijuana is split the same way: Schedule I as a plant, and Schedule III in an FDA-approved product or when subject to a state medical marijuana licence. Substances placed in Schedule I on an emergency temporary basis carry the date that placement runs until, with one deliberate exception. Fentanyl-related substances at 1308.11(h)(30) are left blank: the regulation's own Effective Date Note ends with Congress extending that paragraph 'until Sept. 30, 2025', a date now past, yet the paragraph is still printed -- because the substances did not stop being Schedule I. Congress put them there permanently on July 16, 2025 by the HALT Fentanyl Act (Public Law 119-26), which added paragraph (e) to Schedule I of 21 U.S.C. 812(c), and 21 CFR 1308.11 does not mention it. Printing 'expires Sept. 30, 2025' against that row would be a verbatim quote of the regulation and would answer the question backwards. Two limits are worth knowing: the anabolic steroids in 1308.13(f) share a single code number for the whole class, so individual steroids are published with no code rather than an invented one, and a few entries print XXXX where a code would go. Answers what schedule a given drug is in, whether marijuana is Schedule I or III, what the DEA code number for a substance is, and when a temporary listing expires.",
       "records": 595,
-      "last_verified": "2026-12-10",
+      "last_verified": "2026-12-09",
       "url": "https://referencesource.org/dea-controlled-substance-schedule-by-drug/",
       "data": "https://referencesource.org/dea-controlled-substance-schedule-by-drug/data.json"
     },
@@ -801,7 +801,7 @@
       "title": "Federal hours-of-service exemptions by commercial driver operation type",
       "description": "Commercial motor vehicle drivers are subject to federal hours-of-service limits (49 CFR 395.3: an 11-hour driving cap inside a 14-hour window, a 30-minute break after 8 hours of driving, and a 60-hour/7-day or 70-hour/8-day on-duty cap), but 49 CFR 395.1 says the rules apply to every carrier and driver 'except as provided in paragraphs (b) through (x) of this section' -- a list of operation-specific carve-outs covering short-haul driving, agriculture and livestock, oilfield and well-drilling work, utility service, ready-mixed concrete, motion-picture production, railroad signal work, beekeeping, hi-rail and pipeline welding trucks, and more. Each carve-out removes a different requirement and carries its own radius, time window or condition, and they are scattered through one long section. Each record here is one exemption: who qualifies, the bright-line condition, and exactly which requirement it removes, quoted verbatim from the regulation. Answers 'do hours-of-service rules apply to my delivery route', 'is there an hours-of-service exemption for farm work', 'what counts as short-haul under the FMCSA rules'.",
       "records": 31,
-      "last_verified": "2026-12-10",
+      "last_verified": "2026-12-24",
       "url": "https://referencesource.org/federal-hours-of-service-exemptions-by-operation-type/",
       "data": "https://referencesource.org/federal-hours-of-service-exemptions-by-operation-type/data.json"
     },
@@ -828,7 +828,7 @@
       "title": "Federal rules taking effect: every US final rule in the Federal Register, by effective date",
       "description": "47 federal rules take effect on 1 January 2027 and 120 during the month: 29 PHMSA pipeline-safety updates, CMS's CY 2027 Physician Fee Schedule, Hospital Outpatient and ESRD payment rules, CFPB rules on Truth in Lending (Regulation Z) and Consumer Leasing (Regulation M). Also on 1 January: the CFPB's higher-priced mortgage appraisal exemption threshold and the DEA's special registrations for telemedicine. 187 rules take effect in December 2026. 1,080 rules in all from 102 agencies, running to 7 March 2033: 900 take effect in 2026, 173 in 2027, 5 in 2028 and one each in 2029 and 2033. These are US final rules already published in the Federal Register, listed by the date each one takes effect: near-term dates and dates years away, all of them already binding law. Every record carries the agency, the CFR parts it amends, the effective date as the rule prints it, and the rule's verbatim DATES paragraph. Answers 'which federal regulations take effect on January 1, 2027', 'what rules affecting 47 CFR part 10 are already published but not yet in force', 'what is the compliance date for the DOJ web accessibility rule', and 'what changes are coming for my industry that are already law'. The hard part is that a rule published in 2023 can carry a 2026 or 2033 effective date: the obligation is already binding law, it is nowhere near the front page, and the only way to find it is to know it exists. This is the enumeration keyed on effective date, not a list of things that have not happened yet: a rule stays listed after its date passes until the next re-harvest moves the window, so the list always holds rules whose dates are behind us as well as rules still to come. Quoted from each rule's own Federal Register document, found through the Federal Register's API at federalregister.gov.",
       "records": 1080,
-      "last_verified": "2026-12-11",
+      "last_verified": "2026-12-24",
       "url": "https://referencesource.org/federal-rules-taking-effect/",
       "data": "https://referencesource.org/federal-rules-taking-effect/data.json"
     },
@@ -871,8 +871,8 @@
     {
       "slug": "final-paycheck-deadlines-by-state",
       "title": "Final paycheck deadlines by US state \u2014 how long an employer has to pay a departing employee's last wages, quoted from the state's own labor law",
-      "description": "A fired employee's final pay, in each statute's own words: due immediately in California, Colorado and Nevada; within 24 hours of separation in Utah; within 72 hours in New Hampshire and Vermont; the next regular payday in 13 states. 35 jurisdictions, each quoted. Every state sets its own deadline for paying a departing employee's final wages, and most states set two different deadlines depending on whether the employee was fired (often immediate or within days) or quit voluntarily (often the next scheduled payday). Several states also set a specific penalty for a late final paycheck \u2014 California's waiting-time penalty continues the employee's daily wage for up to 30 days; Massachusetts mandates treble damages. Existing 50-state charts are maintained by payroll vendors as marketing content and, with one exception, do not cite or link the state's own statute per row \u2014 a comparison chart that cannot be checked against its own source. Each record is one state, with the deadline for an involuntary termination, the deadline for a voluntary quit where it differs, any stated penalty for late payment, and the statute or agency page it comes from, each backed by a verbatim quote. Answers 'how long does my employer have to give me my last paycheck in [state]' and 'what happens if my final paycheck is late'.",
-      "records": 34,
+      "description": "A fired employee's final pay, in each statute's own words: due immediately in California, Colorado and Nevada; within 24 hours of separation in Utah; within 72 hours in New Hampshire and Vermont; within three working days in Alaska; at the time of discharge in Hawaii; the next regular payday in 13 states. 46 jurisdictions, each quoted. Louisiana is the rare state where the earlier of two dates governs: the next payday or fifteen days, whichever comes first. Georgia is the first row for a state that names no deadline at all: its labour department answers the question with the federal wage law and the magistrate court. Ohio alone sets no deadline tied to the separation itself: its prompt-pay statute's semimonthly schedule is the only timing rule a departing employee has. Every state sets its own deadline for paying a departing employee's final wages, and most states set two different deadlines depending on whether the employee was fired (often immediate or within days) or quit voluntarily (often the next scheduled payday). Several states also set a specific penalty for a late final paycheck \u2014 California's waiting-time penalty continues the employee's daily wage for up to 30 days; Massachusetts mandates treble damages. Existing 50-state charts are maintained by payroll vendors as marketing content and, with one exception, do not cite or link the state's own statute per row \u2014 a comparison chart that cannot be checked against its own source. Each record is one state, with the deadline for an involuntary termination, the deadline for a voluntary quit where it differs, any stated penalty for late payment, and the statute or agency page it comes from, each backed by a verbatim quote. Answers 'how long does my employer have to give me my last paycheck in [state]' and 'what happens if my final paycheck is late'.",
+      "records": 46,
       "last_verified": "2026-08-31",
       "url": "https://referencesource.org/final-paycheck-deadlines-by-state/",
       "data": "https://referencesource.org/final-paycheck-deadlines-by-state/data.json"
@@ -981,7 +981,7 @@
       "title": "Garage door opener remote and keypad compatibility, by opener model",
       "description": "Garage door opener manufacturers (LiftMaster/Chamberlain/Craftsman, Genie, Overhead Door, Linear, Stanley, Wayne Dalton and others) have shipped several generations of remote-control radio protocol on the same badge over 40 years \u2014 8- and 9-position dip switch, then rolling-code systems each vendor names differently (Genie's Intellicode, Overhead Door's CodeDodger, Chamberlain's Billion Code, Security+ and Security+ 2.0, Linear's MegaCode) \u2014 and a replacement remote or keypad only works with the openers sharing its protocol generation, not merely its brand. No single neutral source lists this across brands: every chart found is one manufacturer's own page or one parts retailer's page for a single brand. Each record is one opener model, giving the protocol generation or dip-switch/learn-button/frequency signature that determines what will pair with it, and the visor remote, mini or keychain remote and wireless keypad part numbers the source lists for that model \u2014 each quoted verbatim from the chart row it came from. Answers 'will this remote work with my [brand] opener', 'what remote do I need for a [model] garage door opener' and 'what keypad fits a 1994 opener'.",
       "records": 663,
-      "last_verified": "2026-12-10",
+      "last_verified": "2026-12-24",
       "url": "https://referencesource.org/garage-door-opener-remote-keypad-compatibility/",
       "data": "https://referencesource.org/garage-door-opener-remote-keypad-compatibility/data.json"
     },
@@ -1017,7 +1017,7 @@
       "title": "Gift card expiration, fee and cash-redemption rules by state",
       "description": "State gift card / gift certificate consumer protections compared against the federal CARD Act floor (15 U.S.C. 1693l-1: no expiry under 5 years, dormancy fees only after 12 months of inactivity). Each record is one state, giving whether expiration dates are banned or limited, whether dormancy/service fees are banned or capped, and the balance below which the holder may demand cash redemption. Answers 'can my gift card expire in [state]', 'can a store charge an inactivity fee in [state]', and 'can I cash out a small gift card balance in [state]'. The federal 5-year rule is what assistants answer with, and it is wrong wherever a state bans expiry outright (Arizona, California, Connecticut, Florida, Maine, Minnesota, Montana, Oregon, Rhode Island, Washington), sets a longer floor (New York nine years, Massachusetts seven, North Dakota six) or grants cash redemption (California under $15; Colorado at $5 or less; Hawaii, Maine, Montana, Oregon and Washington under $5; Vermont and Rhode Island under $1). States amend these: New York moved to 9 years no-fee in 2022; California's cash-redemption threshold changed. Only content-mill and vendor charts assemble this today, and none cites the statute text.",
       "records": 31,
-      "last_verified": "2026-08-18",
+      "last_verified": "2026-12-24",
       "url": "https://referencesource.org/gift-card-consumer-protections-by-state/",
       "data": "https://referencesource.org/gift-card-consumer-protections-by-state/data.json"
     },
@@ -1053,7 +1053,7 @@
       "title": "Gas group, temperature class and autoignition temperature by substance",
       "description": "Hazardous area (explosive atmosphere) classification of individual flammable gases, vapours and combustible dusts. Each record is one substance as classified by one publisher, giving the apparatus / gas group (IIA, IIB, IIC, IIB+H2 under IEC 60079 and ATEX, or Class I Group A/B/C/D under the US National Electrical Code), the temperature class (T1 to T6), and the autoignition temperature the publisher prints. Answers 'is toluene IIA or IIB', 'what temperature class is acetone', 'MEK autoignition temperature for explosion proof equipment', 'NEC Group C equivalent IEC gas group', 'what gas group is hydrogen sulphide', and 'ethylene gas group and T class'. Publishers disagree on the autoignition temperature of the same substance -- hydrogen is printed as 500 C, 520 C and 560 C by three different manufacturers, and ethylene as 450 C and 490 C -- and because the temperature class is derived from that number the disagreement changes which equipment is legal to install. Every value is quoted from the page that printed it and attributed, so the disagreements are visible rather than averaged away.",
       "records": 73,
-      "last_verified": "2026-08-06",
+      "last_verified": "2026-12-23",
       "url": "https://referencesource.org/hazardous-area-substance-classification/",
       "data": "https://referencesource.org/hazardous-area-substance-classification/data.json"
     },
@@ -1107,7 +1107,7 @@
       "title": "Health plan price-transparency machine-readable file index (marketplace issuers)",
       "description": "Where each federally-facilitated-marketplace health insurance issuer publishes the index file that points to its Transparency in Coverage machine-readable rate files. One record per issuer: the state, the HIOS issuer id, the address the issuer submitted to CMS, the host that serves it, whether that address answered an automated reader on the date given, and whether the issuer's plans are dental-only. Answers 'where is issuer 21989's machine-readable file index' and 'which of the submitted addresses still answer'. The addresses come from CMS's machine-readable URL public use file for plan year 2027; the contact email in that file's fourth column is not published here. CMS does not publish the reachability of these addresses, and the catalogue above this one is a paid commercial product.",
       "records": 317,
-      "last_verified": "2026-12-22",
+      "last_verified": "2026-12-23",
       "url": "https://referencesource.org/health-plan-price-transparency-mrf-index/",
       "data": "https://referencesource.org/health-plan-price-transparency-mrf-index/data.json"
     },
@@ -1269,7 +1269,7 @@
       "title": "Percentage method income tax withholding: the 2027 rate schedules row by row",
       "description": "For 2027 an adjusted annual wage of at least $45,900 but less than $124,350, married filing jointly, is withheld at $2,560.00 plus 12% of the amount over $45,900 on the standard schedule. Each record is one bracket row of the Annual Percentage Method table in Publication 15-T, for one filing status, with the row of the table quoted as the IRS prints it. A row carries both of the publication's schedules, because it prints them side by side on one line: the standard schedule, used for a Form W-4 from 2019 or earlier, for one from 2020 or later whose Step 2 box is not checked, and for any Form W-4P; and the Form W-4 Step 2 checkbox schedule, used where that box is checked. The adjusted annual wage is not the gross wage; it is worked out on Worksheet 1A of the same publication from the pay, the pay period and Steps 3 and 4 of the employee's Form W-4. Answers 'percentage method withholding 2027', '2027 withholding rate schedules', 'how much federal tax to withhold', 'Publication 15-T 2027 tables' and 'Step 2 checkbox withholding rate'.",
       "records": 24,
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-24",
       "url": "https://referencesource.org/irs-percentage-method-withholding/",
       "data": "https://referencesource.org/irs-percentage-method-withholding/data.json"
     },
@@ -1278,7 +1278,7 @@
       "title": "IRS payroll and withholding forms by year: which revision is current, and is this year's out yet?",
       "description": "The 2027 Form W-4 is final: the IRS posted it on 18 December 2026, along with the 2027 Form W-4P and Form W-4R. Publication 15-T for 2027, the withholding methods a payroll clerk uses, was posted on 9 December 2026 and Publication 15 (Circular E) for 2027 on 16 December 2026. Each record is one IRS payroll product for one year, with the row of the IRS's own list quoted: the revision date, the posted date where the list prints one, the address of the PDF, and which of three lists the row came from \u2014 forms, instructions and publications for the revision in force, draft tax forms for a revision not yet final, and prior year products for a revision since replaced, whose archived copy stays at irs.gov. A record says plainly when no revision for the year is on any list and which revision therefore still stands. Forms revised by month rather than by year, such as Form 941 and Form W-4V, carry the revision as printed ('Mar 2026'). Answers 'is the 2027 W-4 out', 'what revision of Form W-4 do I use', '2027 Publication 15-T', 'where is the 2024 Form 941' and 'is the 2027 form a draft'.",
       "records": 67,
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-23",
       "url": "https://referencesource.org/irs-withholding-forms-by-year/",
       "data": "https://referencesource.org/irs-withholding-forms-by-year/data.json"
     },
@@ -1287,7 +1287,7 @@
       "title": "Withdrawn and superseded ISO standards",
       "description": "Every deliverable in ISO's own open-data register that has been withdrawn or superseded, with the replacement the register points to. Answers 'ISO 9001:2008 withdrawn \u2014 replaced by what', 'is ISO 13485:2003 still current', and 'what replaced IEC 31010:2009' \u2014 the lookup assistants get confidently wrong on an obscure designation, because the supersession chain is versioned, scattered across editions, and only ever published as a machine-readable file. 24,640 records read from the ISO Open Data CSV, each quoting the CSV row it came from, and each on a page of its own. Two things the register does not give, so neither do these pages: the date a standard was withdrawn (the only date in the file is the deliverable's own publication date), and any guarantee that the named replacement has itself been published. Measured 2026-09-14: 2,507 records (10.2%) name at least one replacement the register has never given a publication date, and on 416 of those (1.7%) every replacement named is unpublished \u2014 a revision project that is registered but that you cannot obtain. The test is the register's own publicationDate column, not the designation's spelling: all 29,680 rows it marks withdrawn and all 8,559 it marks current carry a publication date, and these replacement rows carry none.",
       "records": 24640,
-      "last_verified": "2026-09-14",
+      "last_verified": "2026-12-23",
       "url": "https://referencesource.org/iso-standard-supersessions/",
       "data": "https://referencesource.org/iso-standard-supersessions/data.json"
     },
@@ -1314,7 +1314,7 @@
       "title": "Kubernetes component version skew policy: how far apart component versions can be in a supported cluster",
       "description": "kubelet may be up to three minor versions older than kube-apiserver; kube-proxy up to three older, and up to three older or newer than its kubelet; kubectl within one minor version either way; kube-controller-manager, kube-scheduler and cloud-controller-manager one older. The newest and oldest kube-apiserver in an HA cluster must be within one minor version. That is the maximum version difference Kubernetes supports between cluster components, one record per governed component pair, from the project's own version-skew-policy page. Answers 'how many minor versions behind can my kubelet be', 'can kubectl be newer than kube-apiserver', 'what must already be upgraded before I upgrade this component'. Getting this wrong during a rolling upgrade breaks node registration or blocks the upgrade path, usually discovered mid-rollout. The rule text is stable in structure release to release; the version numbers in the worked examples move with each Kubernetes minor release, so the numeric examples need re-verification on that cadence.",
       "records": 6,
-      "last_verified": "2026-12-10",
+      "last_verified": "2026-12-24",
       "url": "https://referencesource.org/kubernetes-version-skew-policy/",
       "data": "https://referencesource.org/kubernetes-version-skew-policy/data.json"
     },
@@ -1386,7 +1386,7 @@
       "title": "Third-party litigation funding disclosure requirements by US state \u2014 whether the law requires a party to disclose a litigation funding agreement, to whom, and on what trigger, quoted from the statute itself",
       "description": "When an outside investor pays a plaintiff's litigation costs in exchange for a cut of any recovery, most states say nothing about whether the other side, or the court, ever gets to know the funder exists or what it can control \u2014 discovery of the agreement is fought case by case. A small but fast-growing minority now write disclosure into a statute instead: Wisconsin (2018, the first), Indiana (2023), Montana (2023), West Virginia (a 2024 amendment) and Kansas (a 2025 amendment) each require a party who has taken litigation funding to say so without waiting for a discovery request \u2014 and Wisconsin, West Virginia and Montana do it in nearly identical statutory language, evidence the wording is being copied state to state as the idea spreads. What has to be handed over differs: Wisconsin, West Virginia and Montana require the agreement itself, Kansas requires the agreement to the court in camera plus a six-item sworn statement to the other parties, and Indiana requires only written notice that a funding contract exists. At least six more states legislated on litigation funding in 2025\u20132026 (Georgia, Arizona, Tennessee, Louisiana, Oklahoma, New York), a Michigan bill passed its House in May 2026, and a federal Litigation Funding Transparency Act (S. 3826, 119th Congress) sits in Senate Judiciary Committee \u2014 this is actively moving ground, not settled law. No comprehensive, current, citation-backed free tracker exists: the one law-firm '50-state guide' found (Lewis Brisbois) is a JS-gated page with no readable body; the one maintained comparison site found (CaseGlide, checked 2026-09-02) cites zero statute sections anywhere, and is flatly wrong about West Virginia \u2014 it says West Virginia only 'regulates funder conduct rather than compelling disclosure,' when W. Va. Code \u00a746A-6N-6 requires exactly the same automatic disclosure to other parties that Wisconsin's statute does. This asset states, per state, the clause that creates that obligation \u2014 who must disclose, to whom, and when \u2014 quoted verbatim from the state's own official legislature host \u2014 its online code where that is readable, and its enrolled act where the code viewer serves no text, as is the case for Indiana. It covers only the obligation to disclose inside a lawsuit: statutes that instead regulate what a funder must put in its contract with the consumer who borrows (West Virginia \u00a746A-6N-5, Arizona's SB 1215, and reportedly Georgia's and New York's 2025 acts) are a different mechanism and are deliberately out of scope, noted in the source list rather than folded in. Answers 'does my state require disclosure of litigation funding', 'do I have to tell the other side I have a litigation funder', 'is third-party litigation funding regulated in my state'.",
       "records": 5,
-      "last_verified": "2026-09-02",
+      "last_verified": "2026-12-24",
       "url": "https://referencesource.org/litigation-funding-disclosure-requirements-by-state/",
       "data": "https://referencesource.org/litigation-funding-disclosure-requirements-by-state/data.json"
     },
@@ -1440,7 +1440,7 @@
       "title": "Medical Debt Interest Caps and Collection Restrictions by State",
       "description": "Since 2022, at least nine states have passed medical-debt-specific consumer protection statutes on top of ordinary debt-collection law: a cap on the interest rate a hospital or debt buyer may charge on medical debt, a minimum waiting period before debt can be sold or a suit filed, a ban on wage garnishment or a lien on the patient's home for medical debt, or a dollar floor below which a hospital may not sue at all. Each state uses a different mechanism and a different number, several were enacted or took effect in the last 12 months (Louisiana, Rhode Island, Virginia, Maryland, Maine, Colorado, New Jersey, New York), and the only free 50-state assembly (Commonwealth Fund, researched through June 2025) already predates most of them. A patient or advocate asking 'can they charge me interest on this hospital bill' or 'can they garnish my wages for this' gets a different, checkable, statute-backed answer depending on the state.",
       "records": 9,
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-24",
       "url": "https://referencesource.org/medical-debt-collection-protections-by-state/",
       "data": "https://referencesource.org/medical-debt-collection-protections-by-state/data.json"
     },
@@ -1494,7 +1494,7 @@
       "title": "US minimum wage rates by state, city, and worker type",
       "description": "Current minimum wage, 60 US jurisdictions: each state plus the cities and counties with a higher rate. Standard rates only, with the next scheduled increase where the state's own agency states it. A rate whose scheduled date has arrived is the rate stated here from that day, with the rate before it kept beside it. Sixteen of them rise on 1 January 2027 and each carries the new rate with the sentence that states it, read from the state's own agency page, poster or statute on 16 December 2026: California to $17.40, Washington to $17.73, Connecticut to $17.48, Rhode Island to $17.00, New Jersey to $16.48, Maine to $15.70, Arizona to $15.65, Nebraska to $15.26, Colorado to $15.71, Michigan to $15.00, Vermont to $14.91, Virginia to $13.75, South Dakota to $12.30, Minnesota to $11.87, Ohio to $11.40 and Montana to $11.20. Three states that are often assumed to rise do not: New York's rate holds at $17.00 downstate and $16.00 upstate because an inflation off-ramp in its law was met, Missouri holds at $15.00 because its statute ended the yearly adjustment, and Hawaii steps from $16.00 straight to $18.00 on 1 January 2028. The rate shown for each jurisdiction is the one in force now, through 31 December 2026, so the table answers both days.",
       "records": 60,
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-24",
       "url": "https://referencesource.org/minimum-wage-rates-by-jurisdiction/",
       "data": "https://referencesource.org/minimum-wage-rates-by-jurisdiction/data.json"
     },
@@ -1512,7 +1512,7 @@
       "title": "How far off a US fuel pump, LPG meter or EV charger is allowed to be (NIST Handbook 44)",
       "description": "The accuracy every commercial device that sells fuel or energy in the United States has to hold, taken from NIST Handbook 44 -- the specifications and tolerances that state weights-and-measures programs adopt by reference and enforce when they inspect a gas pump. Each record is one row of one tolerance table: the commodity or device the row covers, its accuracy class, and the three limits the handbook prints for it. Answers 'how accurate does a gas pump have to be' (a retail petrol or diesel dispenser is Accuracy Class 0.5: 0.5 % once in service, 0.3 % when newly installed), 'is a new dispenser held to a tighter standard than one already in service' (yes -- the acceptance tolerance for a new or newly repaired device is tighter than the maintenance tolerance that applies afterwards), and the same question for propane, anhydrous ammonia, CNG, hydrogen, liquid CO2, cryogenic products and EV chargers. Covers Handbook 44 sections 3.30 (liquid-measuring devices), 3.31 (vehicle-tank meters), 3.32 (LPG and anhydrous ammonia), 3.33 (hydrocarbon gas vapor), 3.34 (cryogenic), 3.37 (mass flow meters), 3.38 (carbon dioxide), 3.39 (hydrogen) and 3.40 (electric vehicle fueling systems). Three things to read alongside the numbers. First, the handbook footnotes that special test tolerances do not apply to retail motor fuel or retail Diesel Exhaust Fluid dispensers at all, so the special-test column in section 3.30 is not a limit a filling-station pump is held to; that footnote is carried here as its own record. Second, the Accuracy Class 0.5 percentages stop applying on a small test draft: in section 3.30, a draft of 40 L (10 gal) or less is held to a volume figure instead of a percentage, and in section 3.31 to 6 in3 for a 5 gallon draft and 11 in3 for a 10 gallon one. The section 3.30 version of that exception is a record here. Third, this is a first pass over a source published only as a PDF: a table row is included only where the device, the class and the printed limits sit in one continuous run of text, so a handful of rows whose bullets are split across a page break by the PDF's running footer are not yet here -- section 3.30's Accuracy Class 0.3 row is the notable omission, and the equivalent row is present from sections 3.31 and 3.37. Nothing is reconstructed across a break; a row we cannot quote whole is left out.",
       "records": 30,
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-24",
       "url": "https://referencesource.org/motor-fuel-dispenser-measurement-tolerances-nist/",
       "data": "https://referencesource.org/motor-fuel-dispenser-measurement-tolerances-nist/data.json"
     },
@@ -1557,7 +1557,7 @@
       "title": "NFC pay period calendar 2027: every pay date and the pay period it pays, through 2030",
       "description": "A federal employee serviced by the National Finance Center is paid for pay period 1 of 2027 on Thursday, February 4, 2027, with the direct deposit on Monday, February 1. Every pay date falls on a Thursday. This table holds all 26 pay periods of each of the leave years 2026, 2027, 2028, 2029 and 2030: 130 pay dates, from February 5, 2026 to January 16, 2031. The last two pay periods of 2026 are paid on January 7 and January 21, 2027, which is why a pay date in January pays the year before. Each record is one pay period, with the National Finance Center's own row for it quoted: the pay period number, the EFT or paper check date and the official pay date. This is the only table here that says which pay period a pay date pays; the General Services Administration's 2027 calendar, a separate table, prints its pay dates without naming the pay period they pay. The National Finance Center is the Department of Agriculture's payroll provider and services many federal agencies; an employee paid by another provider should use that provider's calendar. Answers 'NFC pay period calendar 2027', 'federal pay dates 2027', '2028 payroll calendar', '2029 pay period calendar', 'when do federal employees get paid in 2027', 'what pay period does the February 4 2027 pay date pay' and 'when is pay period 6 of 2027 paid'.",
       "records": 130,
-      "last_verified": "2026-12-22",
+      "last_verified": "2026-12-23",
       "url": "https://referencesource.org/nfc-pay-period-calendar/",
       "data": "https://referencesource.org/nfc-pay-period-calendar/data.json"
     },
@@ -1575,7 +1575,7 @@
       "title": "NIST cryptographic algorithm deprecation schedule: what is approved, deprecated, and disallowed, and when",
       "description": "The status NIST gives a cryptographic algorithm, key length or use, in NIST's own words (Acceptable, Deprecated, Disallowed, Legacy use, or for DSA 'No longer approved'), the date the status changes, and what NIST names as the replacement. The records follow the rows of the nine tables of SP 800-131A Rev. 2 (March 2019, the transition guidance in force) and the transition tables of NIST IR 8547 (final, October 2026), with FIPS 186-5 for DSA and EdDSA, and the security-strength tables of SP 800-57 Part 1 Rev. 5, SP 800-56A, SP 800-56B and SP 800-186; each is quoted from the NIST publication itself. What the SP 800-131A Rev. 3 draft of October 2024 would change is given only as 'the draft proposes'. The dates most asked about: RSA, ECDSA, EdDSA, Diffie-Hellman and ECDH are deprecated after 2030 and disallowed after 2035, with earlier deadlines for federal high value assets and high impact systems (key establishment by December 31, 2030, signatures by December 31, 2031); three-key TDEA (Triple DES, 3DES) has been disallowed for encryption since the end of 2023 unless other NIST guidance specifically allows it; SHA-1 is deprecated and will be disallowed in FIPS-validated modules after 2030; AES-128, AES-192 and AES-256 are acceptable with no change scheduled. Answers 'is RSA deprecated?', 'when is RSA-2048 end of life?', 'is AES-128 deprecated?', 'is SHA-256 deprecated?', 'is 3DES still allowed?', 'when is SHA-1 disallowed?' and 'what replaces ECDSA?'. Key sizes, curves and groups have records of their own with the security strength NIST prints for each (RSA-1024 is 80 bits or less and disallowed; RSA-2048 is 112 bits; RSA-3072 128; RSA-4096 152; P-256 and Ed25519 128; Diffie-Hellman group 14 112): a larger RSA key or curve does not get a later date than 2030 and 2035. DES was withdrawn as an approved algorithm in 2005 (SP 800-175B Rev. 1) and MD5 is not a NIST-approved algorithm (SP 800-52 Rev. 2). RC4 is not in any of these publications, so it has no record here. The protocols that carry these algorithms have records too, because NIST states rules for them in its own publications: TLS 1.0, TLS 1.1, TLS 1.2, TLS 1.3, SSL 2.0 and SSL 3.0 from SP 800-52 Rev. 2 (the TLS guidelines), and IKEv1, IKEv2, the IPsec Authentication Header (AH), manual keying, 3DES-in-IPsec and the IKE Diffie-Hellman groups from SP 800-77 Rev. 1 (the IPsec VPN guide). SP 800-52 Rev. 2 gives TLS 1.0 and TLS 1.1 three different answers and each record carries all three: a federal server serving only government users shall not use TLS 1.0 and should not be configured for TLS 1.1; a server facing citizens or businesses may configure both when necessary; a federal client may use both to reach private-sector servers. Only SSL 2.0 and SSL 3.0 are refused everywhere, with no exception. TLS 1.2 is required of federal servers and clients, support for TLS 1.3 has been required since January 1, 2024, and federal agencies must support TLS 1.3 no later than January 2, 2030 under Executive Order 14306 and OMB M-26-15. On the IPsec side IKEv1 is the publication's own 'Obsolete' and should not be used for new deployments, AH 'has been obsoleted and should not be implemented or deployed', and manual keying 'shall not be used'. Individual TLS cipher suites have no records here yet: SP 800-52 Rev. 2 does list acceptable suites by name (TLS_AES_128_GCM_SHA256 among some ninety-six suite identifiers the document names) and those rows are not held yet. It does not mention RC4 or Camellia at all, so neither has a record.",
       "records": 112,
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-24",
       "url": "https://referencesource.org/nist-cryptographic-algorithm-deprecation-schedule/",
       "data": "https://referencesource.org/nist-cryptographic-algorithm-deprecation-schedule/data.json"
     },
@@ -1647,7 +1647,7 @@
       "title": "Nursing homes under CMS Special Focus Facility oversight: current SFFs, candidates, graduates and terminations, by CMS certification number",
       "description": "86 US nursing homes are Current Special Focus Facilities on the CMS list of 2 December 2026; 437 more are on the SFF candidate list, 129 have graduated and three have left Medicare and Medicaid. Most current SFFs: California 6, Texas 6, Ohio 5, Illinois 4, Pennsylvania 4. Each record is one facility, identified by its six-digit CMS certification number (provider number), carrying the facility name, address, city, state, ZIP and phone exactly as CMS prints them, which of the four tables it appears in, the date of its most recent inspection, whether that inspection met the graduation criteria, and how many months it has been an SFF. Seven editions are held (24 April 2024, 25 March 2026, and 29 July, 26 August, 30 September, 28 October and 2 December 2026), so a facility that was an SFF in an earlier list is still findable. Answers 'is this nursing home a special focus facility', 'which nursing homes in Ohio are on the SFF list', 'how long has this home been under enhanced oversight', 'which homes graduated from the SFF program', and 'which nursing homes were terminated from Medicare'. CMS publishes this as a single PDF that is overwritten every month, with no archive index, no per-facility page and no statement of what changed, so a month-stamped question \u2014 and people search month-stamped, see the autocomplete evidence in state/territories/nursing-home-special-focus-facilities.json \u2014 has no published answer at all.",
       "records": 4525,
-      "last_verified": "2026-11-15",
+      "last_verified": "2026-12-24",
       "url": "https://referencesource.org/nursing-home-special-focus-facilities/",
       "data": "https://referencesource.org/nursing-home-special-focus-facilities/data.json"
     },
@@ -1665,7 +1665,7 @@
       "title": "OEM maintenance schedule by vehicle model and year, sourced from the manufacturer's own document",
       "description": "What the manufacturer's own maintenance guide says to do at each mileage/time interval, one record per make, model, model year, interval and service item, each quoted from the manufacturer's own PDF. Toyota publishes a Warranty & Maintenance Guide per model and model year at assets.sia.toyota.com, and those documents are behind every record here \u2014 one make so far. Published today: the 2024 Camry, the 2026 Camry, the 2025 Corolla, RAV4, Tacoma, Tundra, Highlander, 4Runner and Sienna, and the 2026 Sequoia Hybrid, including the Special Operating Conditions schedule and the condition each of those items applies under. The 2025 Camry and 2025 Prius guides have been fetched and checked, and their records are deliberately not published here yet.",
       "records": 6111,
-      "last_verified": "2026-12-11",
+      "last_verified": "2026-12-24",
       "url": "https://referencesource.org/oem-vehicle-maintenance-schedule-by-model/",
       "data": "https://referencesource.org/oem-vehicle-maintenance-schedule-by-model/data.json"
     },
@@ -2034,7 +2034,7 @@
       "title": "Security and network software versions: the day each one reaches end of life",
       "description": "The release date and the end-of-life date of every software version on Palo Alto Networks' own End-of-Life Summary, one page per version: PAN-OS and Panorama, the GlobalProtect app, Prisma SD-WAN, the Cortex XDR agent with its Traps and ESM forebears, Cortex XSOAR on-premises, Prisma Browser and Prisma Cloud Compute Edition. Answers 'when does PAN-OS 11.1 reach end of life', 'is PAN-OS 10.2 still supported', 'when does GlobalProtect 6.1 go end of life', 'when does Cortex XSOAR 8.12 reach end of life' and 'what is the last supported Cortex XDR agent'. Cortex XSOAR 6.14 is on the page with no end-of-life date, as Active, so it has no record here; the vendor states separately that every Cortex XSOAR 8.x on-premises customer reaches end of life on 30 September 2029. The vendor states two different ends for PAN-OS -- Standard Support and the later Extended Support+ -- and both are printed here, because a firewall running 10.2 is out of standard support since 27 August 2025 but carries an extended date of 31 March 2027. The free software-lifecycle aggregators cover the languages and the operating systems a repository pins; the edge security software CISA's binding operational directives are about is read off each vendor's own lifecycle page, which is what this table quotes. Palo Alto Networks is the first vendor; the table is built to take the others one section map at a time.",
       "records": 208,
-      "last_verified": "2026-12-21",
+      "last_verified": "2026-12-23",
       "url": "https://referencesource.org/security-software-version-end-of-life/",
       "data": "https://referencesource.org/security-software-version-end-of-life/data.json"
     },
@@ -2043,7 +2043,7 @@
       "title": "Septic system inspection at property sale: which states require it",
       "description": "For 7 US states so far whose statute, code or environmental agency states a position: whether a septic (onsite sewage) system must be inspected when the property is sold or the deed transfers, who must obtain it, and any exemptions. The sibling of well-water-testing-at-property-transfer, and it carries a date that will make today's answers wrong: Washington's WAC 246-272A-0270 requires, verbatim, 'Beginning February 1, 2027, obtain an inspection ... by a third-party inspector authorized by the local health officer' at the time of property transfer \u2014 so every page and model answering 'no statewide requirement in Washington' becomes wrong on that date. Iowa Code 455B.172 already requires a certified time-of-transfer inspection before deed transfer; Massachusetts Title 5 is the flagship law (mass.gov currently 403s our fetcher \u2014 use the 310 CMR 15.301 regulation text). Most states have no statewide rule and the requirement is county-level or the lender's; those statements are records too. Answers 'do I need a septic inspection to sell my house in [state]', 'what is a time of transfer inspection', and 'when does Washington's septic inspection rule start'. States whose authority states nothing get no record.",
       "records": 7,
-      "last_verified": "2026-11-26",
+      "last_verified": "2026-12-24",
       "url": "https://referencesource.org/septic-inspection-at-property-transfer/",
       "data": "https://referencesource.org/septic-inspection-at-property-transfer/data.json"
     },
@@ -2052,7 +2052,7 @@
       "title": "What can be mailed: USPS hazardous materials, plus item rules for post and couriers",
       "description": "USPS prohibits alcoholic beverages, fireworks and practice ammunition in domestic mail, air and surface. Lighters containing flammable gas: surface only. Perfume containing alcohol: US ground only. Vapes (ENDS): restricted in all domestic mail. 3,075 records, each quoted. Whether a named substance or item may be mailed, and on what conditions. Five records in six are the USPS hazardous materials table \u2014 Publication 52, Appendix A, 2,611 records \u2014 which is one row per Department of Transportation proper shipping name ('Ammonium metavanadate', 'Refrigerant gas R-404A', 'Diesel fuel'), carrying its hazard class, UN number, packing group, and whether it is prohibited or restricted in domestic mail by air and by surface. The remaining ~460 records are item-category rules of the kind a sender searches for by name: USPS's own consumer restriction pages, UK postal (Royal Mail, Post Office, Parcelforce, Royal Mail Wholesale), the UPU prohibited-articles entries for the US and UK, US CBP on the de minimis suspension, and six general duties from 49 CFR that bind every mode of transport and therefore bind the mail too. All three private couriers are covered as of 2026-09-01: FedEx (the International Connect prohibited and restricted item lists), UPS (the US Tariff/Terms and Conditions of Service \u2014 the items not accepted for transportation, plus the commodity sections on alcohol, marijuana and hemp, biological substances, firearms and ammunition, dry ice, limited quantity packages, hazardous waste and mercury, live animals, perishables, portable electronic devices, and tobacco and vaping), and DHL Express US (the prohibited commodities and the items needing prior approval, from DHL's own US 'what can I ship' page). Answers 'is UN2859 mailable', 'can I mail a lighter', 'USPS lithium battery mailing rules' and 'is [item] prohibited or restricted by [carrier]'. The carrier and scope fields on each record say whose rule it is and where it applies. For whether an item may be carried on an aircraft, which is a different question, see air-travel-item-restrictions \u2014 the 100 FAA, TSA, IATA and airline records that used to be in here moved there on 2026-10-07 and every one of their URLs still redirects.",
       "records": 3068,
-      "last_verified": "2026-08-10",
+      "last_verified": "2026-12-24",
       "url": "https://referencesource.org/shipping-restrictions-by-class/",
       "data": "https://referencesource.org/shipping-restrictions-by-class/data.json"
     },
@@ -2079,7 +2079,7 @@
       "title": "Social Security payment schedule 2027: the date for each birth date, month by month",
       "description": "Social Security retirement, survivors and disability benefits are paid on the second, third or fourth Wednesday of the month, by the beneficiary's date of birth: the 1st to the 10th on the second Wednesday, the 11th to the 20th on the third, the 21st to the 31st on the fourth. For January 2027 that is January 13, January 20 and January 27. Each record is one month of 2027 for one birth-date group, with the row of the Social Security Administration's own schedule quoted and the date worked out from the calendar it prints. Two further records hold the rule for the people the Wednesdays do not cover: someone who received Social Security before May 1997, or who receives both Social Security and SSI, is paid on the 3rd, and SSI on the 1st. Answers 'social security payment schedule 2027', 'schedule of social security payments 2027', 'when do I get my social security check in 2027' and 'what day is social security paid if I was born on the 15th'.",
       "records": 38,
-      "last_verified": "2026-12-22",
+      "last_verified": "2026-12-24",
       "url": "https://referencesource.org/social-security-payment-dates/",
       "data": "https://referencesource.org/social-security-payment-dates/data.json"
     },
@@ -2088,7 +2088,7 @@
       "title": "Software end-of-support dates",
       "description": "Python 3.9 reached end of security support on 31 October 2025 and Node.js 18 (LTS) on 30 April 2025. Release, end-of-active-support and end-of-security-support (EOL) dates for every release of Python, Node.js, Ubuntu, Debian, Alpine Linux, Go and PostgreSQL, each with the line of endoflife.date's published data that states it. Answers 'when does Node.js 18 reach end of life', 'is Python 3.9 still supported', 'when does Debian bookworm support end' and 'is Go 1.19 still supported'. The seven were chosen as the commonest things a repository pins; no other product is covered yet.",
       "records": 204,
-      "last_verified": "2026-10-05",
+      "last_verified": "2026-12-23",
       "url": "https://referencesource.org/software-end-of-support/",
       "data": "https://referencesource.org/software-end-of-support/data.json"
     },
@@ -2142,7 +2142,7 @@
       "title": "SSI state supplement amounts by state and living arrangement",
       "description": "The federal SSI payment (the Federal Benefit Rate) is one number nationwide, but most states add a State Supplementary Payment on top of it, and that add-on varies by state and by the recipient's living arrangement (independent living, living in the household of another, domiciliary/personal-care home, nursing home, etc.) in a way no single federal page states. SSA administers the federal payment and publishes the FBR; the supplement is set and published separately by each state's own social-services agency, in its own document, on its own schedule, under its own category names. A record here is one state's one living-arrangement category with the FBR, the state supplement amount, and the date the amount took effect. Answers 'how much is the SSI state supplement in Pennsylvania for someone in a personal care boarding home', 'does Michigan add anything to the federal SSI check for domiciliary care and how much', and 'why is my total SSI payment higher than the federal maximum'. Living-arrangement categories differ in name and count from state to state \u2014 record the category exactly as the state's own document names it rather than mapping it onto a shared taxonomy, since the mapping itself is where two states' 'domiciliary care' can mean different things.",
       "records": 25,
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-23",
       "url": "https://referencesource.org/ssi-state-supplement-amounts-by-state/",
       "data": "https://referencesource.org/ssi-state-supplement-amounts-by-state/data.json"
     },
@@ -2160,7 +2160,7 @@
       "title": "State construction apprentice-to-journeyman ratio requirements by trade",
       "description": "Apprentice-to-journeyman ratio requirements for construction trades in 2 US states so far. Each record is one state and one trade or program, giving the initial ratio (how many journeymen for the first apprentice), the ratio thereafter (how many additional journeymen per additional apprentice), and whether it applies to public works, private, or both. Answers 'what is the apprentice-to-journeyman ratio for [trade] in [state]' and 'how many journeymen do I need before I can hire another apprentice on this job'. Ratios vary widely, and states structure them differently: some (MN) delegate to individual JATC programs, each with its own ratio; others (CA) set a state-wide hourly ratio on public works with trade-specific exemptions.",
       "records": 43,
-      "last_verified": "2026-11-26",
+      "last_verified": "2026-12-24",
       "url": "https://referencesource.org/state-apprenticeship-ratios-by-trade/",
       "data": "https://referencesource.org/state-apprenticeship-ratios-by-trade/data.json"
     },
@@ -2178,7 +2178,7 @@
       "title": "Certificate of need programs by US state",
       "description": "Which US states operate a certificate-of-need (CON) program for healthcare facilities, and what each program regulates. Each record is one state or DC: whether a CON program exists, which facility types are subject to review, whether any moratorium applies, and the statute citation. Answers 'does [state] require a certificate of need at all' and 'is [a hospital / an ambulatory surgery centre / a nursing home] reviewable in [state]'. This asset does not carry dollar thresholds: for the capital expenditure amount that triggers review, read from each state's own statute, see con-capital-expenditure-thresholds-by-state.",
       "records": 51,
-      "last_verified": "2026-12-11",
+      "last_verified": "2026-12-24",
       "url": "https://referencesource.org/state-certificate-of-need-programs/",
       "data": "https://referencesource.org/state-certificate-of-need-programs/data.json"
     },
@@ -2205,7 +2205,7 @@
       "title": "State construction defect statute of limitations and statute of repose periods",
       "description": "Can I still sue for this construction defect? Every US state sets two independent clocks: the statute of limitations (SOL \u2014 typically 2-6 years from discovery of the defect) and the statute of repose (SOR \u2014 typically 6-15 years from substantial completion, regardless of discovery). Both must be alive to file a claim. California gives 4 years SOL latent / 10 years SOR. Colorado gives 2 years SOL / 6 years SOR. New York has NO statute of repose for buildings. Getting this wrong means losing the right to file entirely. One record per state, sourced from the state's own statute. Answers 'construction defect statute of limitations by state', 'statute of repose for construction in Texas', 'how long can I sue for a building defect'. Adjacent to mechanics-lien-deadlines and construction-retainage-limits.",
       "records": 20,
-      "last_verified": "2026-12-11",
+      "last_verified": "2026-12-24",
       "url": "https://referencesource.org/state-construction-defect-limitations-periods/",
       "data": "https://referencesource.org/state-construction-defect-limitations-periods/data.json"
     },
@@ -2214,7 +2214,7 @@
       "title": "Consumer contract cooling-off and rescission periods by US state and transaction type",
       "description": "State-by-state comparison of the cancellation windows consumers have after signing specific types of contracts. Each record is one (state, transaction type) pair with the number of days the consumer has to cancel, the notice method required, refund timeline, and the statute citation. Covers transaction types that commonly carry cooling-off periods: home solicitation sales, health club memberships, timeshare purchases, extended warranties, hearing aid purchases, life insurance policies, dating/social referral services, credit repair services, membership travel, reverse mortgages, and door-to-door sales. The federal FTC cooling-off rule (16 CFR 429, 3 business days for door-to-door sales \u2265$25) is the baseline; states add their own transaction types and periods on top. Answers 'how many days do I have to cancel a gym membership in [state]', 'what is the cooling-off period for timeshare purchases in [state]', and 'can I cancel this extended warranty'.",
       "records": 31,
-      "last_verified": "2026-08-16",
+      "last_verified": "2026-12-24",
       "url": "https://referencesource.org/state-consumer-cooling-off-periods/",
       "data": "https://referencesource.org/state-consumer-cooling-off-periods/data.json"
     },
@@ -2232,7 +2232,7 @@
       "title": "US state consumer data privacy laws: applicability thresholds by state",
       "description": "For 18 US states so far with a comprehensive consumer data privacy law, the thresholds a business must meet for the law to apply: consumer volume (number of state residents whose data is processed), revenue from data sales (percentage of gross revenue derived from selling personal data), revenue floor (minimum annual revenue), and whether these conditions are combined with AND or OR logic \u2014 sourced from the state's own statute. Answers 'does [state]'s privacy law apply to my business', 'what are the CCPA thresholds for 2026', 'which state privacy laws have no revenue threshold', 'how many consumers triggers the Virginia privacy law', 'which states changed their privacy law thresholds in 2026' (Connecticut lowers from 100k to 35k consumers on July 1, 2026, and adds a sensitive-data trigger with no volume floor; Indiana, Kentucky, and Rhode Island took effect January 1, 2026), 'which state has the lowest privacy law threshold' (Montana: 25k consumers), and 'does Utah require both a revenue AND consumer threshold' (yes \u2014 the only state using AND logic). As of mid-2026, 20 states have comprehensive consumer privacy laws in effect. No single authority publishes the thresholds for all states \u2014 each state's statute defines its own \u2014 which is why assembled versions come from compliance-software vendors (Feroot, IAPP, MultiState, PrivacyLawMap). The thresholds spread is wide: consumer volume from 25k (Montana) to 175k (Tennessee); revenue percentage from 0% (Texas, no numeric threshold) to 50% (Virginia model); revenue floor from $0 to $26.6M (California, inflation-adjusted). The AND/OR distinction matters: most states use OR (any threshold triggers the law), while Utah requires both revenue AND consumer volume, and Connecticut (CA) requires meeting one of three distinct paths.",
       "records": 18,
-      "last_verified": "2026-12-21",
+      "last_verified": "2026-12-24",
       "url": "https://referencesource.org/state-data-privacy-applicability-thresholds/",
       "data": "https://referencesource.org/state-data-privacy-applicability-thresholds/data.json"
     },
@@ -2241,13 +2241,13 @@
       "title": "State Earned Wage Access (EWA) Regulatory Frameworks \u2014 Classification, Fee Caps, and Licensing Requirements",
       "description": "How is earned wage access regulated in 11 US states so far? Twelve states have enacted EWA-specific laws as of March 2026, with wide variation: some classify EWA as a loan requiring a consumer lending license, others create a new product category exempt from lending laws. This dataset records each state's product classification, fee caps, licensing or registration requirements, consumer protections, enforcement provisions, and statutory citations.",
       "records": 11,
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-24",
       "url": "https://referencesource.org/state-earned-wage-access-regulations/",
       "data": "https://referencesource.org/state-earned-wage-access-regulations/data.json"
     },
     {
       "slug": "state-emerging-substance-scheduling",
-      "title": "State controlled-substance scheduling of xylazine and tianeptine",
+      "title": "State controlled-substance scheduling of xylazine, tianeptine and gabapentin",
       "description": "For each US state that has acted, the controlled-substance schedule it assigns to substances that are NOT federally scheduled: xylazine and tianeptine \u2014 sourced from the state's own statute or administrative rule. Answers 'is tianeptine legal in [state]', 'is xylazine a controlled substance in [state]', and 'what schedule is tianeptine in [state]'. Control is entirely state-by-state, it is moving fast (states acted 2023\u20132026), and crucially the schedule is NOT the same everywhere: tianeptine is Schedule I in Florida, Georgia, Virginia, Minnesota, Delaware and Ohio but Schedule II in Tennessee, North Carolina and Nebraska, and xylazine is Schedule I in Florida, Schedule III in Delaware, Ohio, Nebraska and South Carolina, and Schedule IV in West Virginia. The only cross-state assemblies are a March-2024 PDF (LAPPA, xylazine only) and citation-free listicles. Kratom generally, 7-hydroxymitragynine (controlled federally by DEA temporary order from 2026, and at state level through kratom-product laws rather than schedules) and delta-8 are out of scope \u2014 seller sites cover them comprehensively. A state whose instrument cannot be confirmed on a fetched page is omitted, not guessed.",
       "records": 37,
       "last_verified": "2026-08-19",
@@ -2259,7 +2259,7 @@
       "title": "State employment law headcount triggers that deviate from federal thresholds",
       "description": "Employee-count thresholds at which state-specific employment laws kick in, focusing on where states deviate from the federal floor. Each record is one state and one law category (mini-COBRA, mini-WARN, state anti-discrimination, state family leave, workers compensation), giving the state's threshold, the federal threshold for comparison, how they differ, and the statute citation. Answers 'at how many employees does [state law] start applying in [state]' and 'does [state] have a mini-COBRA / mini-WARN / state family leave law'. Companion to the existing regulatory-threshold-triggers asset which covers federal thresholds only.",
       "records": 66,
-      "last_verified": "2026-12-11",
+      "last_verified": "2026-11-26",
       "url": "https://referencesource.org/state-employment-law-headcount-triggers/",
       "data": "https://referencesource.org/state-employment-law-headcount-triggers/data.json"
     },
@@ -2268,7 +2268,7 @@
       "title": "State insurance mandates for fertility treatment and IVF coverage",
       "description": "Which US states require private health insurers to cover fertility diagnosis, treatment, or preservation, and the specific terms of each mandate. Each record is one state, stating the mandate type (treatment, preservation only, or offer/cover distinction), which treatments are covered (IVF, GIFT, ZIFT, fertility preservation), cycle or dollar limits, age restrictions, employer-size thresholds, self-insured plan exemption status, religious employer exemption, effective date, and the statute citation. As of 2026, 25 states plus DC require some form of fertility coverage, but the variation is enormous: California (SB 729, effective January 2026) mandates IVF in large group plans with no cycle limit; Arkansas caps lifetime coverage at $15,000 and requires trying cheaper treatments first; Delaware covers six egg retrievals but only for iatrogenic infertility; several states mandate only fertility preservation for cancer patients. Self-insured employer plans (covering ~65% of workers with job-based insurance) are exempt from all state mandates under federal ERISA. Answers 'does my state require insurance to cover IVF', 'how many IVF cycles does my state mandate', 'does the fertility mandate apply to my employer', and 'what are the age limits for mandated fertility coverage in [state]'.",
       "records": 26,
-      "last_verified": "2026-12-11",
+      "last_verified": "2026-12-24",
       "url": "https://referencesource.org/state-fertility-insurance-mandates/",
       "data": "https://referencesource.org/state-fertility-insurance-mandates/data.json"
     },
@@ -2304,7 +2304,7 @@
       "title": "State Insurance Department Complaint Index by Company",
       "description": "Every state insurance department publishes, for each licensed insurer and line of business, how many complaints consumers filed against that company and how much premium the company wrote in that state, together with its own summary figure comparing the two. Nobody publishes it across states. Each regulator uses its own file format, its own line-of-business names, its own schedule \u2014 and, the part that catches people out, its own arithmetic. Indiana's \"Complaint Index\" is the company's share of all complaints divided by its share of all premium written in Indiana, so 1.00 is the state average. Michigan's \"Complaint Ratio\" is complaints per $1 million of written premium, which is a different quantity on a different scale with no meaning at 1.00. Putting those two in one column without saying so would get the asset's whole point wrong. So every record here carries the complaint count and the premium alongside the state's published figure, and quotes the state's own heading for that figure. The raw counts compare across states; the summary figures do not.",
       "records": 622,
-      "last_verified": "2026-12-11",
+      "last_verified": "2026-12-24",
       "url": "https://referencesource.org/state-insurance-complaint-index-by-company/",
       "data": "https://referencesource.org/state-insurance-complaint-index-by-company/data.json"
     },
@@ -2313,7 +2313,7 @@
       "title": "State insurer-of-last-resort programs \u2014 FAIR Plan / Citizens eligibility and coverage limits",
       "description": "When private insurers won't write a property in a wildfire or hurricane state, the state's residual-market insurer (a FAIR Plan or a corporation like Florida's Citizens) is the fallback \u2014 but the dollar limits and the rule that determines who is even eligible differ by state and are stated only in that state's own statute or program announcement. Each record is one state's program, carrying its coverage-category limit and, where the source states one, the rule that makes a property ineligible. Answers 'what's the maximum FAIR Plan payout in California', 'why would Florida Citizens turn down my house', 'which states cap eligibility by a dollar replacement-cost figure vs. a pricing-comparison rule'.",
       "records": 32,
-      "last_verified": "2026-12-11",
+      "last_verified": "2026-12-24",
       "url": "https://referencesource.org/state-insurer-of-last-resort-coverage-limits/",
       "data": "https://referencesource.org/state-insurer-of-last-resort-coverage-limits/data.json"
     },
@@ -2376,7 +2376,7 @@
       "title": "State paid family and medical leave program contribution rates, benefits, and eligibility",
       "description": "The 2027 payroll contribution rate for 12 of the 14 state paid family and medical leave (PFML) programs that collect from payrolls in 2027, beside each program's 2026 rate, benefit cap and leave lengths. Each 2027 figure is quoted from the state's own page, bulletin or statute as we read it on 7 December 2026, and New Jersey's and Massachusetts's on 17 December. For eleven the quoted passage names 2027: California (state disability insurance, which funds Paid Family Leave, 1.4 percent, up from 1.3), Colorado (0.86%, down from 0.88%), Connecticut (0.5%), Maine (1 percent for employers of 15 or more, set for 2025 to 2027), Maryland (0.9%, the first year Maryland collects; benefits start in 2028), Massachusetts (0.88% for an employer of 25 or more, which is the sum of the shares its page prints for 2027: 0.28% from the worker and 0.42% from the employer for family leave, and 0.18% from the worker for medical leave; 0.46% for a smaller employer; read from the Internet Archive's copy of 27 November 2026 because the state's site refuses our reader), Minnesota (0.88%), New Jersey (0.24% from the worker, up from 0.23%; its rate page prints it as the decimal 0.0024), New York (0.452%), Oregon (1%) and Washington (1.2%, up from 1.13%). For the District of Columbia the quoted passage is its statute's standing 0.75% employer contribution, with no year named. Two programs carry no 2027 rate here, and an empty 2027 cell does not mean the rate is unchanged: Delaware (its statute fixes rates only through 2026 and has the Department set them from 2027; no 2027 figure was on a page we could read) and Rhode Island (no 2027 figure found, and its site refuses our reader). Virginia's program starts collecting in 2028. The 2027 wage cap is held where the state prints a figure (Oregon $192,300, New Jersey $177,100), and the 2027 maximum weekly benefit for Massachusetts ($1,284.61), New York ($1,287.91), Washington ($1,727) and Delaware ($900). Also held for each program: employer and employee shares, how the benefit is worked out, weeks of family and medical leave, which employers are covered and when benefits began or will begin.",
       "records": 15,
-      "last_verified": "2026-11-26",
+      "last_verified": "2026-12-24",
       "url": "https://referencesource.org/state-paid-family-leave-programs/",
       "data": "https://referencesource.org/state-paid-family-leave-programs/data.json"
     },
@@ -2421,7 +2421,7 @@
       "title": "State public works payment bond requirements (Little Miller Acts)",
       "description": "Do I need a payment bond on this public works project, and what are the deadlines? Every US state has a 'Little Miller Act' requiring bonds on public construction contracts, but the contract value that triggers the requirement, the bond amount, the notice a subcontractor must serve to preserve a claim, and the deadline for suing on the bond all differ by state. One record per state and territory, each carrying that state's own statutory citation, plus a federal Miller Act row for comparison. Coverage is payment bond law; a performance bond threshold is recorded only for the handful of states whose source states one. States answer the contract-value question in two different ways and the record says which: 'Payment bond required above' is a figure the source states a bond IS required at or above, and 'Contracts excluded' is a figure or class the source states is outside the requirement, or that the public body may waive. A job just above a 'Contracts excluded' figure is bonded. Answers 'Little Miller Act thresholds by state', 'do I need a bond on a $75,000 public project in Virginia', 'state payment bond requirements for construction', 'payment bond claim deadline by state'. Adjacent to mechanics-lien-deadlines, construction-retainage-limits, and construction-prompt-payment-deadlines.",
       "records": 53,
-      "last_verified": "2026-12-11",
+      "last_verified": "2026-12-24",
       "url": "https://referencesource.org/state-public-works-bond-thresholds/",
       "data": "https://referencesource.org/state-public-works-bond-thresholds/data.json"
     },
@@ -2430,7 +2430,7 @@
       "title": "State Residential Radon Disclosure, Testing, and Certification Requirements",
       "description": "State laws governing radon in residential real estate transactions vary dramatically. Some states require sellers to disclose known radon test results (Florida, Illinois, New Jersey). Others fold radon into broader environmental hazard disclosure forms (California, Colorado). Some mandate that radon measurement professionals be certified or licensed; others have no licensing requirement. EPA recommends 4 pCi/L as the action level but this is not a legal standard \u2014 state action levels may differ. This table gives the disclosure requirement, testing mandate, professional certification requirement, action level, and statute citation for 41 US states so far.",
       "records": 41,
-      "last_verified": "2026-12-11",
+      "last_verified": "2026-12-24",
       "url": "https://referencesource.org/state-radon-disclosure-requirements/",
       "data": "https://referencesource.org/state-radon-disclosure-requirements/data.json"
     },
@@ -2448,7 +2448,7 @@
       "title": "State Right-to-Repair Laws: Coverage, Requirements, and Effective Dates",
       "description": "Which US states have enacted right-to-repair laws, what products each law covers (electronics, agricultural equipment, powered wheelchairs, automobiles), the price threshold above which parts and documentation must be provided, whether parts-pairing is prohibited, the enforcement mechanism (state AG only vs. private right of action), penalty amounts, and the effective date. As of August 2026, at least 8 states have enacted laws and 28+ have pending legislation.",
       "records": 6,
-      "last_verified": "2026-12-11",
+      "last_verified": "2026-12-24",
       "url": "https://referencesource.org/state-right-to-repair-laws/",
       "data": "https://referencesource.org/state-right-to-repair-laws/data.json"
     },
@@ -2457,7 +2457,7 @@
       "title": "State conformity to federal Section 179 and bonus depreciation rules",
       "description": "Whether each US state conforms to the federal Section 179 expensing limit and the 100% bonus depreciation deduction, and what state-specific caps or add-back rules apply when it does not. Each record is one state, stating its conformity status for both Section 179 and bonus depreciation, the state's own Section 179 dollar cap if different from federal, whether the state requires a bonus depreciation add-back, the depreciation method the state uses instead, and a statute or administrative citation. The federal Section 179 limit for 2026 is $2,560,000 with a $4,090,000 phase-out; 100% bonus depreciation was made permanent by the One Big Beautiful Bill Act (Public Law 119-21, enacted 4 July 2025), for property acquired after 19 January 2025. Thirty of the 51 rows record a state that decouples from bonus depreciation in some way (among them California, New York, New Jersey, Pennsylvania, Massachusetts, the District of Columbia, Connecticut, Maryland, North Carolina, Indiana, Wisconsin, and Delaware since its House Bill 255 of 2025; New Mexico's corporate income tax joins them for tax years beginning on or after 1 January 2027 under Laws 2026, chapter 69). Tennessee and Delaware keep the 2017 law's phase-down instead: 20% for assets Tennessee taxpayers acquired in 2026 and none from 2027, and in Delaware 40% for tax year 2025, 20% for 2026 and none from 2027. Several states cap Section 179 far below the federal limit (California, the District of Columbia, Hawaii, Indiana, Maryland, New Jersey and North Carolina at $25,000, Kentucky at $100,000, New Hampshire at $500,000, Arkansas at $1,250,000 for 2025); Maryland's $25,000 cap and $200,000 phase-out do not apply to property a manufacturing entity places in service on or after 1 January 2019, which takes the federal figures. Pennsylvania is not one of them: it allows the federal Section 179 amount under both its corporate net income tax and, from 1 January 2023, its personal income tax, and what it disallows is bonus depreciation. Answers 'does my state allow bonus depreciation', 'what is the Section 179 limit in [state]', 'do I have to add back bonus depreciation on my state return', and 'which states decouple from federal depreciation rules'.",
       "records": 51,
-      "last_verified": "2026-11-26",
+      "last_verified": "2026-12-16",
       "url": "https://referencesource.org/state-section-179-bonus-depreciation-conformity/",
       "data": "https://referencesource.org/state-section-179-bonus-depreciation-conformity/data.json"
     },
@@ -2484,7 +2484,7 @@
       "title": "US state unclaimed property dormancy periods by property type",
       "description": "How many years of inactivity before each type of property (wages, checks, insurance proceeds, utility deposits, gift cards, safe-deposit boxes, securities, etc.) must be reported as unclaimed in 4 US states so far. Each record is one state + property type with the dormancy period in years, the statute citation, and any conditions (e.g. dual thresholds for solids, different rules for government-held funds). Answers 'how long before uncashed payroll in [state] is escheatable?', 'what is the dormancy period for life insurance in [state]?', and 'which states have the shortest dormancy for [property type]?' \u2014 questions where the answer varies by state AND property type, and where getting it wrong triggers penalties and audit exposure.",
       "records": 80,
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-24",
       "url": "https://referencesource.org/state-unclaimed-property-dormancy-periods/",
       "data": "https://referencesource.org/state-unclaimed-property-dormancy-periods/data.json"
     },
@@ -2592,7 +2592,7 @@
       "title": "TLS certificate and CA requirement effective dates (CA/Browser Forum, Chrome, Mozilla)",
       "description": "Maximum TLS certificate lifetime: 200 days from 15 Mar 2026, 100 days from 15 Mar 2027, 47 days from 15 Mar 2029. Domain validation reuse falls the same days \u2014 200, then 100, then 10. 50 dated requirements from the CA/Browser Forum, Chrome and Mozilla root programs. Forward-dated schedule of when each TLS certificate and certificate authority requirement takes effect, and which programme it binds. Each record is one requirement with its effective date, the Baseline Requirements section it amends, and the authority imposing it. Covers the CA/Browser Forum TLS Baseline Requirements effective-date table, the Google Chrome Root Program policy, and the Mozilla Root Store Policy. Answers 'when does the 200 day certificate lifetime take effect', 'TLS certificate maximum validity 100 days date', '47 day certificates 2029 timeline', 'when does domain validation reuse drop to 200 days', 'SC-081 phased schedule', and 'when do CAs have to do DNSSEC validation'. The dates changed recently and change again with every ballot, so an answer from model memory describes a world that has already moved; the maximum subscriber certificate validity drops to 200 days on 2026-03-15 and to 100 days on 2027-03-15, and the domain-validation reuse period and the subject-identity reuse period fall on different schedules to each other.",
       "records": 49,
-      "last_verified": "2026-12-11",
+      "last_verified": "2026-12-24",
       "url": "https://referencesource.org/tls-certificate-requirement-effective-dates/",
       "data": "https://referencesource.org/tls-certificate-requirement-effective-dates/data.json"
     },
@@ -2601,7 +2601,7 @@
       "title": "TLS cipher suites NIST allows, and what each one needs",
       "description": "The 94 TLS cipher suites NIST lists in SP 800-52 Rev. 2, each with the certificate the server must hold, the TLS versions it may be used with, its IANA code point, and whether it gives perfect forward secrecy. Everything outside these lists is disallowed for a federal server: section 3.3.1 says 'Cipher suites that do not appear in this section, Appendix C, or Appendix D shall not be used.' 56 suites are for TLS 1.2 and earlier, grouped by the certificate the server holds (10 ECDSA, 16 RSA, 6 DSA, 12 static DH, 12 static ECDH), 4 are for TLS 1.3, 24 are for pre-shared key environments (Appendix C) and 10 are RSA key transport suites allowed only during a transition period (Appendix D). On 19 November 2026 NIST announced it will revise the publication, and said the revision will 'Deprecate or disallow TLS 1.2 cipher suites with SHA-1, DSA, static key exchange, and RSA KEX' and 'will not generally allow support for TLS 1.0 or TLS 1.1'; each suite with one of those traits says which. Answers 'is TLS_RSA_WITH_AES_128_CBC_SHA allowed by NIST', 'which cipher suites does SP 800-52 allow', 'what does NIST say about weak TLS ciphers', 'which TLS 1.2 cipher suites have forward secrecy' and 'what cipher suite is 0xC0,0x2F'. Every value carries the sentence or bullet it was read from in the publication, read by a parser, not a model.",
       "records": 94,
-      "last_verified": "2026-12-18",
+      "last_verified": "2026-12-24",
       "url": "https://referencesource.org/tls-cipher-suites-nist/",
       "data": "https://referencesource.org/tls-cipher-suites-nist/data.json"
     },
@@ -2610,7 +2610,7 @@
       "title": "Toll transponder interoperability: which pass works in which states",
       "description": "E-ZPass is accepted by toll entities across 20 states, and a SunPass Mini works in Florida, Georgia, Kansas, North Carolina, Oklahoma and Texas. For each US toll transponder programme (E-ZPass, SunPass and SunPass PRO, TxTag and the Central US partners, and the rest as their pages prove reachable): the states and networks where that transponder is accepted, from the operating agency's own interoperability page with a verbatim quote. No authority maintains the national matrix \u2014 the E-ZPass Group's member list sits behind an agency login, and the only assembled versions are toll-calculator vendors' blog posts. The answers cross-cut: SunPass PRO works on E-ZPass roads in 19 states but the plain SunPass Mini works in only six; a TxTag works in Kansas and Oklahoma but not on E-ZPass roads; Florida's Turnpike accepts E-ZPass but only via specific transponder models. Answers 'will my E-ZPass work in Florida', 'which toll pass should I get for a Texas-to-Chicago drive', and 'does SunPass work in Georgia'. One record per transponder-programme statement of acceptance, quoting the agency page.",
       "records": 16,
-      "last_verified": "2026-12-11",
+      "last_verified": "2026-08-19",
       "url": "https://referencesource.org/toll-transponder-interoperability/",
       "data": "https://referencesource.org/toll-transponder-interoperability/data.json"
     },
@@ -2619,7 +2619,7 @@
       "title": "Maximum legal vehicle size and weight limits by US state",
       "description": "For 32 US states so far, the maximum legal width, height, semitrailer length and gross weight a vehicle plus load may have on state highways before an oversize/overweight permit is required, each value quoted from the state's own statute or DOT/DMV page. Height is the limit that changes at the state line: 13 feet 6 inches across most of the East and Midwest (Florida, Ohio, Virginia, Michigan, Iowa), 14 feet in the West and in North Carolina, 14 feet 6 inches in Nebraska and 15 feet in Alaska. Width is 102 inches (8 feet 6 inches) nearly everywhere, but Hawaii allows nine feet and Arizona, Michigan and West Virginia still write 96 inches as the general rule with 102 on designated highways. Semitrailer length runs from 48 feet (Connecticut, Maryland, Minnesota, Wisconsin, West Virginia) through 53 feet to 57 feet 6 inches in Arizona and 59 feet in Texas. Answers 'how tall can a truck be in [state]', 'what is the maximum legal trailer length in [state]', and 'at what point do I need an oversize permit in [state]'. Values verbatim from statute or the agency page; the many exceptions (auto transporters, designated highways, safety devices, RVs) stay in the source quote, not in extra fields.",
       "records": 32,
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-24",
       "url": "https://referencesource.org/truck-size-weight-limits-by-state/",
       "data": "https://referencesource.org/truck-size-weight-limits-by-state/data.json"
     },
@@ -2628,7 +2628,7 @@
       "title": "EPA TSCA Section 6 chemical risk management status: prohibitions, effective dates, and exemptions",
       "description": "Status of EPA risk management rules for chemicals found to present unreasonable risk under TSCA Section 6. Each record is one chemical with its current rule status (proposed/final/effective), effective dates for prohibitions, specific uses prohibited, and any exemptions or compliance date extensions. Currently covers ~11 chemicals under Section 6(a) active risk management plus 5 PBT chemicals under Section 6(h). The pipeline has 20+ more chemicals in risk evaluation. Answers 'is [chemical] being regulated under TSCA?', 'when does the prohibition on methylene chloride take effect?', 'which uses of TCE are exempt?', and 'what is the current rule status for 1-bromopropane?'",
       "records": 16,
-      "last_verified": "2026-12-11",
+      "last_verified": "2026-12-24",
       "url": "https://referencesource.org/tsca-section-6-chemical-risk-management-status/",
       "data": "https://referencesource.org/tsca-section-6-chemical-risk-management-status/data.json"
     },
@@ -2646,7 +2646,7 @@
       "title": "Unemployment insurance: maximum weekly benefit and weeks of duration by US state",
       "description": "For 6 US states so far: the maximum (and minimum, where stated) weekly unemployment benefit amount, the maximum number of payable weeks, and \u2014 where the state uses one \u2014 the sliding-scale rule that ties duration to the state unemployment rate. Answers 'how much is unemployment in [state]', 'how many weeks of unemployment can I get in [state]', and 'what is the maximum unemployment benefit in [state]'. The claimant-side counterpart to the employer-side wage-base asset proposed 2026-08-17. The confident-wrong conditions are strong: Texas's cap moved from $591 to $605 in October 2025 (indexed annually, so any trained-in figure decays every October); several states no longer offer the 'standard' 26 weeks (NC and FL are at 12, tied to the unemployment rate by formula), and page one is entirely content mills (savingtoinvest, layoffcalc, remotelaws) \u2014 the DOL comparison of state UI laws is an annual PDF, not an agent-reachable page. One authority per record: the state workforce agency's own page or the state statute. Record the duration formula verbatim where one exists \u2014 the formula is the fact that generic answers flatten.",
       "records": 6,
-      "last_verified": "2026-12-11",
+      "last_verified": "2026-12-24",
       "url": "https://referencesource.org/ui-weekly-benefit-and-duration-by-state/",
       "data": "https://referencesource.org/ui-weekly-benefit-and-duration-by-state/data.json"
     },
@@ -2664,7 +2664,7 @@
       "title": "Unpaid tolls: time to pay and the fee, by toll agency",
       "description": "The Pennsylvania Turnpike gives 30 days to pay a missed toll, Washington 80 from the trip, Colorado 20 from the citation, and Florida prints no number of days at all. For 41 US toll agencies and states: how many days the registered owner has to pay, the fee or fine added after that, and what the agency does next \u2014 collections, a vehicle registration hold, a citation \u2014 each figure with the agency's own sentence. After those 30 days Pennsylvania adds the greater of $5 or 1.5% of tolls; the Ohio Turnpike gives 30 days and then $5 for each unpaid toll, with the Attorney General and the BMV at 90 days; Florida prints no number of days at all and charges $2.50 on the first invoice; RiverLink waits for four consecutive monthly bills before collections and allows 60 days to dispute; and Illinois, whose own site will not answer a reader at all, fines $20 for each toll violation under the state's rule book, $10 on the Elgin-O'Hare, with $50 more for each one still unpaid 30 days after a final order. No authority publishes these rules together, and the assembled versions that exist are wrong: a search engine's answer gave Pennsylvania's deadline as ten days from a toll-calculator site, and Rhode Island's as '14 days, then a $40 fine' from a car-hire company. One record per agency, and one for each state whose own law sets the clock its agencies do not publish: Virginia, New Jersey, New York (thirty days from the date of the toll bill), Kentucky, Colorado (twenty days from the citation), New Hampshire (thirty days before the registration is suspended), California (twenty-one days to contest the notice of toll evasion violation), Washington (a toll payment due date 80 days from the trip, then a $40 civil penalty), Minnesota (no bill at all: the express lanes are prepaid and the sanction is a citation) and Texas, where a county must mail its notice of nonpayment within thirty days of the missed toll and may not require payment sooner than thirty days after mailing it.",
       "records": 41,
-      "last_verified": "2026-12-21",
+      "last_verified": "2026-12-24",
       "url": "https://referencesource.org/unpaid-toll-deadlines-by-agency/",
       "data": "https://referencesource.org/unpaid-toll-deadlines-by-agency/data.json"
     },
@@ -2682,7 +2682,7 @@
       "title": "Underground Storage Tank Operator Training Requirements by State",
       "description": "Training, certification, and renewal requirements for Class A, B, and C UST operators in each US state, including whether EPA online training is accepted, exam pass thresholds, renewal intervals, and the implementing agency.",
       "records": 7,
-      "last_verified": "2026-11-26",
+      "last_verified": "2026-12-24",
       "url": "https://referencesource.org/ust-operator-training-requirements/",
       "data": "https://referencesource.org/ust-operator-training-requirements/data.json"
     },
@@ -2727,7 +2727,7 @@
       "title": "Vehicle inspection defect categories: MOT major, minor and dangerous verdicts",
       "description": "What each vehicle defect is categorised as at a roadworthiness inspection, and therefore whether it fails the test. Each record is one defect under one authority, stating the defect reference, the defect wording as published, and the category (Minor, Major or Dangerous). Covers the DVSA MOT inspection manual for cars, vans and passenger vehicles (classes 3, 4, 5 and 7), the DVSA MOT inspection manual for motorcycles (classes 1 and 2), EU Directive 2014/45/EU Annex I, and the US minimum periodic inspection standards in 49 CFR Appendix A to Part 396. Answers 'is a cracked windscreen a major or minor MOT defect', 'MOT inspection manual zone A windscreen damage', 'does a worn wheel bearing fail an MOT', 'is a tyre bulge dangerous or major', and 'what fails an MOT test'. The same defect usually appears twice, once Major and once Dangerous, separated only by a severity qualifier, and the UK, EU and US verdicts for the same physical fault do not always agree. Only the DVSA manuals print the category as a word on the row. The EU directive marks it with an X under a column headed Minor, Major or Dangerous, so those records quote the table's header beside the category. Where one row is crossed in two or three columns for the two or three conditions it lists, the web page does not say which X belongs to which condition; the printed Official Journal (L 127, 29.4.2014) does, by the line each X is set on, and every such record here was checked against it on 2026-11-16. Two conditions of Annex I item 9.7 (a), 'Deteriorated condition.' and 'Damaged condition.', are left out: the print sets two X's beside the first and none beside the second, in English, French and German alike. Eight rows under Annex I item 3 (visibility: field of vision, glass, mirrors, wipers, washers) state a second condition on a table row of their own with a single X; the text of such a row cannot show which column the X is in, so it was read from the table's grid in the official XHTML and checked against the printed Journal, which sets each of those X's on its own line. Seven rows of the annex are not here: the three rows of minimum braking percentages under item 1.2.2, and items 6.1.3 (e), 8.2.1.2 (b) and 8.2.2.2 (a) and (b). The US appendix prints no category: every condition in it is listed under its opening line, which those records quote.",
       "records": 1491,
-      "last_verified": "2026-08-06",
+      "last_verified": "2026-12-24",
       "url": "https://referencesource.org/vehicle-inspection-defect-categories/",
       "data": "https://referencesource.org/vehicle-inspection-defect-categories/data.json"
     },
@@ -2806,8 +2806,8 @@
     {
       "slug": "wc-waiting-periods-by-state",
       "title": "Workers' compensation waiting periods and retroactive thresholds by US state",
-      "description": "For 43 US states and DC so far, the number of days an injured worker must wait before wage-replacement benefits begin, and the number of disability days after which the waiting period is paid retroactively \u2014 each row quoted from the state's own workers' compensation statute or agency. Answers 'how long is the workers comp waiting period in [state]', 'when does workers comp start paying in [state]', 'does workers comp pay retroactively in [state]', and 'workers compensation waiting period by state 2026'. Waiting periods run from 3 days to a week. The retroactive trigger runs from the waiting period itself (Nevada, North Dakota and South Dakota pay from the first day once it is met) to six weeks (Nebraska); Hawaii's and Rhode Island's sections provide no retroactive payment at all, and Iowa pays the three days back as an addition to the third week's cheque. Missouri counts only days the employer is open for business. Not yet covered: Arkansas, Indiana, Kentucky, Mississippi, New Mexico, Oklahoma, Tennessee.",
-      "records": 44,
+      "description": "For all 50 US states and the District of Columbia, the number of days an injured worker must wait before wage-replacement benefits begin, and the number of disability days after which the waiting period is paid retroactively \u2014 each row quoted from the state's own workers' compensation statute or agency. Answers 'how long is the workers comp waiting period in [state]', 'when does workers comp start paying in [state]', 'does workers comp pay retroactively in [state]', and 'workers compensation waiting period by state 2026'. Waiting periods run from 3 days to a week. The retroactive trigger runs from the waiting period itself (Nevada, North Dakota and South Dakota pay from the first day once it is met) to six weeks (Nebraska); Hawaii's and Rhode Island's sections provide no retroactive payment at all, and Iowa pays the three days back as an addition to the third week's cheque. Missouri counts only days the employer is open for business. Oklahoma's section states no retroactive payment either. Arkansas, Mississippi and Tennessee pay the waiting period back only once the disability reaches fourteen days, New Mexico only after more than four weeks, and in Arkansas, Mississippi and New Mexico the days of disability need not be consecutive.",
+      "records": 51,
       "last_verified": "2026-08-17",
       "url": "https://referencesource.org/wc-waiting-periods-by-state/",
       "data": "https://referencesource.org/wc-waiting-periods-by-state/data.json"

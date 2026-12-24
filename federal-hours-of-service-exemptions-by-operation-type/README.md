@@ -6,8 +6,8 @@ Commercial motor vehicle drivers are subject to federal hours-of-service limits 
 
 | | |
 |---|---|
-| Last verified | 2026-12-10 |
-| Re-check due | 2027-08-28 |
+| Last verified | 2026-12-24 |
+| Re-check due | 2027-12-24 |
 | Records | 31 |
 | Machine-readable | [`data.json`](data.json) · [changes feed](https://referencesource.org/federal-hours-of-service-exemptions-by-operation-type/changes.xml) |
 

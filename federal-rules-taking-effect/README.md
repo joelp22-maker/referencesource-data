@@ -6,8 +6,8 @@
 
 | | |
 |---|---|
-| Last verified | 2026-12-11 |
-| Re-check due | 2026-12-25 |
+| Last verified | 2026-12-24 |
+| Re-check due | 2027-01-07 |
 | Records | 1,080 |
 | Machine-readable | [`data.json`](data.json) · [changes feed](https://referencesource.org/federal-rules-taking-effect/changes.xml) |
 

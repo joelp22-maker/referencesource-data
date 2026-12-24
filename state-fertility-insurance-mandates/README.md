@@ -6,8 +6,8 @@ Which US states require private health insurers to cover fertility diagnosis, tr
 
 | | |
 |---|---|
-| Last verified | 2026-12-11 |
-| Re-check due | 2027-05-25 |
+| Last verified | 2026-12-24 |
+| Re-check due | 2027-06-22 |
 | Records | 26 |
 | Machine-readable | [`data.json`](data.json) · [changes feed](https://referencesource.org/state-fertility-insurance-mandates/changes.xml) |
 

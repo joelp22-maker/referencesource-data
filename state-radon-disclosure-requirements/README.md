@@ -6,8 +6,8 @@ State laws governing radon in residential real estate transactions vary dramatic
 
 | | |
 |---|---|
-| Last verified | 2026-12-11 |
-| Re-check due | 2027-11-26 |
+| Last verified | 2026-12-24 |
+| Re-check due | 2027-12-24 |
 | Records | 41 |
 | Machine-readable | [`data.json`](data.json) · [changes feed](https://referencesource.org/state-radon-disclosure-requirements/changes.xml) |
 

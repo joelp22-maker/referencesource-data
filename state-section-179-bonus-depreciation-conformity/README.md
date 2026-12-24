@@ -6,8 +6,8 @@ Whether each US state conforms to the federal Section 179 expensing limit and th
 
 | | |
 |---|---|
-| Last verified | 2026-11-26 |
-| Re-check due | 2027-11-26 |
+| Last verified | 2026-12-16 |
+| Re-check due | 2027-12-16 |
 | Records | 51 |
 | Machine-readable | [`data.json`](data.json) · [changes feed](https://referencesource.org/state-section-179-bonus-depreciation-conformity/changes.xml) |
 

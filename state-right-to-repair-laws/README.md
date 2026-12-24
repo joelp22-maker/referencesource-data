@@ -6,8 +6,8 @@ Which US states have enacted right-to-repair laws, what products each law covers
 
 | | |
 |---|---|
-| Last verified | 2026-12-11 |
-| Re-check due | 2027-02-24 |
+| Last verified | 2026-12-24 |
+| Re-check due | 2027-03-24 |
 | Records | 6 |
 | Machine-readable | [`data.json`](data.json) · [changes feed](https://referencesource.org/state-right-to-repair-laws/changes.xml) |
 

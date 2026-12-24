@@ -6,8 +6,8 @@ Apprentice-to-journeyman ratio requirements for construction trades in 2 US stat
 
 | | |
 |---|---|
-| Last verified | 2026-11-26 |
-| Re-check due | 2027-11-26 |
+| Last verified | 2026-12-24 |
+| Re-check due | 2027-12-24 |
 | Records | 43 |
 | Machine-readable | [`data.json`](data.json) · [changes feed](https://referencesource.org/state-apprenticeship-ratios-by-trade/changes.xml) |
 

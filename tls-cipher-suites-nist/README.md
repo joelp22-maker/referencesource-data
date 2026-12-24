@@ -6,7 +6,7 @@ The 94 TLS cipher suites NIST lists in SP 800-52 Rev. 2, each with the certifica
 
 | | |
 |---|---|
-| Last verified | 2026-12-18 |
+| Last verified | 2026-12-24 |
 | Re-check due | 2027-12-18 |
 | Records | 94 |
 | Machine-readable | [`data.json`](data.json) · [changes feed](https://referencesource.org/tls-cipher-suites-nist/changes.xml) |

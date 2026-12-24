@@ -6,7 +6,7 @@ Where each federally-facilitated-marketplace health insurance issuer publishes t
 
 | | |
 |---|---|
-| Last verified | 2026-12-22 |
+| Last verified | 2026-12-23 |
 | Re-check due | 2027-11-01 |
 | Records | 317 |
 | Machine-readable | [`data.json`](data.json) · [changes feed](https://referencesource.org/health-plan-price-transparency-mrf-index/changes.xml) |

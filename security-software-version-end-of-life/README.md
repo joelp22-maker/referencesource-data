@@ -6,7 +6,7 @@ The release date and the end-of-life date of every software version on Palo Alto
 
 | | |
 |---|---|
-| Last verified | 2026-12-21 |
+| Last verified | 2026-12-23 |
 | Re-check due | 2027-04-20 |
 | Records | 208 |
 | Machine-readable | [`data.json`](data.json) · [changes feed](https://referencesource.org/security-software-version-end-of-life/changes.xml) |
