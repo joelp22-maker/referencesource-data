@@ -1,6 +1,6 @@
 # Asbestos Abatement Notification Requirements, Thresholds, and Fees by State
 
-Notification requirements for asbestos abatement and demolition projects vary by state. The federal NESHAP (40 CFR 61 Subpart M) requires 10 working days' notice for projects exceeding 260 linear feet, 160 square feet, or 35 cubic feet of regulated asbestos-containing material. States with delegated authority impose their own notification fees, advance-notice periods, material quantity thresholds, and exemptions. This table gives the notification trigger, advance-notice period, fee structure, and delegated authority for each state so a contractor knows what is required before starting work.
+Federal NESHAP: at least 10 working days' notice, for every demolition and for renovations above 260 linear feet or 160 square feet. The thresholds in full are 260 linear feet on pipes, 160 square feet on other components or 35 cubic feet off them (40 CFR Part 61, Subpart M), and a demolition needs notice whatever the amount. States with delegated authority set their own notification fees, advance-notice periods, quantity thresholds and exemptions; the federal rule charges no fee and exempts residential buildings of four or fewer dwelling units. Each row gives the notification trigger, advance-notice period, fee structure and delegated authority for one jurisdiction.
 
 **52 records.** Canonical, always-current version: [https://referencesource.org/asbestos-notification-requirements-by-state/](https://referencesource.org/asbestos-notification-requirements-by-state/)
 

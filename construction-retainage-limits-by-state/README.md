@@ -1,6 +1,6 @@
 # Construction retainage limits by US state — maximum withholding percentages, release deadlines, escrow requirements, and public vs private distinctions with statutory citations
 
-State-by-state comparison of the statutory rules governing retainage (retention) on construction contracts. Each record is one state with the maximum retainage percentage for public and private projects, the deadline for releasing retained funds after substantial completion, whether retainage must be held in an interest-bearing escrow account, whether the cap is reduced after a completion milestone (e.g. 50% complete), and the statutory citation. Caps range from 0% (New Mexico) to 10%, with a strong trend toward 5%. Answers 'how much retainage can be withheld on my project in [state]', 'when must retainage be released', and 'does my state require retainage escrow'.
+Retainage caps run from 0 percent in New Mexico to 10 percent, and 12 of the 30 states recorded cap public-project retainage at a flat 5 percent. Each record is one state with the maximum retainage percentage for public and private projects, the deadline for releasing retained funds after substantial completion, whether the money must sit in an interest-bearing escrow account, whether the cap drops after a completion milestone, and the statutory citation.
 
 **30 records.** Canonical, always-current version: [https://referencesource.org/construction-retainage-limits-by-state/](https://referencesource.org/construction-retainage-limits-by-state/)
 
