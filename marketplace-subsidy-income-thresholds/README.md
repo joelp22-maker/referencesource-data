@@ -6,8 +6,8 @@ For 2027 coverage there is a hard cutoff: no premium tax credit at all above 400
 
 | | |
 |---|---|
-| Last verified | 2026-11-15 |
-| Re-check due | 2027-06-03 |
+| Last verified | 2026-12-26 |
+| Re-check due | 2027-07-14 |
 | Records | 48 |
 | Machine-readable | [`data.json`](data.json) · [changes feed](https://referencesource.org/marketplace-subsidy-income-thresholds/changes.xml) |
 

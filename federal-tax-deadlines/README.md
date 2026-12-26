@@ -6,7 +6,7 @@ Tax Day 2027 is Thursday, April 15, 2027: the 2026 Form 1040 is filed and any ta
 
 | | |
 |---|---|
-| Last verified | 2026-12-25 |
+| Last verified | 2026-12-26 |
 | Re-check due | 2027-02-23 |
 | Records | 23 |
 | Machine-readable | [`data.json`](data.json) · [changes feed](https://referencesource.org/federal-tax-deadlines/changes.xml) |

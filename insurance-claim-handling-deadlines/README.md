@@ -6,8 +6,8 @@ An insurer must accept or deny a claim within 15 working days in Alaska and Penn
 
 | | |
 |---|---|
-| Last verified | 2026-10-10 |
-| Re-check due | 2027-02-07 |
+| Last verified | 2026-12-26 |
+| Re-check due | 2027-04-25 |
 | Records | 61 |
 | Machine-readable | [`data.json`](data.json) · [changes feed](https://referencesource.org/insurance-claim-handling-deadlines/changes.xml) |
 

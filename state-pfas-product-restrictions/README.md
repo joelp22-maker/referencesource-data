@@ -1,12 +1,12 @@
 # US state PFAS product restriction effective dates by category
 
-State-by-state PFAS product ban and restriction effective dates. Each record is one state’s ban on one product category, with the effective date, the statute or bill number, the enforcement agency, and any exemptions (e.g. currently unavoidable use). Answers 'can I sell [product] containing PFAS in [state] after [date]', 'which states ban PFAS in cookware', 'when does [state] ban all PFAS products'. Roughly 30 jurisdictions with active or pending PFAS product restrictions as of mid-2026, each with different product category definitions and phase-in schedules.
+Maine, Minnesota and New Mexico ban intentionally added PFAS in any product from 1 January 2032, and Connecticut bans it in apparel from 1 July 2026: the date each state's ban on one product category takes effect, with the statute or bill number behind it. Each record is one state’s ban on one product category, with the effective date, the statute or bill number, the enforcement agency, and any exemptions (e.g. currently unavoidable use). Answers 'can I sell [product] containing PFAS in [state] after [date]', 'which states ban PFAS in cookware', 'when does [state] ban all PFAS products'. Roughly 30 jurisdictions with active or pending PFAS product restrictions as of mid-2026, each with different product category definitions and phase-in schedules.
 
 **134 records.** Canonical, always-current version: [https://referencesource.org/state-pfas-product-restrictions/](https://referencesource.org/state-pfas-product-restrictions/)
 
 | | |
 |---|---|
-| Last verified | 2026-12-23 |
+| Last verified | 2026-12-26 |
 | Re-check due | 2027-02-24 |
 | Records | 134 |
 | Machine-readable | [`data.json`](data.json) · [changes feed](https://referencesource.org/state-pfas-product-restrictions/changes.xml) |

@@ -6,8 +6,8 @@ New refrigeration over 50 pounds of refrigerant is capped at a GWP of 150 in Cal
 
 | | |
 |---|---|
-| Last verified | 2026-12-12 |
-| Re-check due | 2027-04-03 |
+| Last verified | 2026-12-26 |
+| Re-check due | 2027-06-24 |
 | Records | 42 |
 | Machine-readable | [`data.json`](data.json) · [changes feed](https://referencesource.org/hfc-refrigerant-regulations-by-state/changes.xml) |
 

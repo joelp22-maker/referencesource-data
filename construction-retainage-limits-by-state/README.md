@@ -6,8 +6,8 @@ Retainage caps run from 0 percent in New Mexico to 10 percent, and 12 of the 30 
 
 | | |
 |---|---|
-| Last verified | 2026-08-17 |
-| Re-check due | 2027-08-17 |
+| Last verified | 2026-08-16 |
+| Re-check due | 2027-08-16 |
 | Records | 30 |
 | Machine-readable | [`data.json`](data.json) · [changes feed](https://referencesource.org/construction-retainage-limits-by-state/changes.xml) |
 

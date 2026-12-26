@@ -6,8 +6,8 @@ Dimensional specifications for NPT and BSP pipe thread sizes used in plumbing, h
 
 | | |
 |---|---|
-| Last verified | 2026-12-23 |
-| Re-check due | 2028-12-22 |
+| Last verified | 2026-12-26 |
+| Re-check due | 2028-09-18 |
 | Records | 65 |
 | Machine-readable | [`data.json`](data.json) · [changes feed](https://referencesource.org/plumbing-fitting-thread-standards/changes.xml) |
 

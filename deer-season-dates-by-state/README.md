@@ -6,8 +6,8 @@ The 2026–27 deer season dates for 29 US states — Alabama, Arkansas, Florida,
 
 | | |
 |---|---|
-| Last verified | 2026-12-14 |
-| Re-check due | 2027-06-03 |
+| Last verified | 2026-12-08 |
+| Re-check due | 2027-06-26 |
 | Records | 336 |
 | Machine-readable | [`data.json`](data.json) · [changes feed](https://referencesource.org/deer-season-dates-by-state/changes.xml) |
 

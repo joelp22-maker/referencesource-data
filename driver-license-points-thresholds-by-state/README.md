@@ -6,8 +6,8 @@ Driver's license suspension points by state: Florida 12 points in 12 months, Uta
 
 | | |
 |---|---|
-| Last verified | 2026-08-10 |
-| Re-check due | 2027-08-10 |
+| Last verified | 2026-08-19 |
+| Re-check due | 2027-08-19 |
 | Records | 47 |
 | Machine-readable | [`data.json`](data.json) · [changes feed](https://referencesource.org/driver-license-points-thresholds-by-state/changes.xml) |
 

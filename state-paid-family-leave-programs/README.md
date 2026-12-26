@@ -6,8 +6,8 @@ The 2027 payroll contribution rate for 12 of the 14 state paid family and medica
 
 | | |
 |---|---|
-| Last verified | 2026-12-24 |
-| Re-check due | 2027-04-23 |
+| Last verified | 2026-12-26 |
+| Re-check due | 2027-04-25 |
 | Records | 15 |
 | Machine-readable | [`data.json`](data.json) · [changes feed](https://referencesource.org/state-paid-family-leave-programs/changes.xml) |
 

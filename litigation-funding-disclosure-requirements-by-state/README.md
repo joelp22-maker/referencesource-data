@@ -6,7 +6,7 @@ When an outside investor pays a plaintiff's litigation costs in exchange for a c
 
 | | |
 |---|---|
-| Last verified | 2026-12-24 |
+| Last verified | 2026-12-26 |
 | Re-check due | 2027-06-22 |
 | Records | 5 |
 | Machine-readable | [`data.json`](data.json) · [changes feed](https://referencesource.org/litigation-funding-disclosure-requirements-by-state/changes.xml) |

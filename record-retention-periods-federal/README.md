@@ -6,8 +6,8 @@ OSHA employee exposure records must be kept at least 30 years (29 CFR 1910.1020)
 
 | | |
 |---|---|
-| Last verified | 2026-12-13 |
-| Re-check due | 2027-11-15 |
+| Last verified | 2026-12-26 |
+| Re-check due | 2027-12-26 |
 | Records | 24 |
 | Machine-readable | [`data.json`](data.json) · [changes feed](https://referencesource.org/record-retention-periods-federal/changes.xml) |
 

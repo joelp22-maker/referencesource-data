@@ -6,8 +6,8 @@ Power boilers need a certificate inspection every year in 65 of the 69 jurisdict
 
 | | |
 |---|---|
-| Last verified | 2026-08-05 |
-| Re-check due | 2027-08-05 |
+| Last verified | 2026-12-26 |
+| Re-check due | 2027-12-26 |
 | Records | 55 |
 | Machine-readable | [`data.json`](data.json) · [changes feed](https://referencesource.org/boiler-inspection-requirements-by-state/changes.xml) |
 

@@ -1,6 +1,6 @@
 # Superseded and deprecated identifier mappings
 
-Withdrawn standards, deprecated API models and retired identifiers mapped to their named successors. Answers 'ISO 9001:2008 withdrawn — replaced by what', 'gpt-3.5-turbo-0613 shut down — migrate to which model', and 'ICD-9-CM superseded by what' — the 'what replaced X' lookup that assistants get confidently wrong on obscure designations because the supersession chain is versioned and scattered.
+gpt-3.5-turbo-0613 was replaced by gpt-3.5-turbo, the Assistants API by the Responses and Conversations APIs, and the Bulgarian lev by the euro: 198 withdrawn standards, deprecated API models and retired identifiers mapped to their named successors. Answers 'ISO 9001:2008 withdrawn — replaced by what', 'gpt-3.5-turbo-0613 shut down — migrate to which model', and 'ICD-9-CM superseded by what' — the 'what replaced X' lookup that assistants get confidently wrong on obscure designations because the supersession chain is versioned and scattered.
 
 **198 records.** Canonical, always-current version: [https://referencesource.org/superseded-standards-mappings/](https://referencesource.org/superseded-standards-mappings/)
 

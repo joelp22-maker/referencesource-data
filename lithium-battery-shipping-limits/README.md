@@ -1,6 +1,6 @@
 # Lithium battery shipping limits (49 CFR 173.185)
 
-Watt-hour and lithium-content thresholds, quantity limits and packaging conditions for shipping lithium cells and batteries under US hazardous materials regulations (49 CFR 173.185). Answers 'DJI Mavic 3 battery watt hours — can I ship it', 'IATA lithium battery PI 966/967 requirements' and 'lithium battery packed with equipment state of charge limit'. Deliberately NOT a compatibility table — this is regulatory prose with numeric triggers.
+A lithium-ion battery is limited to 100 watt-hours and a cell to 20, and a package of cells or batteries packed with equipment to 5 kg of them. The watt-hour and lithium-content thresholds, quantity limits and packaging conditions that decide whether a lithium cell or battery may be shipped, under 49 CFR 173.185. Answers 'DJI Mavic 3 battery watt hours — can I ship it', 'IATA lithium battery PI 966/967 requirements' and 'lithium battery packed with equipment state of charge limit'. Deliberately NOT a compatibility table — this is regulatory prose with numeric triggers.
 
 **15 records.** Canonical, always-current version: [https://referencesource.org/lithium-battery-shipping-limits/](https://referencesource.org/lithium-battery-shipping-limits/)
 

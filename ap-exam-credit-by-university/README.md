@@ -6,8 +6,8 @@ What each university actually grants for a given AP exam score: which course the
 
 | | |
 |---|---|
-| Last verified | 2026-08-05 |
-| Re-check due | 2027-08-05 |
+| Last verified | 2026-12-26 |
+| Re-check due | 2027-12-26 |
 | Records | 221 |
 | Machine-readable | [`data.json`](data.json) · [changes feed](https://referencesource.org/ap-exam-credit-by-university/changes.xml) |
 

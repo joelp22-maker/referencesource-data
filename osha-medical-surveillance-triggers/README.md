@@ -6,8 +6,8 @@ The airborne exposure level that triggers mandatory medical surveillance under e
 
 | | |
 |---|---|
-| Last verified | 2026-11-27 |
-| Re-check due | 2027-11-27 |
+| Last verified | 2026-12-26 |
+| Re-check due | 2027-12-26 |
 | Records | 23 |
 | Machine-readable | [`data.json`](data.json) · [changes feed](https://referencesource.org/osha-medical-surveillance-triggers/changes.xml) |
 

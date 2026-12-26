@@ -6,7 +6,7 @@ For all 50 US states and the District of Columbia, the number of days an injured
 
 | | |
 |---|---|
-| Last verified | 2026-08-17 |
+| Last verified | 2026-12-26 |
 | Re-check due | 2027-08-17 |
 | Records | 51 |
 | Machine-readable | [`data.json`](data.json) · [changes feed](https://referencesource.org/wc-waiting-periods-by-state/changes.xml) |

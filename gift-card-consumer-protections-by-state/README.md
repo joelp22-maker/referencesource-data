@@ -6,8 +6,8 @@ State gift card / gift certificate consumer protections compared against the fed
 
 | | |
 |---|---|
-| Last verified | 2026-12-24 |
-| Re-check due | 2027-12-24 |
+| Last verified | 2026-12-26 |
+| Re-check due | 2027-08-18 |
 | Records | 31 |
 | Machine-readable | [`data.json`](data.json) · [changes feed](https://referencesource.org/gift-card-consumer-protections-by-state/changes.xml) |
 

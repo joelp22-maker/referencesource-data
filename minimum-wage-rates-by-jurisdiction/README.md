@@ -6,8 +6,8 @@ Current minimum wage, 60 US jurisdictions: each state plus the cities and counti
 
 | | |
 |---|---|
-| Last verified | 2026-12-24 |
-| Re-check due | 2027-01-03 |
+| Last verified | 2026-12-26 |
+| Re-check due | 2027-03-26 |
 | Records | 60 |
 | Machine-readable | [`data.json`](data.json) · [changes feed](https://referencesource.org/minimum-wage-rates-by-jurisdiction/changes.xml) |
 

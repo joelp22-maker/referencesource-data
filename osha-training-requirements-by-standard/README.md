@@ -6,8 +6,8 @@ Hazard communication (1910.1200): train at hire, then retrain every three years 
 
 | | |
 |---|---|
-| Last verified | 2026-12-13 |
-| Re-check due | 2028-11-14 |
+| Last verified | 2026-12-26 |
+| Re-check due | 2028-12-25 |
 | Records | 31 |
 | Machine-readable | [`data.json`](data.json) · [changes feed](https://referencesource.org/osha-training-requirements-by-standard/changes.xml) |
 

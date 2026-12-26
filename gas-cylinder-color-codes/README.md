@@ -6,7 +6,7 @@ What colour is an oxygen cylinder? It depends on the country and on whether the 
 
 | | |
 |---|---|
-| Last verified | 2026-12-23 |
+| Last verified | 2026-12-26 |
 | Re-check due | 2028-11-26 |
 | Records | 44 |
 | Machine-readable | [`data.json`](data.json) · [changes feed](https://referencesource.org/gas-cylinder-color-codes/changes.xml) |
