@@ -6,8 +6,8 @@ What the alarm or fault code shown on a walk-in cooler/freezer digital temperatu
 
 | | |
 |---|---|
-| Last verified | 2026-12-24 |
-| Re-check due | 2028-08-26 |
+| Last verified | 2026-12-27 |
+| Re-check due | 2028-12-26 |
 | Records | 58 |
 | Machine-readable | [`data.json`](data.json) · [changes feed](https://referencesource.org/commercial-refrigeration-controller-alarm-codes-by-brand/changes.xml) |
 

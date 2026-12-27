@@ -6,8 +6,8 @@ How many years of inactivity before each type of property (wages, checks, insura
 
 | | |
 |---|---|
-| Last verified | 2026-12-24 |
-| Re-check due | 2027-05-25 |
+| Last verified | 2026-12-27 |
+| Re-check due | 2027-06-25 |
 | Records | 80 |
 | Machine-readable | [`data.json`](data.json) · [changes feed](https://referencesource.org/state-unclaimed-property-dormancy-periods/changes.xml) |
 

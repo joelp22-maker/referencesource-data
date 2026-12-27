@@ -6,8 +6,8 @@ Per-chemical breakthrough time, permeation level and degradation rating for all 
 
 | | |
 |---|---|
-| Last verified | 2026-12-12 |
-| Re-check due | 2028-11-26 |
+| Last verified | 2026-12-27 |
+| Re-check due | 2028-12-26 |
 | Records | 753 |
 | Machine-readable | [`data.json`](data.json) · [changes feed](https://referencesource.org/chemical-resistant-glove-breakthrough-times/changes.xml) |
 

@@ -6,8 +6,8 @@ The mandated order of steps in multi-step regulated processes, from the authorit
 
 | | |
 |---|---|
-| Last verified | 2026-12-13 |
-| Re-check due | 2027-11-15 |
+| Last verified | 2026-12-27 |
+| Re-check due | 2027-12-27 |
 | Records | 37 |
 | Machine-readable | [`data.json`](data.json) · [changes feed](https://referencesource.org/prerequisite-sequencing-regulated-processes/changes.xml) |
 

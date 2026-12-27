@@ -6,8 +6,8 @@ The cap on noneconomic damages in a medical malpractice case, in 48 states and t
 
 | | |
 |---|---|
-| Last verified | 2026-09-03 |
-| Re-check due | 2027-03-02 |
+| Last verified | 2026-09-21 |
+| Re-check due | 2027-03-20 |
 | Records | 62 |
 | Machine-readable | [`data.json`](data.json) · [changes feed](https://referencesource.org/state-medical-malpractice-damages-caps/changes.xml) |
 

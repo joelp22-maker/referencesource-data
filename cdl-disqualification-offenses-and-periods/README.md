@@ -6,8 +6,8 @@ Every offense that triggers mandatory disqualification of a commercial driver's 
 
 | | |
 |---|---|
-| Last verified | 2026-12-11 |
-| Re-check due | 2027-08-19 |
+| Last verified | 2026-12-27 |
+| Re-check due | 2027-12-27 |
 | Records | 96 |
 | Machine-readable | [`data.json`](data.json) · [changes feed](https://referencesource.org/cdl-disqualification-offenses-and-periods/changes.xml) |
 

@@ -6,8 +6,8 @@ Key capabilities, version requirements and format limitations for GIS vector dri
 
 | | |
 |---|---|
-| Last verified | 2026-12-12 |
-| Re-check due | 2027-05-26 |
+| Last verified | 2026-12-27 |
+| Re-check due | 2027-06-25 |
 | Records | 3 |
 | Machine-readable | [`data.json`](data.json) · [changes feed](https://referencesource.org/file-format-software-version-compatibility/changes.xml) |
 

@@ -6,7 +6,7 @@ Apple lists 530 of its products as vintage or obsolete, and the difference decid
 
 | | |
 |---|---|
-| Last verified | 2026-12-26 |
+| Last verified | 2026-12-27 |
 | Re-check due | 2027-03-26 |
 | Records | 530 |
 | Machine-readable | [`data.json`](data.json) · [changes feed](https://referencesource.org/apple-vintage-and-obsolete-products/changes.xml) |

@@ -6,7 +6,7 @@
 
 | | |
 |---|---|
-| Last verified | 2026-12-26 |
+| Last verified | 2026-12-27 |
 | Re-check due | 2027-04-25 |
 | Records | 831 |
 | Machine-readable | [`data.json`](data.json) · [changes feed](https://referencesource.org/chromebook-auto-update-expiration/changes.xml) |

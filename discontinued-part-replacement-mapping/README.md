@@ -6,8 +6,8 @@ Discontinued electronic components from TI, NXP, Renesas, Infineon, onsemi, ST, 
 
 | | |
 |---|---|
-| Last verified | 2026-11-01 |
-| Re-check due | 2027-01-30 |
+| Last verified | 2026-12-27 |
+| Re-check due | 2027-03-27 |
 | Records | 28 |
 | Machine-readable | [`data.json`](data.json) · [changes feed](https://referencesource.org/discontinued-part-replacement-mapping/changes.xml) |
 

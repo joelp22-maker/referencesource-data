@@ -6,8 +6,8 @@ Dollar thresholds below which heirs can use a small estate affidavit or simplifi
 
 | | |
 |---|---|
-| Last verified | 2026-11-26 |
-| Re-check due | 2027-11-26 |
+| Last verified | 2026-12-27 |
+| Re-check due | 2027-12-27 |
 | Records | 13 |
 | Machine-readable | [`data.json`](data.json) · [changes feed](https://referencesource.org/state-small-estate-affidavit-thresholds/changes.xml) |
 

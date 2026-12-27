@@ -6,7 +6,7 @@ New drugs must be reported above a wholesale cost of $100 for a 30-day supply in
 
 | | |
 |---|---|
-| Last verified | 2026-12-11 |
+| Last verified | 2026-08-14 |
 | Re-check due | 2027-02-10 |
 | Records | 10 |
 | Machine-readable | [`data.json`](data.json) · [changes feed](https://referencesource.org/drug-price-transparency-thresholds/changes.xml) |

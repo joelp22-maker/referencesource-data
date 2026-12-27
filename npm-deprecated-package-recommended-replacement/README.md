@@ -6,8 +6,8 @@ aws-sdk v2 points at AWS SDK for JavaScript v3, node-sass at sass or sass-embedd
 
 | | |
 |---|---|
-| Last verified | 2026-12-13 |
-| Re-check due | 2027-05-14 |
+| Last verified | 2026-12-27 |
+| Re-check due | 2027-06-25 |
 | Records | 133 |
 | Machine-readable | [`data.json`](data.json) · [changes feed](https://referencesource.org/npm-deprecated-package-recommended-replacement/changes.xml) |
 

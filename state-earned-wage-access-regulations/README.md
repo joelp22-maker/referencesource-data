@@ -6,8 +6,8 @@ Twelve states had enacted earned wage access laws of their own as of March 2026,
 
 | | |
 |---|---|
-| Last verified | 2026-12-24 |
-| Re-check due | 2027-02-14 |
+| Last verified | 2026-11-26 |
+| Re-check due | 2027-05-25 |
 | Records | 11 |
 | Machine-readable | [`data.json`](data.json) · [changes feed](https://referencesource.org/state-earned-wage-access-regulations/changes.xml) |
 

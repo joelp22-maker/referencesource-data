@@ -6,8 +6,8 @@ The specific thread sizes at which a withdrawn DIN fastener standard and its cur
 
 | | |
 |---|---|
-| Last verified | 2026-10-12 |
-| Re-check due | 2029-10-11 |
+| Last verified | 2026-10-16 |
+| Re-check due | 2029-10-15 |
 | Records | 140 |
 | Machine-readable | [`data.json`](data.json) · [changes feed](https://referencesource.org/fastener-standard-interchangeability-exceptions/changes.xml) |
 

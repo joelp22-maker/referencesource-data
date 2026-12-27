@@ -6,7 +6,7 @@ Which U.S. states participate in which interstate licensure compacts (nursing, p
 
 | | |
 |---|---|
-| Last verified | 2026-10-10 |
+| Last verified | 2026-12-27 |
 | Re-check due | 2027-01-08 |
 | Records | 421 |
 | Machine-readable | [`data.json`](data.json) · [changes feed](https://referencesource.org/interstate-licensure-compact-participation/changes.xml) |

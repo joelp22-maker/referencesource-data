@@ -6,7 +6,7 @@ A one-ounce First-Class Mail letter with a stamp costs $0.82 and a postcard $0.6
 
 | | |
 |---|---|
-| Last verified | 2026-12-25 |
+| Last verified | 2026-12-27 |
 | Re-check due | 2027-01-24 |
 | Records | 27 |
 | Machine-readable | [`data.json`](data.json) · [changes feed](https://referencesource.org/usps-retail-postage-prices/changes.xml) |

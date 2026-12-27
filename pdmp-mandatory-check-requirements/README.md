@@ -6,8 +6,8 @@ Which US states require a prescriber to check the Prescription Drug Monitoring P
 
 | | |
 |---|---|
-| Last verified | 2026-11-15 |
-| Re-check due | 2027-05-14 |
+| Last verified | 2026-12-27 |
+| Re-check due | 2027-06-24 |
 | Records | 53 |
 | Machine-readable | [`data.json`](data.json) · [changes feed](https://referencesource.org/pdmp-mandatory-check-requirements/changes.xml) |
 

@@ -6,8 +6,8 @@ Three published reference tables, each keyed by material, with no material appea
 
 | | |
 |---|---|
-| Last verified | 2026-12-13 |
-| Re-check due | 2028-11-14 |
+| Last verified | 2026-12-27 |
+| Re-check due | 2028-12-26 |
 | Records | 80 |
 | Machine-readable | [`data.json`](data.json) · [changes feed](https://referencesource.org/process-compatibility-coatings-adhesives-treatments/changes.xml) |
 

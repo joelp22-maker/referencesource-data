@@ -6,8 +6,8 @@ How long a federally required medical certificate remains valid for each regulat
 
 | | |
 |---|---|
-| Last verified | 2026-12-13 |
-| Re-check due | 2027-11-15 |
+| Last verified | 2026-12-27 |
+| Re-check due | 2027-12-27 |
 | Records | 17 |
 | Machine-readable | [`data.json`](data.json) · [changes feed](https://referencesource.org/medical-certificate-validity-by-occupation/changes.xml) |
 

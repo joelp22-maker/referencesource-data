@@ -6,7 +6,7 @@ How often each required aircraft inspection, test or check must be done under Pa
 
 | | |
 |---|---|
-| Last verified | 2026-12-26 |
+| Last verified | 2026-12-27 |
 | Re-check due | 2028-12-25 |
 | Records | 13 |
 | Machine-readable | [`data.json`](data.json) · [changes feed](https://referencesource.org/aircraft-inspection-and-test-intervals/changes.xml) |

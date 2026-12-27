@@ -6,7 +6,7 @@ Google promises a Pixel 8 or later seven years of Android and security updates a
 
 | | |
 |---|---|
-| Last verified | 2026-12-26 |
+| Last verified | 2026-12-27 |
 | Re-check due | 2027-04-25 |
 | Records | 36 |
 | Machine-readable | [`data.json`](data.json) · [changes feed](https://referencesource.org/pixel-phone-update-end-dates/changes.xml) |

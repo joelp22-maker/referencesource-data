@@ -6,8 +6,8 @@ Which carbide insert grades from different manufacturers fall into the same ISO 
 
 | | |
 |---|---|
-| Last verified | 2026-08-11 |
-| Re-check due | 2028-08-10 |
+| Last verified | 2026-12-27 |
+| Re-check due | 2028-12-26 |
 | Records | 184 |
 | Machine-readable | [`data.json`](data.json) · [changes feed](https://referencesource.org/carbide-insert-grade-cross-reference/changes.xml) |
 

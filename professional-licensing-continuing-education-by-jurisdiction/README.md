@@ -6,8 +6,8 @@ The CPE hours a licensed CPA must complete in each US state and territory to ren
 
 | | |
 |---|---|
-| Last verified | 2026-12-13 |
-| Re-check due | 2027-05-14 |
+| Last verified | 2026-12-27 |
+| Re-check due | 2027-06-25 |
 | Records | 53 |
 | Machine-readable | [`data.json`](data.json) · [changes feed](https://referencesource.org/professional-licensing-continuing-education-by-jurisdiction/changes.xml) |
 

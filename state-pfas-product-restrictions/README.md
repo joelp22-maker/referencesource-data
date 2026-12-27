@@ -7,7 +7,7 @@ Maine, Minnesota and New Mexico ban intentionally added PFAS in any product from
 | | |
 |---|---|
 | Last verified | 2026-12-26 |
-| Re-check due | 2027-02-24 |
+| Re-check due | 2027-03-26 |
 | Records | 134 |
 | Machine-readable | [`data.json`](data.json) · [changes feed](https://referencesource.org/state-pfas-product-restrictions/changes.xml) |
 

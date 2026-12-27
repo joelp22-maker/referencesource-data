@@ -6,8 +6,8 @@ Which states will licence an electrician on the strength of another state's lice
 
 | | |
 |---|---|
-| Last verified | 2026-10-15 |
-| Re-check due | 2027-04-13 |
+| Last verified | 2026-12-27 |
+| Re-check due | 2027-06-25 |
 | Records | 17 |
 | Machine-readable | [`data.json`](data.json) · [changes feed](https://referencesource.org/electrician-licence-reciprocity-by-state/changes.xml) |
 
