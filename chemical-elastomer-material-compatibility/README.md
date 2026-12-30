@@ -6,7 +6,7 @@ Acetone rates 1 (satisfactory) against EPDM and 4 against nitrile, Viton and sil
 
 | | |
 |---|---|
-| Last verified | 2026-12-27 |
+| Last verified | 2026-12-28 |
 | Re-check due | 2028-12-25 |
 | Records | 2,086 |
 | Machine-readable | [`data.json`](data.json) · [changes feed](https://referencesource.org/chemical-elastomer-material-compatibility/changes.xml) |

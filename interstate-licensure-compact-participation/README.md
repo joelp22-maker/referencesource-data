@@ -1,6 +1,6 @@
 # Interstate Professional Licensure Compact Participation by State
 
-Which U.S. states participate in which interstate licensure compacts (nursing, psychology, physical therapy, counseling, social work, EMS, occupational therapy, audiology/speech pathology, dietetics, physician assistant, respiratory care, school psychology, athletic training), with effective dates and enabling statute citations.
+The Interstate Medical Licensure Compact has 44 member states, the Nurse Licensure Compact 42, PSYPACT 41, the Counseling Compact 40. Which U.S. states participate in which interstate licensure compacts (nursing, psychology, physical therapy, counseling, social work, EMS, occupational therapy, audiology/speech pathology, dietetics, physician assistant, respiratory care, school psychology, athletic training), with effective dates and enabling statute citations.
 
 **421 records.** Canonical, always-current version: [https://referencesource.org/interstate-licensure-compact-participation/](https://referencesource.org/interstate-licensure-compact-participation/)
 

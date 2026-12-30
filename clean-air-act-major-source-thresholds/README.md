@@ -6,7 +6,7 @@ A source is major at 10 tons a year of one hazardous air pollutant, 25 tons of a
 
 | | |
 |---|---|
-| Last verified | 2026-12-27 |
+| Last verified | 2026-12-28 |
 | Re-check due | 2027-12-27 |
 | Records | 15 |
 | Machine-readable | [`data.json`](data.json) · [changes feed](https://referencesource.org/clean-air-act-major-source-thresholds/changes.xml) |

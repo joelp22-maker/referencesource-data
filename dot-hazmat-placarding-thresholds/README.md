@@ -6,7 +6,7 @@ Eight hazard categories must be placarded at any quantity and fifteen only once 
 
 | | |
 |---|---|
-| Last verified | 2026-12-27 |
+| Last verified | 2026-12-28 |
 | Re-check due | 2027-12-27 |
 | Records | 23 |
 | Machine-readable | [`data.json`](data.json) · [changes feed](https://referencesource.org/dot-hazmat-placarding-thresholds/changes.xml) |

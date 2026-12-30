@@ -6,8 +6,8 @@ For 6 US states so far: how often commercial fuel dispensers and retail scales a
 
 | | |
 |---|---|
-| Last verified | 2026-08-20 |
-| Re-check due | 2027-08-20 |
+| Last verified | 2026-12-27 |
+| Re-check due | 2027-12-27 |
 | Records | 6 |
 | Machine-readable | [`data.json`](data.json) · [changes feed](https://referencesource.org/weights-measures-device-inspection-intervals-by-state/changes.xml) |
 

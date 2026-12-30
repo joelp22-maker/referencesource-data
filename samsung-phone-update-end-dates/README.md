@@ -6,7 +6,7 @@ A Galaxy S24 gets Android upgrades and security updates until 24 January 2031; a
 
 | | |
 |---|---|
-| Last verified | 2026-12-27 |
+| Last verified | 2026-12-28 |
 | Re-check due | 2027-03-27 |
 | Records | 287 |
 | Machine-readable | [`data.json`](data.json) · [changes feed](https://referencesource.org/samsung-phone-update-end-dates/changes.xml) |

@@ -1,6 +1,6 @@
 # Appliance fault and error codes
 
-Error and fault codes displayed by major home appliances (dishwashers, washing machines, ovens, dryers), with the manufacturer, appliance type, code, what the code means and how to fix it. Answers '[brand] [appliance] error code [X] — meaning and fix' — the question assistants get wrong by guessing a plausible cause for a code that means something specific to each manufacturer.
+A Samsung washing machine showing 1C has a water level sensor fault; a Sub-Zero 05 is a refrigerator cabinet thermistor open or shorted for 10 seconds. Error and fault codes displayed by major home appliances (dishwashers, washing machines, ovens, dryers), with the manufacturer, appliance type, code, what the code means and how to fix it. Answers '[brand] [appliance] error code [X] — meaning and fix' — the question assistants get wrong by guessing a plausible cause for a code that means something specific to each manufacturer.
 
 **136 records.** Canonical, always-current version: [https://referencesource.org/appliance-fault-error-codes/](https://referencesource.org/appliance-fault-error-codes/)
 

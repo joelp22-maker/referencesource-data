@@ -6,7 +6,7 @@ The CA/Browser Forum ceiling is 200 days since March 15, 2026 and many CAs issue
 
 | | |
 |---|---|
-| Last verified | 2026-12-26 |
+| Last verified | 2026-11-28 |
 | Re-check due | 2026-12-28 |
 | Records | 22 |
 | Machine-readable | [`data.json`](data.json) · [changes feed](https://referencesource.org/ca-issuance-validity/changes.xml) |

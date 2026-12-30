@@ -6,8 +6,8 @@ Every FIPS 140-2 certificate is now Historical; the 790 still Active are all FIP
 
 | | |
 |---|---|
-| Last verified | 2026-12-22 |
-| Re-check due | 2026-12-29 |
+| Last verified | 2026-12-25 |
+| Re-check due | 2027-01-01 |
 | Records | 5,621 |
 | Machine-readable | [`data.json`](data.json) · [changes feed](https://referencesource.org/fips-140-module-validation-status/changes.xml) |
 

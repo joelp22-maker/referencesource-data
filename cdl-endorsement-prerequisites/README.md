@@ -6,7 +6,7 @@ Getting a CDL endorsement is a sequence, not a single application: which test ty
 
 | | |
 |---|---|
-| Last verified | 2026-12-27 |
+| Last verified | 2026-12-28 |
 | Re-check due | 2027-12-27 |
 | Records | 5 |
 | Machine-readable | [`data.json`](data.json) · [changes feed](https://referencesource.org/cdl-endorsement-prerequisites/changes.xml) |

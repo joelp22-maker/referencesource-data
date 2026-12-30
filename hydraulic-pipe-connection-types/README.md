@@ -1,6 +1,6 @@
 # Hydraulic and pipe connection type identification
 
-Identifying characteristics of each hydraulic, pipe, and instrumentation connection standard used in fluid power and plumbing systems. For each connection type, gives the governing standard, seat or flare angle, whether the thread is tapered or parallel, how the seal is made, and interchangeability notes with other standards. Answers the recurring field question 'what kind of fitting is this?' — the identification step that must happen before any cross-reference or adapter lookup.
+JIC (SAE J514) seats at 37 degrees, SAE J512 at 45, JIS cone at 30, DIN 2353 at 24; NPT and BSPT cut a tapered thread, BSPP a parallel one. Identifying characteristics of each hydraulic, pipe, and instrumentation connection standard used in fluid power and plumbing systems. For each connection type, gives the governing standard, seat or flare angle, whether the thread is tapered or parallel, how the seal is made, and interchangeability notes with other standards. Answers the recurring field question 'what kind of fitting is this?' — the identification step that must happen before any cross-reference or adapter lookup.
 
 **21 records.** Canonical, always-current version: [https://referencesource.org/hydraulic-pipe-connection-types/](https://referencesource.org/hydraulic-pipe-connection-types/)
 

@@ -1,6 +1,6 @@
 # State Heat Illness Prevention Standards — Temperature Triggers and Required Employer Actions
 
-At what outdoor temperature must employers provide shade, water, rest breaks, and written prevention plans? Six U.S. states enforce specific heat illness prevention standards with temperature triggers that exceed the stalled federal OSHA proposal. This dataset compares each state's trigger temperatures, required actions at each tier, coverage scope (indoor/outdoor, which industries), acclimatization requirements, and regulatory citations.
+Shade and water are required at 80°F in California, Colorado, Maryland, Oregon and Washington, and high-heat duties at 95°F in California and Colorado. At what outdoor temperature must employers provide shade, water, rest breaks, and written prevention plans? Six U.S. states enforce specific heat illness prevention standards with temperature triggers that exceed the stalled federal OSHA proposal. This dataset compares each state's trigger temperatures, required actions at each tier, coverage scope (indoor/outdoor, which industries), acclimatization requirements, and regulatory citations.
 
 **7 records.** Canonical, always-current version: [https://referencesource.org/state-heat-illness-prevention-standards/](https://referencesource.org/state-heat-illness-prevention-standards/)
 

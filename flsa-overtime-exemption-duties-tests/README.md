@@ -6,7 +6,7 @@ Whether a salaried employee is exempt from federal overtime pay turns on two ind
 
 | | |
 |---|---|
-| Last verified | 2026-12-27 |
+| Last verified | 2026-12-28 |
 | Re-check due | 2027-06-25 |
 | Records | 9 |
 | Machine-readable | [`data.json`](data.json) · [changes feed](https://referencesource.org/flsa-overtime-exemption-duties-tests/changes.xml) |

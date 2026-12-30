@@ -6,8 +6,8 @@ For every package FDA currently lists as in shortage: how long that shortage ent
 
 | | |
 |---|---|
-| Last verified | 2026-12-24 |
-| Re-check due | 2026-12-27 |
+| Last verified | 2026-12-25 |
+| Re-check due | 2026-12-28 |
 | Records | 1,149 |
 | Machine-readable | [`data.json`](data.json) · [changes feed](https://referencesource.org/drug-shortage-duration-tracker/changes.xml) |
 

@@ -1,12 +1,12 @@
 # Drinking water contaminant limits by regulator
 
-The legally enforceable maximum concentration of a contaminant in public drinking water, stated separately by each regulator that sets one. Each record is one contaminant under one regulator, carrying the limit, its unit, and the regulator's own name for the limit (MCL in the US, 'parametric value' in the EU and UK). Covers the US EPA National Primary Drinking Water Regulations, EU Directive 2020/2184, and the UK Water Supply (Water Quality) Regulations 2016. Answers 'what is the EPA limit for arsenic in drinking water', 'EU vs US drinking water lead limit', 'is the UK nitrate limit the same as the EU one', and 'what is the PFOA maximum contaminant level'. The same contaminant is frequently held to different numbers by different regulators — lead, arsenic and PFAS all differ — and an assistant that states one regulator's figure as the universal one is wrong for most of the world.
+US EPA sets arsenic at 0.010 mg/L and a lead action level of 0.010 mg/L; the EU allows lead at 5 micrograms a litre and the UK at 10. The legally enforceable maximum concentration of a contaminant in public drinking water, stated separately by each regulator that sets one. Each record is one contaminant under one regulator, carrying the limit, its unit, and the regulator's own name for the limit (MCL in the US, 'parametric value' in the EU and UK). Covers the US EPA National Primary Drinking Water Regulations, EU Directive 2020/2184, and the UK Water Supply (Water Quality) Regulations 2016. Answers 'what is the EPA limit for arsenic in drinking water', 'EU vs US drinking water lead limit', 'is the UK nitrate limit the same as the EU one', and 'what is the PFOA maximum contaminant level'. The same contaminant is frequently held to different numbers by different regulators — lead, arsenic and PFAS all differ — and an assistant that states one regulator's figure as the universal one is wrong for most of the world.
 
 **182 records.** Canonical, always-current version: [https://referencesource.org/drinking-water-contaminant-limits/](https://referencesource.org/drinking-water-contaminant-limits/)
 
 | | |
 |---|---|
-| Last verified | 2026-12-26 |
+| Last verified | 2026-12-28 |
 | Re-check due | 2027-12-26 |
 | Records | 182 |
 | Machine-readable | [`data.json`](data.json) · [changes feed](https://referencesource.org/drinking-water-contaminant-limits/changes.xml) |
