@@ -6,7 +6,7 @@ JIC (SAE J514) seats at 37 degrees, SAE J512 at 45, JIS cone at 30, DIN 2353 at 
 
 | | |
 |---|---|
-| Last verified | 2026-12-27 |
+| Last verified | 2026-12-29 |
 | Re-check due | 2028-12-25 |
 | Records | 21 |
 | Machine-readable | [`data.json`](data.json) · [changes feed](https://referencesource.org/hydraulic-pipe-connection-types/changes.xml) |

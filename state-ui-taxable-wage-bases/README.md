@@ -6,8 +6,8 @@ The 2027 unemployment insurance (SUI, also called SUTA) taxable wage base for 49
 
 | | |
 |---|---|
-| Last verified | 2026-10-31 |
-| Re-check due | 2027-10-31 |
+| Last verified | 2026-12-22 |
+| Re-check due | 2027-12-22 |
 | Records | 51 |
 | Machine-readable | [`data.json`](data.json) · [changes feed](https://referencesource.org/state-ui-taxable-wage-bases/changes.xml) |
 

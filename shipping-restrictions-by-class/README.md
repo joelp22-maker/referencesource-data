@@ -6,7 +6,7 @@ USPS prohibits alcoholic beverages, fireworks and practice ammunition in domesti
 
 | | |
 |---|---|
-| Last verified | 2026-12-26 |
+| Last verified | 2026-12-30 |
 | Re-check due | 2027-12-02 |
 | Records | 3,068 |
 | Machine-readable | [`data.json`](data.json) · [changes feed](https://referencesource.org/shipping-restrictions-by-class/changes.xml) |

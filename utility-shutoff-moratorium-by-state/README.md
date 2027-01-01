@@ -6,7 +6,7 @@ Minnesota bars a winter disconnection between October 1 and April 30, New Jersey
 
 | | |
 |---|---|
-| Last verified | 2026-12-27 |
+| Last verified | 2026-12-30 |
 | Re-check due | 2027-06-13 |
 | Records | 13 |
 | Machine-readable | [`data.json`](data.json) · [changes feed](https://referencesource.org/utility-shutoff-moratorium-by-state/changes.xml) |

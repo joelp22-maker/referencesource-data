@@ -6,7 +6,7 @@ The physical qualification standards every interstate commercial driver (truck o
 
 | | |
 |---|---|
-| Last verified | 2026-12-27 |
+| Last verified | 2026-12-29 |
 | Re-check due | 2027-12-27 |
 | Records | 17 |
 | Machine-readable | [`data.json`](data.json) · [changes feed](https://referencesource.org/dot-cdl-medical-disqualifying-conditions/changes.xml) |

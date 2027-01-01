@@ -6,7 +6,7 @@ The DIN 125 (ISO 7089) flat washer for an M8 bolt has an 8.4 mm hole, is 16 mm a
 
 | | |
 |---|---|
-| Last verified | 2026-12-27 |
+| Last verified | 2026-12-29 |
 | Re-check due | 2027-12-27 |
 | Records | 61 |
 | Machine-readable | [`data.json`](data.json) · [changes feed](https://referencesource.org/metric-flat-washer-dimensions/changes.xml) |

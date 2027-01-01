@@ -6,7 +6,7 @@ A 1/2 inch hex lag screw takes a 3/4 in wrench and has 6 threads per inch; a 3/8
 
 | | |
 |---|---|
-| Last verified | 2026-12-28 |
+| Last verified | 2026-12-31 |
 | Re-check due | 2027-12-28 |
 | Records | 9 |
 | Machine-readable | [`data.json`](data.json) · [changes feed](https://referencesource.org/lag-screw-dimensions/changes.xml) |

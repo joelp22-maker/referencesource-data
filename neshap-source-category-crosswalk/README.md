@@ -6,7 +6,7 @@ Maps each EPA NESHAP source category to its 40 CFR subpart, whether it applies t
 
 | | |
 |---|---|
-| Last verified | 2026-12-27 |
+| Last verified | 2026-12-29 |
 | Re-check due | 2027-04-26 |
 | Records | 125 |
 | Machine-readable | [`data.json`](data.json) · [changes feed](https://referencesource.org/neshap-source-category-crosswalk/changes.xml) |

@@ -6,7 +6,7 @@ A 1/4 NPS hex socket pipe plug takes a 3/8 in hex key, a 1/8 takes 9/32, a 3/8 t
 
 | | |
 |---|---|
-| Last verified | 2026-12-28 |
+| Last verified | 2026-12-29 |
 | Re-check due | 2027-12-28 |
 | Records | 9 |
 | Machine-readable | [`data.json`](data.json) · [changes feed](https://referencesource.org/pipe-plug-socket-dimensions/changes.xml) |

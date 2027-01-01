@@ -6,7 +6,7 @@ Acetylene takes a CGA 510 valve outlet and oxygen a CGA 540: the connection numb
 
 | | |
 |---|---|
-| Last verified | 2026-12-27 |
+| Last verified | 2026-12-30 |
 | Re-check due | 2028-12-26 |
 | Records | 117 |
 | Machine-readable | [`data.json`](data.json) · [changes feed](https://referencesource.org/cga-cylinder-valve-connection-by-gas/changes.xml) |

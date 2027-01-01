@@ -6,7 +6,7 @@ A DIN 6921 hexagon flange bolt in M8 takes a 13 mm spanner and its flange is 18 
 
 | | |
 |---|---|
-| Last verified | 2026-12-27 |
+| Last verified | 2026-12-29 |
 | Re-check due | 2027-12-27 |
 | Records | 8 |
 | Machine-readable | [`data.json`](data.json) · [changes feed](https://referencesource.org/hex-flange-bolt-dimensions/changes.xml) |

@@ -6,7 +6,7 @@ A DIN 6912 M8 low head socket screw takes a 6 mm hex key and stands 5 mm proud, 
 
 | | |
 |---|---|
-| Last verified | 2026-12-28 |
+| Last verified | 2026-12-29 |
 | Re-check due | 2027-12-28 |
 | Records | 16 |
 | Machine-readable | [`data.json`](data.json) · [changes feed](https://referencesource.org/low-head-guide-point-socket-screw-dimensions/changes.xml) |

@@ -6,7 +6,7 @@ A 1/4 inch heavy split lock washer is 0.489 in across the outside and 0.077 in t
 
 | | |
 |---|---|
-| Last verified | 2026-12-28 |
+| Last verified | 2026-12-31 |
 | Re-check due | 2027-12-28 |
 | Records | 16 |
 | Machine-readable | [`data.json`](data.json) · [changes feed](https://referencesource.org/heavy-split-lock-washer-dimensions/changes.xml) |

@@ -6,7 +6,7 @@ An ISO 7380-1 button head socket screw in M8 takes a 5 mm hex key and its head i
 
 | | |
 |---|---|
-| Last verified | 2026-12-27 |
+| Last verified | 2026-12-29 |
 | Re-check due | 2027-12-27 |
 | Records | 8 |
 | Machine-readable | [`data.json`](data.json) · [changes feed](https://referencesource.org/button-head-socket-screw-dimensions/changes.xml) |

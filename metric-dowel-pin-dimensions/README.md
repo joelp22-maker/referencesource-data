@@ -6,7 +6,7 @@ A 6 mm hardened dowel pin measures up to 6.010 mm, not 6.000, which is what make
 
 | | |
 |---|---|
-| Last verified | 2026-12-28 |
+| Last verified | 2026-12-29 |
 | Re-check due | 2027-12-28 |
 | Records | 9 |
 | Machine-readable | [`data.json`](data.json) · [changes feed](https://referencesource.org/metric-dowel-pin-dimensions/changes.xml) |

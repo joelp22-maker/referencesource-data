@@ -6,7 +6,7 @@ A 1/4 inch case hardened dowel pin is made 0.2502 in, not 0.250, which is what m
 
 | | |
 |---|---|
-| Last verified | 2026-12-28 |
+| Last verified | 2026-12-29 |
 | Re-check due | 2027-12-28 |
 | Records | 15 |
 | Machine-readable | [`data.json`](data.json) · [changes feed](https://referencesource.org/inch-dowel-pin-dimensions/changes.xml) |

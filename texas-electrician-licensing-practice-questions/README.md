@@ -6,7 +6,7 @@ A Texas city may not require a municipal exam of a state-licensed electrician, t
 
 | | |
 |---|---|
-| Last verified | 2026-12-27 |
+| Last verified | 2026-12-30 |
 | Re-check due | 2027-02-18 |
 | Records | 127 |
 | Machine-readable | [`data.json`](data.json) · [changes feed](https://referencesource.org/texas-electrician-licensing-practice-questions/changes.xml) |

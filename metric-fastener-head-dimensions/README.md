@@ -6,7 +6,7 @@ A DIN 912 (ISO 4762) socket head cap screw in M8 has a 13 mm head, an 8 mm head 
 
 | | |
 |---|---|
-| Last verified | 2026-12-27 |
+| Last verified | 2026-12-29 |
 | Re-check due | 2027-12-27 |
 | Records | 29 |
 | Machine-readable | [`data.json`](data.json) · [changes feed](https://referencesource.org/metric-fastener-head-dimensions/changes.xml) |

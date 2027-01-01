@@ -6,7 +6,7 @@ Miami-Dade is IECC climate zone 1A, Harris County (Houston) 2A, Los Angeles 3B, 
 
 | | |
 |---|---|
-| Last verified | 2026-12-27 |
+| Last verified | 2026-12-31 |
 | Re-check due | 2028-12-25 |
 | Records | 3,134 |
 | Machine-readable | [`data.json`](data.json) · [changes feed](https://referencesource.org/iecc-climate-zone-by-county/changes.xml) |

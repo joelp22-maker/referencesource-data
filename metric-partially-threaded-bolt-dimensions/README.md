@@ -6,7 +6,7 @@ A DIN 931 (ISO 4014) M10 bolt carries 26 mm of thread if it is up to 125 mm long
 
 | | |
 |---|---|
-| Last verified | 2026-12-28 |
+| Last verified | 2026-12-29 |
 | Re-check due | 2027-12-28 |
 | Records | 23 |
 | Machine-readable | [`data.json`](data.json) · [changes feed](https://referencesource.org/metric-partially-threaded-bolt-dimensions/changes.xml) |

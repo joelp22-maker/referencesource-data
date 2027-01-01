@@ -6,7 +6,7 @@ A DIN 7991 (ISO 10642) countersunk socket screw in M8 takes a 5 mm hex key, not 
 
 | | |
 |---|---|
-| Last verified | 2026-12-27 |
+| Last verified | 2026-12-29 |
 | Re-check due | 2027-12-27 |
 | Records | 13 |
 | Machine-readable | [`data.json`](data.json) · [changes feed](https://referencesource.org/countersunk-socket-screw-dimensions/changes.xml) |

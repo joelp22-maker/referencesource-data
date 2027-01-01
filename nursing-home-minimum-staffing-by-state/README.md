@@ -6,8 +6,8 @@ What each US state requires of nursing homes (skilled nursing facilities) by way
 
 | | |
 |---|---|
-| Last verified | 2026-11-15 |
-| Re-check due | 2027-11-15 |
+| Last verified | 2026-12-30 |
+| Re-check due | 2027-12-30 |
 | Records | 51 |
 | Machine-readable | [`data.json`](data.json) · [changes feed](https://referencesource.org/nursing-home-minimum-staffing-by-state/changes.xml) |
 

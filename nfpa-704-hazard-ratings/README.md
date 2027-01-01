@@ -6,8 +6,8 @@ The NFPA 704 'fire diamond' numbers for about 1,300 chemicals — health (blue),
 
 | | |
 |---|---|
-| Last verified | 2026-12-13 |
-| Re-check due | 2028-11-14 |
+| Last verified | 2026-12-30 |
+| Re-check due | 2028-12-29 |
 | Records | 1,292 |
 | Machine-readable | [`data.json`](data.json) · [changes feed](https://referencesource.org/nfpa-704-hazard-ratings/changes.xml) |
 

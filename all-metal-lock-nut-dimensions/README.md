@@ -6,7 +6,7 @@ A DIN 980 (Type V) all-metal lock nut in M10 takes a 17 mm spanner and stands 10
 
 | | |
 |---|---|
-| Last verified | 2026-12-28 |
+| Last verified | 2026-12-29 |
 | Re-check due | 2027-12-28 |
 | Records | 19 |
 | Machine-readable | [`data.json`](data.json) · [changes feed](https://referencesource.org/all-metal-lock-nut-dimensions/changes.xml) |

@@ -6,7 +6,7 @@ A 1/4 inch socket head cap screw takes a 3/16 hex key (0.188 in), a #10 takes 5/
 
 | | |
 |---|---|
-| Last verified | 2026-12-28 |
+| Last verified | 2026-12-29 |
 | Re-check due | 2027-12-28 |
 | Records | 32 |
 | Machine-readable | [`data.json`](data.json) · [changes feed](https://referencesource.org/inch-socket-head-cap-screw-dimensions/changes.xml) |

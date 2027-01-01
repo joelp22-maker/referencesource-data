@@ -6,7 +6,7 @@ A shoulder screw is named by its shoulder, not its thread: a 1/4 inch shoulder s
 
 | | |
 |---|---|
-| Last verified | 2026-12-28 |
+| Last verified | 2026-12-29 |
 | Re-check due | 2027-12-28 |
 | Records | 14 |
 | Machine-readable | [`data.json`](data.json) · [changes feed](https://referencesource.org/inch-shoulder-screw-dimensions/changes.xml) |

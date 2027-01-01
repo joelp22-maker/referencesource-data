@@ -6,7 +6,7 @@ A 1/4 inch cup point set screw takes a 1/8 hex key (0.125 in), a #10 takes 3/32 
 
 | | |
 |---|---|
-| Last verified | 2026-12-28 |
+| Last verified | 2026-12-29 |
 | Re-check due | 2027-12-28 |
 | Records | 24 |
 | Machine-readable | [`data.json`](data.json) · [changes feed](https://referencesource.org/inch-set-screw-dimensions/changes.xml) |

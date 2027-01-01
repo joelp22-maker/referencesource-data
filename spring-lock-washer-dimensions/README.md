@@ -6,7 +6,7 @@ A DIN 127B spring lock washer for an M8 bolt is 2 mm thick, 3 mm across the sect
 
 | | |
 |---|---|
-| Last verified | 2026-12-28 |
+| Last verified | 2026-12-29 |
 | Re-check due | 2027-12-28 |
 | Records | 34 |
 | Machine-readable | [`data.json`](data.json) · [changes feed](https://referencesource.org/spring-lock-washer-dimensions/changes.xml) |

@@ -6,7 +6,7 @@ A 1/2 inch hex bolt head takes a 3/4 wrench, a 3/8 takes 9/16, a 5/16 takes 1/2,
 
 | | |
 |---|---|
-| Last verified | 2026-12-28 |
+| Last verified | 2026-12-29 |
 | Re-check due | 2027-12-28 |
 | Records | 20 |
 | Machine-readable | [`data.json`](data.json) · [changes feed](https://referencesource.org/inch-hex-bolt-dimensions/changes.xml) |

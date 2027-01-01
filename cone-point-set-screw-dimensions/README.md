@@ -6,7 +6,7 @@ An inch cone point set screw is ground to a 90 degree cone at every size from 0#
 
 | | |
 |---|---|
-| Last verified | 2026-12-28 |
+| Last verified | 2026-12-29 |
 | Re-check due | 2027-12-28 |
 | Records | 21 |
 | Machine-readable | [`data.json`](data.json) · [changes feed](https://referencesource.org/cone-point-set-screw-dimensions/changes.xml) |

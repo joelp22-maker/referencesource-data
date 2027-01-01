@@ -6,7 +6,7 @@ In Creve Coeur, Missouri a house is inspected in 11 steps: soil 1, foundation 2,
 
 | | |
 |---|---|
-| Last verified | 2026-12-27 |
+| Last verified | 2026-12-31 |
 | Re-check due | 2027-12-27 |
 | Records | 37 |
 | Machine-readable | [`data.json`](data.json) · [changes feed](https://referencesource.org/prerequisite-sequencing-regulated-processes/changes.xml) |

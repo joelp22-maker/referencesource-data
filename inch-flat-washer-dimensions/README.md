@@ -6,7 +6,7 @@ A 1/4 inch USS flat washer is 3/4 in across and a 1/4 inch SAE flat washer is 5/
 
 | | |
 |---|---|
-| Last verified | 2026-12-28 |
+| Last verified | 2026-12-31 |
 | Re-check due | 2027-12-28 |
 | Records | 43 |
 | Machine-readable | [`data.json`](data.json) · [changes feed](https://referencesource.org/inch-flat-washer-dimensions/changes.xml) |

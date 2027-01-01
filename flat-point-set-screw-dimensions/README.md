@@ -6,7 +6,7 @@ A 1/4 inch flat point set screw has a 0.132 in flat and takes a 1/8 hex key; a #
 
 | | |
 |---|---|
-| Last verified | 2026-12-28 |
+| Last verified | 2026-12-29 |
 | Re-check due | 2027-12-28 |
 | Records | 24 |
 | Machine-readable | [`data.json`](data.json) · [changes feed](https://referencesource.org/flat-point-set-screw-dimensions/changes.xml) |

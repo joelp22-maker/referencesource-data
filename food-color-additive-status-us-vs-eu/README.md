@@ -6,7 +6,7 @@ FDA is revoking FD&C Red No. 3 and Orange B; Citrus Red No. 2 may colour only or
 
 | | |
 |---|---|
-| Last verified | 2026-12-27 |
+| Last verified | 2026-12-29 |
 | Re-check due | 2027-11-27 |
 | Records | 50 |
 | Machine-readable | [`data.json`](data.json) · [changes feed](https://referencesource.org/food-color-additive-status-us-vs-eu/changes.xml) |

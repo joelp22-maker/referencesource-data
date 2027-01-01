@@ -6,7 +6,7 @@ A 1/4 inch hex nut is 0.438 in across the flats and a #10 nut is 0.375; a 3/8 is
 
 | | |
 |---|---|
-| Last verified | 2026-12-28 |
+| Last verified | 2026-12-29 |
 | Re-check due | 2027-12-28 |
 | Records | 13 |
 | Machine-readable | [`data.json`](data.json) · [changes feed](https://referencesource.org/inch-hex-nut-dimensions/changes.xml) |

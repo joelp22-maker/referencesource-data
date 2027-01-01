@@ -6,7 +6,7 @@ The DIN 9021 large plain washer with an 8.4 mm bore, the one for an 8 mm thread,
 
 | | |
 |---|---|
-| Last verified | 2026-12-27 |
+| Last verified | 2026-12-29 |
 | Re-check due | 2027-12-27 |
 | Records | 17 |
 | Machine-readable | [`data.json`](data.json) · [changes feed](https://referencesource.org/large-plain-washer-dimensions/changes.xml) |

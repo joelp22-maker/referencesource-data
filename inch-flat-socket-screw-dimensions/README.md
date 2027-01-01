@@ -6,7 +6,7 @@ An inch flat socket head screw is countersunk at 82 degrees, not the 90 of its m
 
 | | |
 |---|---|
-| Last verified | 2026-12-28 |
+| Last verified | 2026-12-29 |
 | Re-check due | 2027-12-28 |
 | Records | 23 |
 | Machine-readable | [`data.json`](data.json) · [changes feed](https://referencesource.org/inch-flat-socket-screw-dimensions/changes.xml) |

@@ -6,8 +6,8 @@ Cyanides may not be loaded with acids, nor Division 4.2 materials with Class 8 l
 
 | | |
 |---|---|
-| Last verified | 2026-12-09 |
-| Re-check due | 2027-12-09 |
+| Last verified | 2026-12-31 |
+| Re-check due | 2027-12-31 |
 | Records | 788 |
 | Machine-readable | [`data.json`](data.json) · [changes feed](https://referencesource.org/hazmat-segregation-matrix/changes.xml) |
 

@@ -6,8 +6,8 @@
 
 | | |
 |---|---|
-| Last verified | 2026-12-21 |
-| Re-check due | 2027-01-06 |
+| Last verified | 2026-12-30 |
+| Re-check due | 2027-01-28 |
 | Records | 196 |
 | Machine-readable | [`data.json`](data.json) · [changes feed](https://referencesource.org/uflpa-entity-list/changes.xml) |
 

@@ -6,7 +6,7 @@ Unpaid wages fall dormant after 1 year in California, Florida, Kansas and Wiscon
 
 | | |
 |---|---|
-| Last verified | 2026-12-27 |
+| Last verified | 2026-12-30 |
 | Re-check due | 2027-06-25 |
 | Records | 80 |
 | Machine-readable | [`data.json`](data.json) · [changes feed](https://referencesource.org/state-unclaimed-property-dormancy-periods/changes.xml) |

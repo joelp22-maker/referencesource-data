@@ -6,7 +6,7 @@ A DIN 1587 high-type domed cap nut in M8 stands 15 mm tall with the dome, takes 
 
 | | |
 |---|---|
-| Last verified | 2026-12-27 |
+| Last verified | 2026-12-29 |
 | Re-check due | 2027-12-27 |
 | Records | 12 |
 | Machine-readable | [`data.json`](data.json) · [changes feed](https://referencesource.org/domed-cap-nut-dimensions/changes.xml) |

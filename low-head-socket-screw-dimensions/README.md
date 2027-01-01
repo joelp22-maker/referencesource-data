@@ -6,7 +6,7 @@ A DIN 7984 low-head socket cap screw in M8 stands 5 mm above the surface against
 
 | | |
 |---|---|
-| Last verified | 2026-12-27 |
+| Last verified | 2026-12-29 |
 | Re-check due | 2027-12-27 |
 | Records | 13 |
 | Machine-readable | [`data.json`](data.json) · [changes feed](https://referencesource.org/low-head-socket-screw-dimensions/changes.xml) |

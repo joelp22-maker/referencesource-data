@@ -6,7 +6,7 @@ A 1/4 inch button head socket screw takes a 5/32 hex key (0.156 in), not the 3/1
 
 | | |
 |---|---|
-| Last verified | 2026-12-28 |
+| Last verified | 2026-12-29 |
 | Re-check due | 2027-12-28 |
 | Records | 16 |
 | Machine-readable | [`data.json`](data.json) · [changes feed](https://referencesource.org/inch-button-socket-screw-dimensions/changes.xml) |

@@ -6,7 +6,7 @@ A DIN 934 (ISO 4032) hex nut in M8 takes a 13 mm spanner and stands 6.5 mm tall;
 
 | | |
 |---|---|
-| Last verified | 2026-12-27 |
+| Last verified | 2026-12-29 |
 | Re-check due | 2027-12-27 |
 | Records | 47 |
 | Machine-readable | [`data.json`](data.json) · [changes feed](https://referencesource.org/metric-hex-nut-dimensions/changes.xml) |

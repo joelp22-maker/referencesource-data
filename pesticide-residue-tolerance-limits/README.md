@@ -6,8 +6,8 @@ Glyphosate on soybean seed is 20.0 ppm, chlorpyrifos on apple 0.01 ppm, dicamba 
 
 | | |
 |---|---|
-| Last verified | 2026-12-15 |
-| Re-check due | 2027-03-09 |
+| Last verified | 2026-12-31 |
+| Re-check due | 2027-03-31 |
 | Records | 1,324 |
 | Machine-readable | [`data.json`](data.json) · [changes feed](https://referencesource.org/pesticide-residue-tolerance-limits/changes.xml) |
 

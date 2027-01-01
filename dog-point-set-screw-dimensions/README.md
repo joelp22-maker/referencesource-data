@@ -6,7 +6,7 @@ A 1/4 inch dog point set screw has a 0.156 in dog standing 0.067 in proud and ta
 
 | | |
 |---|---|
-| Last verified | 2026-12-28 |
+| Last verified | 2026-12-29 |
 | Re-check due | 2027-12-28 |
 | Records | 24 |
 | Machine-readable | [`data.json`](data.json) · [changes feed](https://referencesource.org/dog-point-set-screw-dimensions/changes.xml) |

@@ -6,7 +6,7 @@ A DIN 917 low type cap nut in M8 stands 12 mm tall and takes a 13 mm spanner, ag
 
 | | |
 |---|---|
-| Last verified | 2026-12-28 |
+| Last verified | 2026-12-29 |
 | Re-check due | 2027-12-28 |
 | Records | 20 |
 | Machine-readable | [`data.json`](data.json) · [changes feed](https://referencesource.org/low-cap-nut-dimensions/changes.xml) |

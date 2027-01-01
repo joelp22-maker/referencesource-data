@@ -6,7 +6,7 @@ A DIN 933 (ISO 4017) fully threaded hex head bolt in M8 takes a 13 mm spanner an
 
 | | |
 |---|---|
-| Last verified | 2026-12-27 |
+| Last verified | 2026-12-29 |
 | Re-check due | 2027-12-27 |
 | Records | 27 |
 | Machine-readable | [`data.json`](data.json) · [changes feed](https://referencesource.org/metric-hex-head-screw-dimensions/changes.xml) |

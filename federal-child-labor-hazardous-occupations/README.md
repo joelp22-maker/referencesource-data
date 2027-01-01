@@ -6,7 +6,7 @@ Federal child labor law bans workers under 18 from 17 numbered 'Hazardous Occupa
 
 | | |
 |---|---|
-| Last verified | 2026-12-27 |
+| Last verified | 2026-12-29 |
 | Re-check due | 2027-12-27 |
 | Records | 67 |
 | Machine-readable | [`data.json`](data.json) · [changes feed](https://referencesource.org/federal-child-labor-hazardous-occupations/changes.xml) |

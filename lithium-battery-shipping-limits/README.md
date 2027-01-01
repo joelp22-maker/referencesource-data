@@ -6,7 +6,7 @@ A lithium-ion battery is limited to 100 watt-hours and a cell to 20, and a packa
 
 | | |
 |---|---|
-| Last verified | 2026-12-27 |
+| Last verified | 2026-12-29 |
 | Re-check due | 2027-06-25 |
 | Records | 15 |
 | Machine-readable | [`data.json`](data.json) · [changes feed](https://referencesource.org/lithium-battery-shipping-limits/changes.xml) |

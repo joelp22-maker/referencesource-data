@@ -6,7 +6,7 @@ A DIN 935 M10 castle nut takes a 16 mm spanner and a 2.5x20 split pin; an M8 tak
 
 | | |
 |---|---|
-| Last verified | 2026-12-28 |
+| Last verified | 2026-12-29 |
 | Re-check due | 2027-12-28 |
 | Records | 32 |
 | Machine-readable | [`data.json`](data.json) · [changes feed](https://referencesource.org/castle-nut-dimensions/changes.xml) |
