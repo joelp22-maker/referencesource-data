@@ -6,7 +6,7 @@
 
 | | |
 |---|---|
-| Last verified | 2026-12-30 |
+| Last verified | 2027-01-01 |
 | Re-check due | 2027-03-30 |
 | Records | 50 |
 | Machine-readable | [`data.json`](data.json) · [changes feed](https://referencesource.org/gpu-cuda-pytorch-compatibility/changes.xml) |

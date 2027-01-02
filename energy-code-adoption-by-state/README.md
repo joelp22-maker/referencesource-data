@@ -6,7 +6,7 @@ The residential energy codes in force across 15 states run from the 2012 IECC in
 
 | | |
 |---|---|
-| Last verified | 2026-12-30 |
+| Last verified | 2026-12-14 |
 | Re-check due | 2027-06-12 |
 | Records | 15 |
 | Machine-readable | [`data.json`](data.json) · [changes feed](https://referencesource.org/energy-code-adoption-by-state/changes.xml) |

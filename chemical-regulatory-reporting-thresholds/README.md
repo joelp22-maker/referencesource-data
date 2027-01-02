@@ -6,7 +6,7 @@ Chlorine's CERCLA reportable quantity is 10 lb, ammonia's and formaldehyde's 100
 
 | | |
 |---|---|
-| Last verified | 2026-12-31 |
+| Last verified | 2027-01-01 |
 | Re-check due | 2027-12-31 |
 | Records | 1,340 |
 | Machine-readable | [`data.json`](data.json) · [changes feed](https://referencesource.org/chemical-regulatory-reporting-thresholds/changes.xml) |

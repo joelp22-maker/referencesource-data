@@ -6,7 +6,7 @@
 
 | | |
 |---|---|
-| Last verified | 2026-12-19 |
+| Last verified | 2027-01-01 |
 | Re-check due | 2027-01-07 |
 | Records | 1,668 |
 | Machine-readable | [`data.json`](data.json) · [changes feed](https://referencesource.org/sec-pause-list/changes.xml) |

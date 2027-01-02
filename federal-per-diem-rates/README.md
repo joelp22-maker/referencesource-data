@@ -6,7 +6,7 @@ The standard federal per diem rate for fiscal year 2027 is $113 a night for lodg
 
 | | |
 |---|---|
-| Last verified | 2026-12-16 |
+| Last verified | 2027-01-01 |
 | Re-check due | 2027-02-14 |
 | Records | 593 |
 | Machine-readable | [`data.json`](data.json) · [changes feed](https://referencesource.org/federal-per-diem-rates/changes.xml) |

@@ -6,7 +6,7 @@
 
 | | |
 |---|---|
-| Last verified | 2026-12-16 |
+| Last verified | 2027-01-01 |
 | Re-check due | 2027-01-09 |
 | Records | 279 |
 | Machine-readable | [`data.json`](data.json) · [changes feed](https://referencesource.org/cftc-red-list/changes.xml) |

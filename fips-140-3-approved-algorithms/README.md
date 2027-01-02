@@ -6,7 +6,7 @@ AES is a CMVP-approved security function; ChaCha20-Poly1305, Argon2 and bcrypt a
 
 | | |
 |---|---|
-| Last verified | 2026-12-10 |
+| Last verified | 2027-01-01 |
 | Re-check due | 2027-03-10 |
 | Records | 74 |
 | Machine-readable | [`data.json`](data.json) · [changes feed](https://referencesource.org/fips-140-3-approved-algorithms/changes.xml) |

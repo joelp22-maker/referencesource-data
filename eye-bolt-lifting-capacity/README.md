@@ -6,7 +6,7 @@ An M12 DIN 580 lifting eye bolt is published as good for 340 kg on one bolt pull
 
 | | |
 |---|---|
-| Last verified | 2026-12-30 |
+| Last verified | 2027-01-01 |
 | Re-check due | 2027-12-30 |
 | Records | 22 |
 | Machine-readable | [`data.json`](data.json) · [changes feed](https://referencesource.org/eye-bolt-lifting-capacity/changes.xml) |

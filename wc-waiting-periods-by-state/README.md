@@ -6,7 +6,7 @@ An injured worker waits 7 days in Texas, Florida, New York and Georgia, and 3 in
 
 | | |
 |---|---|
-| Last verified | 2026-12-26 |
+| Last verified | 2026-08-17 |
 | Re-check due | 2027-08-17 |
 | Records | 51 |
 | Machine-readable | [`data.json`](data.json) · [changes feed](https://referencesource.org/wc-waiting-periods-by-state/changes.xml) |

@@ -6,7 +6,7 @@ A 14 mm Belleville washer fits a 7.2 mm bore, is 0.35 mm thick and stands 0.8 mm
 
 | | |
 |---|---|
-| Last verified | 2026-12-30 |
+| Last verified | 2027-01-01 |
 | Re-check due | 2027-12-30 |
 | Records | 26 |
 | Machine-readable | [`data.json`](data.json) · [changes feed](https://referencesource.org/belleville-washer-dimensions/changes.xml) |

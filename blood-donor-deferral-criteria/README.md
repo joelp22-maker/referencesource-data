@@ -6,7 +6,7 @@ Blood donor waiting periods: Red Cross (US) 3 months after travel to a malaria a
 
 | | |
 |---|---|
-| Last verified | 2026-12-26 |
+| Last verified | 2027-01-01 |
 | Re-check due | 2027-02-02 |
 | Records | 618 |
 | Machine-readable | [`data.json`](data.json) · [changes feed](https://referencesource.org/blood-donor-deferral-criteria/changes.xml) |

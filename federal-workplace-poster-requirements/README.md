@@ -6,7 +6,7 @@ The twelve federal posters an employer must display, each with the revision date
 
 | | |
 |---|---|
-| Last verified | 2026-12-30 |
+| Last verified | 2027-01-01 |
 | Re-check due | 2027-04-29 |
 | Records | 12 |
 | Machine-readable | [`data.json`](data.json) · [changes feed](https://referencesource.org/federal-workplace-poster-requirements/changes.xml) |

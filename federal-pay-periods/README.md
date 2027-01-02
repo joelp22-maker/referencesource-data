@@ -6,7 +6,7 @@ The 2027 leave year runs from Sunday, December 27, 2026 and holds 26 pay periods
 
 | | |
 |---|---|
-| Last verified | 2026-12-16 |
+| Last verified | 2027-01-01 |
 | Re-check due | 2027-02-14 |
 | Records | 50 |
 | Machine-readable | [`data.json`](data.json) · [changes feed](https://referencesource.org/federal-pay-periods/changes.xml) |

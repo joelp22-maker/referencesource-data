@@ -6,8 +6,8 @@ How much Sudafed can you buy? Under federal law a store may sell one person 3.6 
 
 | | |
 |---|---|
-| Last verified | 2026-10-07 |
-| Re-check due | 2027-10-07 |
+| Last verified | 2026-11-15 |
+| Re-check due | 2027-11-15 |
 | Records | 84 |
 | Machine-readable | [`data.json`](data.json) · [changes feed](https://referencesource.org/pseudoephedrine-purchase-limits-by-state/changes.xml) |
 

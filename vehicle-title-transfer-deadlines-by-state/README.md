@@ -6,8 +6,8 @@ For 13 US states so far: how many days a private-party buyer has to apply for a 
 
 | | |
 |---|---|
-| Last verified | 2026-08-18 |
-| Re-check due | 2027-08-18 |
+| Last verified | 2027-01-01 |
+| Re-check due | 2028-01-01 |
 | Records | 13 |
 | Machine-readable | [`data.json`](data.json) · [changes feed](https://referencesource.org/vehicle-title-transfer-deadlines-by-state/changes.xml) |
 

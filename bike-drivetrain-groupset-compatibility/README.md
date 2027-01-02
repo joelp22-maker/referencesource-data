@@ -6,7 +6,7 @@ A SRAM XD-R road freehub takes a mountain cassette only with a 1.85 mm spacer, a
 
 | | |
 |---|---|
-| Last verified | 2026-12-31 |
+| Last verified | 2027-01-01 |
 | Re-check due | 2027-12-26 |
 | Records | 85 |
 | Machine-readable | [`data.json`](data.json) · [changes feed](https://referencesource.org/bike-drivetrain-groupset-compatibility/changes.xml) |

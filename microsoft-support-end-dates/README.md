@@ -6,7 +6,7 @@ Windows 10 reached end of support on 14 October 2025, and Microsoft's ESU FAQ li
 
 | | |
 |---|---|
-| Last verified | 2026-12-31 |
+| Last verified | 2027-01-01 |
 | Re-check due | 2027-01-30 |
 | Records | 30 |
 | Machine-readable | [`data.json`](data.json) · [changes feed](https://referencesource.org/microsoft-support-end-dates/changes.xml) |

@@ -6,7 +6,7 @@ Which ASME Code Section stamps and which National Board stamps each jurisdiction
 
 | | |
 |---|---|
-| Last verified | 2026-12-27 |
+| Last verified | 2027-01-01 |
 | Re-check due | 2027-12-27 |
 | Records | 79 |
 | Machine-readable | [`data.json`](data.json) · [changes feed](https://referencesource.org/boiler-pressure-vessel-stamp-requirements-by-jurisdiction/changes.xml) |

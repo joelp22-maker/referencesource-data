@@ -6,8 +6,8 @@ The first spring turkey season of 2027 opens on 6 March in Florida south of Stat
 
 | | |
 |---|---|
-| Last verified | 2026-12-31 |
-| Re-check due | 2027-06-30 |
+| Last verified | 2027-01-01 |
+| Re-check due | 2027-06-25 |
 | Records | 108 |
 | Machine-readable | [`data.json`](data.json) · [changes feed](https://referencesource.org/spring-turkey-season-dates-by-state/changes.xml) |
 
